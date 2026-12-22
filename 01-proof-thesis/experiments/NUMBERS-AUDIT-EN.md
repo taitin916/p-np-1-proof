@@ -108,10 +108,9 @@ at 1, 2, 5, 20, 100 presentations: `results.json` under
 
 ## Provenance and repairs
 
-`section5-examples/` and the wider-record reports come from the old repo
-package `proof-package-center-20261222.zip`; `sat-methods/` from
-`sat-methods-comparison-20261222.zip`; `sphere/` from
-`sphere-threads-keys-20261222.zip`; `records-02/04/06` from the
+`section5-examples/` and the wider-record reports come from an earlier package of the same date, not included in this repository; `sat-methods/` from
+an earlier package of the same date, not included in this repository; `sphere/` from
+an earlier package of the same date, not included in this repository; `records-02/04/06` from the
 deficiency records package. The records copies had scrub damage repaired
 before inclusion (`hashlib`/`fingerprint` identifiers and the seed
 20261222 restored; a Python `hash()` seed in sat-methods replaced with a

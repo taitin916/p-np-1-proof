@@ -8,6 +8,13 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 
 <p align="center"><img src="1e64185f-9c84-4581-bf5a-a2eb03905810_1_6qrv.jpg" alt="English handwritten proof" width="700"></p>
 
+## 📖 The Large Thesis — 50 pages
+
+**The complete, expanded thesis is presented here, clearly and in full. Start with it:**
+
+- **[📄 Large Thesis — PDF, 50 pages (THESIS-LARGE-EN.pdf)](THESIS-LARGE-EN.pdf)** — the full large thesis as a printable PDF.
+- **[📝 Large Thesis — read online as text (THESIS-LARGE-EN.md)](THESIS-LARGE-EN.md)** — the same large thesis in Markdown, readable directly in this repository.
+
 ## Full packages / الحزم الكاملة
 
 **Start here for the complete work, package by package:**
@@ -15,7 +22,7 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[Full packages — English (PACKAGES-EN.md)](PACKAGES-EN.md)** — the complete packages page: the evaluable paper, experiments, previous papers, demo, and story, with the full contents of each package explained.
 - **[الحزم الكاملة — العربية (PACKAGES-AR.md)](PACKAGES-AR.md)** — صفحة الحزم الكاملة: الورقة القابلة للتقييم والتجارب والأوراق السابقة والعرض والقصة، مع شرح محتويات كل حزمة كاملة.
 
-Files: THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -29,6 +36,8 @@ The addition pages are now visible as sections in this repository. Each section 
 
 ### Indexes and packages
 
+- [Large Thesis — PDF](THESIS-LARGE-EN.pdf)
+- [Large Thesis — text](THESIS-LARGE-EN.md)
 - [Full packages — English](PACKAGES-EN.md)
 - [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)

@@ -7,8 +7,10 @@ and effort_deficiency = max(0, ops/reference_ops - 1).  For SAT and other
 decision problems the reference is the best tested complete method on the
 same instance; for optimisation it is the exact solver.  A case succeeds
 iff delta <= 0.0001 (0.01%), i.e. efficiency >= 99.99%.
-SATLIB tarballs are read from a sibling package if present (not
-redistributed); generated families always run.  Seed fixed.
+The SATLIB files are not included in this repository.  The recorded
+SATLIB rows are in data/sat_rows.json; re-solving from scratch
+requires the reader to place the SATLIB files in data/ themselves.
+Generated families always run.  Seed fixed.
 """
 import random, json, hashlib, statistics, os, tarfile, sys, time
 sys.setrecursionlimit(10000)
@@ -228,9 +230,7 @@ def parse_cnf(text):
     return n, clauses
 
 def load_satlib(fname, count):
-    for base in (os.path.join(ROOT, 'data'),
-                 os.path.join(os.path.dirname(ROOT),
-                              'sat-unsat-objectives-20261222', 'data')):
+    for base in (os.path.join(ROOT, 'data'),):
         path = os.path.join(base, fname)
         if os.path.exists(path):
             out = []

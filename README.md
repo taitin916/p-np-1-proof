@@ -40,7 +40,16 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[🧪 دليل التجربة — العربية (GUIDE-AR.md)](GUIDE-AR.md)** — كيفية تجربة المعادلة والتجارب بنفسك، مسألة بعد مسألة.
 - **[📦 Guide and famous problems package (experiment-guide-famous-problems-20261222.zip)](experiment-guide-famous-problems-20261222.zip)** — the guide together with the famous problem packages, ready to download and run.
 
-Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+## 🔬 SAT methods comparison — large paper / مقارنة طرق SAT
+
+**Nominated section: [sat-methods/](sat-methods/README.md)** — the large paper comparing methods for solving SAT, side by side, as one of the famous-problem packages. It is placed in its own folder so its files do not collide with the superintelligence thesis files of the same name in the root: root `PAPER-EN.pdf` / `PAPER-AR.pdf` are the superintelligence thesis; `sat-methods/PAPER-EN.pdf` / `sat-methods/PAPER-AR.pdf` are this SAT methods comparison.
+
+- **[🔬 SAT methods comparison — English PDF](sat-methods/PAPER-EN.pdf)**
+- **[🔬 مقارنة طرق SAT — العربية PDF](sat-methods/PAPER-AR.pdf)**
+- **[📦 SAT methods package (sat-methods-comparison-20261222.zip)](sat-methods-comparison-20261222.zip)**
+- [SAT methods section page](sat-methods/README.md)
+
+Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, sat-methods/PAPER-EN.pdf, sat-methods/PAPER-AR.pdf, sat-methods-comparison-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -62,6 +71,10 @@ The addition pages are now visible as sections in this repository. Each section 
 - [Experiment guide — English](GUIDE-EN.md)
 - [Experiment guide — Arabic](GUIDE-AR.md)
 - [Guide and famous problems package (ZIP)](experiment-guide-famous-problems-20261222.zip)
+- [SAT methods comparison — section](sat-methods/README.md)
+- [SAT methods — English PDF](sat-methods/PAPER-EN.pdf)
+- [SAT methods — Arabic PDF](sat-methods/PAPER-AR.pdf)
+- [SAT methods package (ZIP)](sat-methods-comparison-20261222.zip)
 - [Full packages — English](PACKAGES-EN.md)
 - [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)

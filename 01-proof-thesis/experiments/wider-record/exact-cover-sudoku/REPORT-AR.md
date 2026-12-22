@@ -95,9 +95,9 @@ SAT ‏0.721 (75%) وUNSAT ‏1.017 (45%، قرب التعادل، وسيط تع
 m ≈ (n/3)·ln n. فالذراع الأساسية للتغطية فيها 27 SAT و48 UNSAT.
 
 الملفات: `PROTOCOL-EN.md` (الأهداف المعلنة والتعديل المسجل)،
-و`experiments/run_experiment.py` (إعادة تشغيل بأمر واحد، نحو
-دقيقتين)، و`experiments/instances.json` و`experiments/results.csv`
-و`experiments/summary.json`، و`REPORT-EN.md`، و`RESERVATIONS-EN.md`
-أخيرًا.
+و`REPORT-EN.md`. أما `experiments/run_experiment.py`
+و`experiments/instances.json` و`experiments/results.csv`
+و`experiments/summary.json` و`RESERVATIONS-EN.md` فغير موجودة في
+هذا الريبو.
 
 الأطروحة مبنية بناءا على مصادر متعددة من معرفة الانسانية جمعا..

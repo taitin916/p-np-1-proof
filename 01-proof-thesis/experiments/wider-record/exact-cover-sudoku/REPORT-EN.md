@@ -274,9 +274,9 @@ one. The human door is the priced exit from that trap.
    symmetries only.
 
 Files: `PROTOCOL-EN.md` (declared objectives and the recorded
-amendment), `experiments/run_experiment.py` (one-command rerun),
+amendment) and `REPORT-AR.md`. `experiments/run_experiment.py`,
 `experiments/instances.json`, `experiments/results.csv`,
-`experiments/summary.json`, `REPORT-AR.md`, and `RESERVATIONS-EN.md`
-last.
+`experiments/summary.json`, and `RESERVATIONS-EN.md` are not included
+in this repository.
 
 الأطروحة مبنية بناءا على مصادر متعددة من معرفة الانسانية جمعا..

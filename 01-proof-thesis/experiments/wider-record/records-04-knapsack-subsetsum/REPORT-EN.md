@@ -29,7 +29,7 @@ item, or bitset word operation each count as one operation. Rerun with
 - Total 3,880 rows: 2,909 success cases and 971 cases that did not reach
   the ratio. Successes are in `experiments/success_cases.csv`, non-reaching
   cases in `experiments/failure_cases.csv`, and the successful equations
-  are kept separately in `SUCCESS-ARCHIVE.md` and `success_archive.json`.
+  are kept separately in `success_archive.json`.
 
 ## Knapsack equations compared
 

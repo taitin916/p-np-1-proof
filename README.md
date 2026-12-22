@@ -32,7 +32,15 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[⚡ أطروحة الذكاء الفائق — العربية PDF (PAPER-AR.pdf)](PAPER-AR.pdf)**
 - **[📦 Superintelligence package (superintelligence-instantaneous-archive-20261222.zip)](superintelligence-instantaneous-archive-20261222.zip)** — the complete package for this revised thesis.
 
-Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+## 🧪 Try it yourself — experiment guide and famous problem packages / جرّب بنفسك
+
+**Do not take it on trust — run the experiment yourself.** The guide shows, step by step, how to test the equation on famous problems — SAT, the travelling salesman problem, knapsack, graph colouring, exact cover, and subset sum — each as a ready package in the download below. Start small, verify every answer independently, then double the size and watch what changes. Then run the control: put a wrong file in the archive and see full instantaneity break, exactly as the revised superintelligence thesis explains.
+
+- **[🧪 Experiment guide — English (GUIDE-EN.md)](GUIDE-EN.md)** — how to try the equation and the experiments yourself, problem by problem.
+- **[🧪 دليل التجربة — العربية (GUIDE-AR.md)](GUIDE-AR.md)** — كيفية تجربة المعادلة والتجارب بنفسك، مسألة بعد مسألة.
+- **[📦 Guide and famous problems package (experiment-guide-famous-problems-20261222.zip)](experiment-guide-famous-problems-20261222.zip)** — the guide together with the famous problem packages, ready to download and run.
+
+Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -51,6 +59,9 @@ The addition pages are now visible as sections in this repository. Each section 
 - [Superintelligence thesis — English](PAPER-EN.pdf)
 - [Superintelligence thesis — Arabic](PAPER-AR.pdf)
 - [Superintelligence package (ZIP)](superintelligence-instantaneous-archive-20261222.zip)
+- [Experiment guide — English](GUIDE-EN.md)
+- [Experiment guide — Arabic](GUIDE-AR.md)
+- [Guide and famous problems package (ZIP)](experiment-guide-famous-problems-20261222.zip)
 - [Full packages — English](PACKAGES-EN.md)
 - [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)

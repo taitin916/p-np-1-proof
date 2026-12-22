@@ -12,6 +12,21 @@ Files: THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-202
 
 ## Experiments and previous papers
 
+The addition pages are now visible as sections in this repository. Each section page explains its purpose in English and Arabic and links back to this README, the indexes, the thesis PDFs, and the complete pages package.
+
+- [Experiments](experiments/README.md) — the experimental material accompanying the thesis, for following the ideas in practice and comparing them with the formal argument.
+- [Evaluable paper](evaluable-paper/README.md) — the paper presented for direct evaluation: the claim, definitions, construction, and argument steps for a reviewer.
+- [Previous papers](previous-papers/README.md) — earlier papers and formulations, showing how the argument developed before the present thesis.
+- [Demo](demo/README.md) — a guided, presentational route into the work before reading the full thesis.
+- [Story](story/README.md) — the narrative behind the work and how the earlier papers, experiments, and demonstrations led to the present proof.
+
+### Indexes and packages
+
+- [English index](README-EN.md)
+- [Arabic index](README-AR.md)
+- [Complete pages package (ZIP)](p-np-1-proof-pages-20261222.zip)
+- [Earlier additions package (ZIP)](p-np-1-proof-additions-20261222.zip)
+
 p-np-1-proof-additions-20261222.zip contains the additions: experiments, evaluable paper, previous papers, demo, and story.
 
 Try the equation, the proof, and the experiments yourself; discuss them with scientists, researchers, and trusted sources; and return with what you found.

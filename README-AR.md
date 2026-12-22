@@ -10,5 +10,8 @@
 2. `02-deficiency-thesis/` أطروحة القصور: أطروحة ثانية، تطبيق ومثال على تساوي P=NP، حالة الاستعمال القصوى ومعيار قياس النتائج وضبطها نحو هدف ونسبة قصور، مع سكريبتات قابلة للتشغيل وفكرة رفع حزمة بيانات وتشغيلها على الموقع.
 3. `03-closing-circle/` الدائرة المغلقة: كرة المعرفة الكلية، والنظام المطلق، وقصور الأنظمة المصنوعة (بالإنجليزية والعربية، Markdown وPDF؛ ويبقى `03-closing-circle.zip` أيضًا).
 4. `04-human-processor/` P = NP حين يكون الإنسان هو المعالِج (بالإنجليزية والعربية، Markdown وPDF؛ ويبقى `04-human-processor.zip` أيضًا).
+5. [`05-one-additional-factor/`](05-one-additional-factor/) [إضافة عامل واحد إلى المعادلة تساعد البشر على الانتفاع باستعمالها](05-one-additional-factor/ADDING-ONE-FACTOR-AR.md) ([PDF](05-one-additional-factor/ADDING-ONE-FACTOR-AR.pdf)؛ [بالإنجليزية](05-one-additional-factor/ADDING-ONE-FACTOR-EN.md)، [PDF بالإنجليزية](05-one-additional-factor/ADDING-ONE-FACTOR-EN.pdf)؛ ويبقى `05-one-additional-factor.zip` أيضًا).
 
 `CLAIM-AUDIT-EN.md` و`CLAIM-AUDIT-AR.md` هما تدقيق ادعاءات الحزمة.
+"الحق أحق أن يتبع."
+"ما بني على باطل فهو باطل."

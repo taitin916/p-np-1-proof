@@ -1,19 +1,14 @@
-# Experiments and previous papers explaining the theory more deeply
+# Two Thesis Packages for the Website
 
-This English index explains the addition pages in this repository and links to each visible section. Each section page is bilingual (English and Arabic) and links back to the main README, the indexes, the thesis PDFs, and the complete pages package.
+## Author's position
 
-- [Experiments](experiments/README.md) — the experimental material accompanying the thesis, for following the ideas in practice and comparing them with the formal argument.
-- [The evaluable paper](evaluable-paper/README.md) — the paper presented for direct evaluation: the claim, definitions, construction, and argument steps for a reviewer.
-- [Previous papers](previous-papers/README.md) — earlier papers and formulations, showing how the argument developed before the present thesis.
-- [Live demo](demo/README.md) — a guided, presentational route into the work before reading the full thesis.
-- [Committee story](story/README.md) — the narrative behind the work and how the earlier papers, experiments, and demonstrations led to the present proof.
+I present this package as a proof that P = NP in reality and in the human world, as 1 + 1 = 2. I have offered the knowledge I hold, and every reader is free to read it and accept it or not. Whoever accepts only the deficiency equation and uses it has benefited, even if they accept P = NP only within the hypothesis of the deficiency equation.
 
-## Downloads and main pages
+To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py and 01-proof-thesis/experiments/section5-examples/run_examples.py.
 
-- [Main README](README.md)
-- [Arabic index](README-AR.md)
-- [Complete pages package (ZIP)](p-np-1-proof-pages-20261222.zip)
-- [Thesis and proof — English PDF](THESIS-AND-PROOF-EN.pdf)
-- [Thesis and proof — Arabic PDF](THESIS-AND-PROOF-AR.pdf)
+1. `01-proof-thesis/` The proof thesis: the two handwritten pages, deep abstract explanation, equation for building a P=NP=1 system with inclination, goal, and archive. The thesis is a discovery, not an invention or a new proof from nothing.
+2. `02-deficiency-thesis/` The deficiency thesis: a second thesis, an application and example of P=NP equality, the extreme case of use and the criterion for measuring and tuning results toward a goal and deficiency ratio, with runnable scripts and the upload-data-and-run website concept.
+3. `03-closing-circle/` The Closing Circle: the sphere of total knowledge, the absolute system, and the deficiency of built systems (English and Arabic, Markdown and PDF; `03-closing-circle.zip` is kept as well).
+4. `04-human-processor/` P = NP When the Human Is the Processor (English and Arabic, Markdown and PDF; `04-human-processor.zip` is kept as well).
 
-Author: Ali Sheikh — co-authored Humanity
+`CLAIM-AUDIT-EN.md` and `CLAIM-AUDIT-AR.md` are the claim audit for the package.

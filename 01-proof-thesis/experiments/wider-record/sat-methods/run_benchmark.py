@@ -8,8 +8,12 @@ propagations, WalkSAT clause checks, archive recognition price).
 WalkSAT is incomplete: it can witness SAT but never prove UNSAT, so it is
 eligible only for the SAT-witness goal, never for verdict goals.
 
-SATLIB tarballs are read from the sibling objectives package if present
-(not redistributed here); generated families always run. Seed fixed.
+The SATLIB files are not included in this repository.  For the
+reader's reference only, the recorded SATLIB rows are in
+../records-02-main-archive/data/sat_rows.json; this script does
+not read that file.  Re-solving from scratch requires the reader
+to place the SATLIB files in data/ themselves.  Generated
+families always run. Seed fixed.
 """
 import random, json, hashlib, statistics, os, tarfile, sys, time
 sys.setrecursionlimit(10000)
@@ -233,9 +237,7 @@ def parse_cnf(text):
     return n, clauses
 
 def load_satlib(fname, count):
-    for base in (os.path.join(ROOT, 'data'),
-                 os.path.join(os.path.dirname(ROOT),
-                              'sat-unsat-objectives-20261222', 'data')):
+    for base in (os.path.join(ROOT, 'data'),):
         path = os.path.join(base, fname)
         if os.path.exists(path):
             out = []

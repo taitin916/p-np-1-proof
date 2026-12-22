@@ -8,6 +8,23 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 
 <p align="center"><img src="1e64185f-9c84-4581-bf5a-a2eb03905810_1_6qrv.jpg" alt="English handwritten proof" width="700"></p>
 
+## 🚀 Quick access — every section / وصول سريع
+
+| Section | English | العربية | Package |
+|---|---|---|---|
+| 📖 **Large Thesis (50 pages)** | [PDF](THESIS-LARGE-EN.pdf) · [Read online](THESIS-LARGE-EN.md) | [الأطروحة والبرهان](THESIS-AND-PROOF-AR.pdf) | [Complete ZIP](raw-complete-thesis-20261222.zip) |
+| 📦 **Full packages** | [PACKAGES-EN](PACKAGES-EN.md) | [PACKAGES-AR](PACKAGES-AR.md) | [Pages ZIP](p-np-1-proof-pages-20261222.zip) |
+| ⚡ **Superintelligence thesis** | [PAPER-EN](PAPER-EN.pdf) | [PAPER-AR](PAPER-AR.pdf) | [ZIP](superintelligence-instantaneous-archive-20261222.zip) |
+| 🧪 **Try it yourself** | [GUIDE-EN](GUIDE-EN.md) | [GUIDE-AR](GUIDE-AR.md) | [Famous problems ZIP](experiment-guide-famous-problems-20261222.zip) |
+| 🔬 **SAT methods comparison** | [English PDF](sat-methods/PAPER-EN.pdf) | [العربية PDF](sat-methods/PAPER-AR.pdf) | [ZIP](sat-methods-comparison-20261222.zip) · [Section](sat-methods/README.md) |
+| 🌐 **Sphere — threads and keys** | [English PDF](sphere/PAPER-EN.pdf) | [العربية PDF](sphere/PAPER-AR.pdf) | [ZIP](sphere-threads-keys-20261222.zip) · [Section](sphere/README.md) |
+| 🧫 **Experiments** | [Section](experiments/README.md) | [القسم](experiments/README.md) | [Additions ZIP](p-np-1-proof-additions-20261222.zip) |
+| 📄 **Evaluable paper** | [Section](evaluable-paper/README.md) | [القسم](evaluable-paper/README.md) | — |
+| 📚 **Previous papers** | [Section](previous-papers/README.md) | [القسم](previous-papers/README.md) | — |
+| 🎬 **Demo** | [Section](demo/README.md) | [القسم](demo/README.md) | — |
+| 📖 **Story** | [Section](story/README.md) | [القسم](story/README.md) | — |
+| 🗂️ **Indexes** | [README-EN](README-EN.md) | [README-AR](README-AR.md) | — |
+
 ## 📖 The Large Thesis — 50 pages
 
 **The complete, expanded thesis is presented here, clearly and in full. Start with it:**
@@ -49,7 +66,16 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[📦 SAT methods package (sat-methods-comparison-20261222.zip)](sat-methods-comparison-20261222.zip)**
 - [SAT methods section page](sat-methods/README.md)
 
-Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, sat-methods/PAPER-EN.pdf, sat-methods/PAPER-AR.pdf, sat-methods-comparison-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+## 🌐 Sphere — threads and keys / الكرة — الخيوط والمفاتيح
+
+**Section: [sphere/](sphere/README.md)** — the sphere paper: the sphere, its threads, and its keys — how the threads of the problem are gathered on the sphere and how the right key opens the solution at once. Placed in its own folder to avoid colliding with the same-named papers in the root and in `sat-methods/`.
+
+- **[🌐 Sphere paper — English PDF](sphere/PAPER-EN.pdf)**
+- **[🌐 ورقة الكرة — العربية PDF](sphere/PAPER-AR.pdf)**
+- **[📦 Sphere package (sphere-threads-keys-20261222.zip)](sphere-threads-keys-20261222.zip)**
+- [Sphere section page](sphere/README.md)
+
+Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, sat-methods/PAPER-EN.pdf, sat-methods/PAPER-AR.pdf, sat-methods-comparison-20261222.zip, sphere/PAPER-EN.pdf, sphere/PAPER-AR.pdf, sphere-threads-keys-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -75,6 +101,10 @@ The addition pages are now visible as sections in this repository. Each section 
 - [SAT methods — English PDF](sat-methods/PAPER-EN.pdf)
 - [SAT methods — Arabic PDF](sat-methods/PAPER-AR.pdf)
 - [SAT methods package (ZIP)](sat-methods-comparison-20261222.zip)
+- [Sphere — section](sphere/README.md)
+- [Sphere — English PDF](sphere/PAPER-EN.pdf)
+- [Sphere — Arabic PDF](sphere/PAPER-AR.pdf)
+- [Sphere package (ZIP)](sphere-threads-keys-20261222.zip)
 - [Full packages — English](PACKAGES-EN.md)
 - [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)

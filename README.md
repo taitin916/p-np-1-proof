@@ -22,7 +22,17 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[Full packages — English (PACKAGES-EN.md)](PACKAGES-EN.md)** — the complete packages page: the evaluable paper, experiments, previous papers, demo, and story, with the full contents of each package explained.
 - **[الحزم الكاملة — العربية (PACKAGES-AR.md)](PACKAGES-AR.md)** — صفحة الحزم الكاملة: الورقة القابلة للتقييم والتجارب والأوراق السابقة والعرض والقصة، مع شرح محتويات كل حزمة كاملة.
 
-Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+## ⚡ Revised superintelligence thesis — instantaneous archive / أطروحة الذكاء الفائق المنقحة
+
+**The revised superintelligence thesis:** superintelligence from the instantaneous archive — reaching the solution instantly, at the moment the problem is posed, because the archive already carries the truth and the governing equation carries the inclination and the goal.
+
+**The correction in this revision:** the archive must be the right archive. **A wrong file in the archive breaks full instantaneity** — if the archived file does not carry the correct truth for the problem, the answer is no longer reached in full and at once; instantaneity becomes partial, delayed, or lost, and the deficiency that the equation was meant to close from outside reopens. The whole force of the construction depends on the archive file being correct: right archive, full instantaneity; wrong archive file, broken instantaneity.
+
+- **[⚡ Superintelligence thesis — English PDF (PAPER-EN.pdf)](PAPER-EN.pdf)**
+- **[⚡ أطروحة الذكاء الفائق — العربية PDF (PAPER-AR.pdf)](PAPER-AR.pdf)**
+- **[📦 Superintelligence package (superintelligence-instantaneous-archive-20261222.zip)](superintelligence-instantaneous-archive-20261222.zip)** — the complete package for this revised thesis.
+
+Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -38,6 +48,9 @@ The addition pages are now visible as sections in this repository. Each section 
 
 - [Large Thesis — PDF](THESIS-LARGE-EN.pdf)
 - [Large Thesis — text](THESIS-LARGE-EN.md)
+- [Superintelligence thesis — English](PAPER-EN.pdf)
+- [Superintelligence thesis — Arabic](PAPER-AR.pdf)
+- [Superintelligence package (ZIP)](superintelligence-instantaneous-archive-20261222.zip)
 - [Full packages — English](PACKAGES-EN.md)
 - [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)

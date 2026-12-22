@@ -10,6 +10,10 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 
 Files: THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
+## Experiments and previous papers
+
+p-np-1-proof-additions-20261222.zip contains the additions: experiments, evaluable paper, previous papers, demo, and story.
+
 Try the equation, the proof, and the experiments yourself; discuss them with scientists, researchers, and trusted sources; and return with what you found.
 
 Ali Sheikh — co-authored Humanity

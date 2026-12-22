@@ -19,7 +19,7 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 | 🧪 **Try it yourself** | [GUIDE-EN](GUIDE-EN.md) | [GUIDE-AR](GUIDE-AR.md) | [Famous problems ZIP](experiment-guide-famous-problems-20261222.zip) |
 | 🔬 **SAT methods comparison** | [English PDF](sat-methods/PAPER-EN.pdf) | [العربية PDF](sat-methods/PAPER-AR.pdf) | [ZIP](sat-methods-comparison-20261222.zip) · [Section](sat-methods/README.md) |
 | 🌐 **Sphere — threads and keys** | [English PDF](sphere/PAPER-EN.pdf) | [العربية PDF](sphere/PAPER-AR.pdf) | [ZIP](sphere-threads-keys-20261222.zip) · [Section](sphere/README.md) |
-| 🧫 **Experiments** | [Section](experiments/README.md) | [القسم](experiments/README.md) | [Additions ZIP](p-np-1-proof-additions-20261222.zip) |
+| 🧫 **Experiments** | [Section](experiments/README.md) | [القسم](experiments/README.md) | [Additions ZIP](p-np-1-proof-additions-20261222.zip)  - [EN](EXPERIMENTS-EN.md) - [AR](EXPERIMENTS-AR.md) - [Review ZIP](experiments-review-package-20261222.zip)|
 | 📄 **Evaluable paper** | [Section](evaluable-paper/README.md) | [القسم](evaluable-paper/README.md) | — |
 | 📚 **Previous papers** | [Section](previous-papers/README.md) | [القسم](previous-papers/README.md) | — |
 | 🎬 **Demo** | [Section](demo/README.md) | [القسم](demo/README.md) | — |

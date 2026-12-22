@@ -103,7 +103,7 @@ from them, not from zero.
 ## 5. Failures, named
 
 95 equations failed the 0.01% rule and are registered with reasons in
-`FAILURE-REGISTER.md` / `.csv`. The nearest misses:
+`FAILURE-REGISTER.csv`. The nearest misses:
 
 | Equation | Successes | Median deficiency | Kept out by |
 |---|---:|---:|---|
@@ -123,7 +123,7 @@ goal, or archive policy before it can reach 0.01%.
 
 ## 6. How the archive grows
 
-`archive/SUCCESS-ARCHIVE.md` and `.json` contain only archived equations and
+`archive/SUCCESS-ARCHIVE.json` contains only archived equations and
 their success cases. A new equation is added only after meeting the same
 declared rule on a declared family; its failures, if any, are registered
 separately. Re-run everything with:

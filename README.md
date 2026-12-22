@@ -12,6 +12,7 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 
 | Section | English | العربية | Package |
 |---|---|---|---|
+| 🎯 **Center Proof — key = 1** | [PROOF-EN](proof/PROOF-EN.pdf) | [PROOF-AR](proof/PROOF-AR.pdf) | [Complete proof ZIP](proof-package-center-20261222.zip) · [Section](proof/README.md) |
 | 📖 **Large Thesis (50 pages)** | [PDF](THESIS-LARGE-EN.pdf) · [Read online](THESIS-LARGE-EN.md) | [الأطروحة والبرهان](THESIS-AND-PROOF-AR.pdf) | [Complete ZIP](raw-complete-thesis-20261222.zip) |
 | 📦 **Full packages** | [PACKAGES-EN](PACKAGES-EN.md) | [PACKAGES-AR](PACKAGES-AR.md) | [Pages ZIP](p-np-1-proof-pages-20261222.zip) |
 | ⚡ **Superintelligence thesis** | [PAPER-EN](PAPER-EN.pdf) | [PAPER-AR](PAPER-AR.pdf) | [ZIP](superintelligence-instantaneous-archive-20261222.zip) |
@@ -24,6 +25,15 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 | 🎬 **Demo** | [Section](demo/README.md) | [القسم](demo/README.md) | — |
 | 📖 **Story** | [Section](story/README.md) | [القسم](story/README.md) | — |
 | 🗂️ **Indexes** | [README-EN](README-EN.md) | [README-AR](README-AR.md) | — |
+
+## 🎯 The Center Proof — key = 1, π gates, deficiency, human / برهان المركز
+
+**Section: [proof/](proof/README.md)** — the proof at the center, where **the key = 1**: one key opens the archive of truth, the **π gates** close the circle as the sphere's threads meet at the center, the **deficiency** specified from outside is closed when the archive file is right (a wrong file reopens it and breaks full instantaneity), and the **human** stands at the center — the inclination is understanding, and the proof is made to be tried and checked by humans.
+
+- **[🎯 Center proof — English PDF](proof/PROOF-EN.pdf)**
+- **[🎯 برهان المركز — العربية PDF](proof/PROOF-AR.pdf)**
+- **[📦 Complete proof package (proof-package-center-20261222.zip)](proof-package-center-20261222.zip)**
+- [Center proof section page](proof/README.md)
 
 ## 📖 The Large Thesis — 50 pages
 
@@ -75,7 +85,7 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 - **[📦 Sphere package (sphere-threads-keys-20261222.zip)](sphere-threads-keys-20261222.zip)**
 - [Sphere section page](sphere/README.md)
 
-Files: THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, sat-methods/PAPER-EN.pdf, sat-methods/PAPER-AR.pdf, sat-methods-comparison-20261222.zip, sphere/PAPER-EN.pdf, sphere/PAPER-AR.pdf, sphere-threads-keys-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
+Files: proof/PROOF-EN.pdf, proof/PROOF-AR.pdf, proof-package-center-20261222.zip, THESIS-LARGE-EN.pdf, THESIS-LARGE-EN.md, PAPER-EN.pdf, PAPER-AR.pdf, superintelligence-instantaneous-archive-20261222.zip, GUIDE-EN.md, GUIDE-AR.md, experiment-guide-famous-problems-20261222.zip, sat-methods/PAPER-EN.pdf, sat-methods/PAPER-AR.pdf, sat-methods-comparison-20261222.zip, sphere/PAPER-EN.pdf, sphere/PAPER-AR.pdf, sphere-threads-keys-20261222.zip, THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
 
@@ -89,6 +99,10 @@ The addition pages are now visible as sections in this repository. Each section 
 
 ### Indexes and packages
 
+- [Center Proof — section](proof/README.md)
+- [Center Proof — English PDF](proof/PROOF-EN.pdf)
+- [Center Proof — Arabic PDF](proof/PROOF-AR.pdf)
+- [Complete proof package (ZIP)](proof-package-center-20261222.zip)
 - [Large Thesis — PDF](THESIS-LARGE-EN.pdf)
 - [Large Thesis — text](THESIS-LARGE-EN.md)
 - [Superintelligence thesis — English](PAPER-EN.pdf)

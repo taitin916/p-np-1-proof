@@ -8,6 +8,13 @@ The thesis is the proof. The inclination is understanding. The goal is a complet
 
 <p align="center"><img src="1e64185f-9c84-4581-bf5a-a2eb03905810_1_6qrv.jpg" alt="English handwritten proof" width="700"></p>
 
+## Full packages / الحزم الكاملة
+
+**Start here for the complete work, package by package:**
+
+- **[Full packages — English (PACKAGES-EN.md)](PACKAGES-EN.md)** — the complete packages page: the evaluable paper, experiments, previous papers, demo, and story, with the full contents of each package explained.
+- **[الحزم الكاملة — العربية (PACKAGES-AR.md)](PACKAGES-AR.md)** — صفحة الحزم الكاملة: الورقة القابلة للتقييم والتجارب والأوراق السابقة والعرض والقصة، مع شرح محتويات كل حزمة كاملة.
+
 Files: THESIS-AND-PROOF-EN.pdf, THESIS-AND-PROOF-AR.pdf, raw-complete-thesis-20261222.zip (complete package: paper, experiments, sources, reservations last).
 
 ## Experiments and previous papers
@@ -22,6 +29,8 @@ The addition pages are now visible as sections in this repository. Each section 
 
 ### Indexes and packages
 
+- [Full packages — English](PACKAGES-EN.md)
+- [Full packages — Arabic](PACKAGES-AR.md)
 - [English index](README-EN.md)
 - [Arabic index](README-AR.md)
 - [Complete pages package (ZIP)](p-np-1-proof-pages-20261222.zip)

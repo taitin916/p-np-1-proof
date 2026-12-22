@@ -147,7 +147,7 @@ I have presented the information I have, and every person is free to read it and
 4. [`03-closing-circle/`](03-closing-circle/) The Closing Circle: the sphere of total knowledge, the absolute system, and the deficiency of built systems (English and Arabic, Markdown and PDF; `03-closing-circle.zip` is kept as well).
 5. [`04-human-processor/`](04-human-processor/) When the Human Is the Processor: Superintelligence or the Sphere of Total Knowledge; the human is the processor, the analyser, and the passer of the data, and the system that contains him is two-stage (English and Arabic, Markdown and PDF; `04-human-processor.zip` is kept as well).
 6. [`05-one-additional-factor/`](05-one-additional-factor/) Adding One Additional Factor to the Equation: confirmation as the additional factor, human decision as the confirmation stage, the decision archive, and the two-step key, with the reader package and its PDF (English and Arabic, Markdown and PDF; `05-one-additional-factor.zip` is kept as well).
-7. [`Human-Decision-EN.md`](Human-Decision-EN.md) Human Decision and the Additional Factor, in English; [`Human-Decision-AR.md`](Human-Decision-AR.md) in Arabic.
+7. [`Human-Decision-EN.md`](Human-Decision-EN.md) Human Decision and the Additional Factor, in English.
 
 Beside the numbered packages are the claim audit, [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) / [`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md), and [`MANIFEST.txt`](MANIFEST.txt) with package checksums.
 

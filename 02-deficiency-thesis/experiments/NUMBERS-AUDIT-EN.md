@@ -1,0 +1,99 @@
+# Numbers audit — Deficiency thesis, SPEC sections 7-9 and CDCL scaling
+
+Every number in SPEC-EN.md sections 7, 8, and 9, where it regenerates
+from, and the one number that does not. Run from this folder and `../code`:
+
+    python3 run_sat_example.py        # section 8 table + graph, ~25 s
+    python3 cdcl_scaling.py           # CDCL baseline scaling, ~2 s
+    python3 -m unittest test_deficiency_equation   # in ../code, 5 tests
+
+`run_sat_example.py` needs matplotlib for `comparison-graph.png`;
+everything else is the Python standard library. Seed 20261222 throughout.
+
+## Section 8 measured SAT comparison — backed, one row excepted
+
+`run_sat_example.py` regenerates `results.csv`, `results.json`, and
+`comparison-graph.png`: 100 random 3-SAT instances at ratio 4.26
+(60 x 30 variables, 40 x 40), four exact DPLL inclinations, declared
+20,000-node cap never reached, witnesses checked clause by clause.
+
+| Method | SPEC median effort | Regenerated |
+|---|---:|---:|
+| DPLL majority | 42,912 | 42,912 |
+| DPLL Jeroslow-Wang | 35,985 | 35,985 |
+| DPLL first | 142,020 | 142,020 |
+| DPLL random | 172,004 | **192,837** |
+| Archive majority, r = 20 | 2,545 | 2,545 (2,544.9) |
+| Archive majority, r = 100 | 828 | 828 (827.67) |
+
+Failures 0 and deficiency 0 in every row, as stated. Derived numbers:
+Jeroslow-Wang at 0.839 of majority median effort (35,985 / 42,912),
+archive ratios 0.059 at r = 20 and 0.019 at r = 100, Wilson 95% upper
+bound 3.70% for 0 failures in 100: all regenerate from `results.json`.
+
+**Unbacked: the DPLL random median, 172,004.** The original script seeded
+the random inclination with Python's `hash()`, which changes between
+processes, so that row never regenerated for a stranger. The included
+script derives the seed stably (SHA-256 of case and inclination), under
+which the median is 192,837. SPEC-EN.md and SPEC-AR.md should be updated
+to 192,837 (and the PDFs rebuilt), or the row dropped; every other
+section 8 number stands as printed.
+
+## Section 7 worked example — backed
+
+1 failure in 10,000 gives delta = 0.0001, eta = 99.99%, Wilson 95%
+interval 0.0000177 to 0.0005663: regenerated in `results.json` under
+`worked_threshold` and by `code/deficiency_equation.py`
+(`wilson_interval`). The effort illustration (40,000 vs 50,000 operations,
+rho = 0.8, lambda = 0, 20% saving; 10,000 operations with 20 failures,
+delta = 0.002, not selected) is arithmetic on the section 4 definitions
+implemented in `code/deficiency_equation.py` (`effort_ratio`,
+`effort_loss`, `select_method`).
+
+## Section 9 reference implementation — backed
+
+`../code/deficiency_equation.py` implements decision, maximization, and
+minimization deficiency, aggregate deficiency, Wilson intervals,
+E = 1 + R, effort ratio and loss, archive mean effort and breakeven,
+exact key value, constrained method selection, and the default 0.01%
+success test. `../code/test_deficiency_equation.py` checks the SAT
+arithmetic, archive formula, exact gate, and constrained selection:
+5 tests, all passing.
+
+## CDCL baseline scaling (new, beside section 8)
+
+`cdcl_scaling.py` adds the missing CDCL baseline: watched-literal CDCL
+(1-UIP learning, VSIDS-style activity, phase saving, Luby restarts)
+against the named reference DPLL-majority, same instances, random 3-SAT
+at ratio 4.26, seed 20261222, effort in declared literal inspections for
+both methods. Per-instance rows are in `cdcl-scaling.csv` (220 rows);
+the summary is `cdcl-scaling-summary.json`.
+
+| n | Cases | SAT | CDCL median effort | DPLL-majority median | rho | lambda | delta | Verdict |
+|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 25 | 40 | 27 | 905 | 20,718 | 0.0437 | 0 | 0 | PASS-observed |
+| 35 | 40 | 27 | 1,555 | 43,725 | 0.0356 | 0 | 0 | PASS-observed |
+| 45 | 30 | 19 | 3,622 | 195,612 | 0.0185 | 0 | 0 | PASS-observed |
+
+Delta is the failed-or-unverified fraction (SAT witnesses checked clause
+by clause; the two exact verdicts agreed on every instance, and the CDCL
+solver was additionally checked against brute force on 500 small
+instances before the run). Lambda = max(0, rho - 1) = 0 at every size:
+no effort loss against the reference, and the saving grows with size.
+Verdict PASS-observed means delta = 0 <= delta_max = 0.0001 on the
+sample; the Wilson 95% upper bounds (0.088 at n = 25/35, 0.114 at
+n = 45) mean the population rate at or below 0.01% is not established by
+samples this size, per SPEC section 6.10. One declared asymmetry: CDCL
+effort counts watched-literal examinations while DPLL effort counts
+full clause scans, so rho compares two propagation architectures under
+one literal-inspection unit, not inclination alone.
+
+## Provenance and repairs
+
+`run_sat_example.py` and `../code/` come from the deficiency records
+package (`01-equation-spec`), with scrub damage repaired before
+inclusion (`hashlib`/`fingerprint` identifiers and the seed 20261222
+restored; the unstable `hash()` seed replaced as noted above) and data
+regenerated by running the repaired script. `cdcl_scaling.py` is new.
+The 8 runnable examples under `../examples/` are verified separately by
+`../scripts/run_all.py` and `../scripts/test_examples.py`.

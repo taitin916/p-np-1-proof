@@ -1,0 +1,961 @@
+problem,family,instance,size,fingerprint,truth,method,inclination,verdict,correct,ops,nodes,best_ops,efficiency,deficiency,deficiency_percent,success,failure_reason
+colouring,planted-3col,0,"n=40,k=3",7247ca5a09890476,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1265,40,515,0.40711462,0.59288538,59.288538,False,effort-deficiency-above-0.01%
+colouring,planted-3col,0,"n=40,k=3",7247ca5a09890476,SAT,degree,static descending-degree vertex order,SAT,True,515,41,515,1.0,0.0,0.0,True,
+colouring,planted-3col,0,"n=40,k=3",7247ca5a09890476,SAT,input,input vertex order,SAT,True,6463,324,515,0.07968436,0.92031564,92.031564,False,effort-deficiency-above-0.01%
+colouring,planted-3col,0,"n=40,k=3",7247ca5a09890476,SAT,random,seeded random static order,CAPPED,False,96608,5001,515,0.0,1.0,100.0,False,capped
+colouring,planted-3col,1,"n=40,k=3",d80fe9bee9d5e357,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1237,40,621,0.50202102,0.49797898,49.797898,False,effort-deficiency-above-0.01%
+colouring,planted-3col,1,"n=40,k=3",d80fe9bee9d5e357,SAT,degree,static descending-degree vertex order,SAT,True,621,46,621,1.0,0.0,0.0,True,
+colouring,planted-3col,1,"n=40,k=3",d80fe9bee9d5e357,SAT,input,input vertex order,CAPPED,False,81802,5001,621,0.0,1.0,100.0,False,capped
+colouring,planted-3col,1,"n=40,k=3",d80fe9bee9d5e357,SAT,random,seeded random static order,SAT,True,35663,1758,621,0.01741301,0.98258699,98.258699,False,effort-deficiency-above-0.01%
+colouring,planted-3col,2,"n=40,k=3",412b98eedcc932e6,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1264,40,485,0.38370253,0.61629747,61.629747,False,effort-deficiency-above-0.01%
+colouring,planted-3col,2,"n=40,k=3",412b98eedcc932e6,SAT,degree,static descending-degree vertex order,SAT,True,485,40,485,1.0,0.0,0.0,True,
+colouring,planted-3col,2,"n=40,k=3",412b98eedcc932e6,SAT,input,input vertex order,CAPPED,False,95457,5001,485,0.0,1.0,100.0,False,capped
+colouring,planted-3col,2,"n=40,k=3",412b98eedcc932e6,SAT,random,seeded random static order,SAT,True,28628,1547,485,0.01694146,0.98305854,98.305854,False,effort-deficiency-above-0.01%
+colouring,planted-3col,3,"n=40,k=3",14ba57b50b0ca651,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1283,40,1283,1.0,0.0,0.0,True,
+colouring,planted-3col,3,"n=40,k=3",14ba57b50b0ca651,SAT,degree,static descending-degree vertex order,SAT,True,1731,86,1283,0.74119006,0.25880994,25.880994,False,effort-deficiency-above-0.01%
+colouring,planted-3col,3,"n=40,k=3",14ba57b50b0ca651,SAT,input,input vertex order,CAPPED,False,114357,5001,1283,0.0,1.0,100.0,False,capped
+colouring,planted-3col,3,"n=40,k=3",14ba57b50b0ca651,SAT,random,seeded random static order,SAT,True,36077,1453,1283,0.03556282,0.96443718,96.443718,False,effort-deficiency-above-0.01%
+colouring,planted-3col,4,"n=40,k=3",da1eac68355e7529,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1312,40,712,0.54268293,0.45731707,45.731707,False,effort-deficiency-above-0.01%
+colouring,planted-3col,4,"n=40,k=3",da1eac68355e7529,SAT,degree,static descending-degree vertex order,SAT,True,712,46,712,1.0,0.0,0.0,True,
+colouring,planted-3col,4,"n=40,k=3",da1eac68355e7529,SAT,input,input vertex order,SAT,True,1107,63,712,0.64317977,0.35682023,35.682023,False,effort-deficiency-above-0.01%
+colouring,planted-3col,4,"n=40,k=3",da1eac68355e7529,SAT,random,seeded random static order,SAT,True,13733,624,712,0.05184592,0.94815408,94.815408,False,effort-deficiency-above-0.01%
+colouring,planted-3col,5,"n=40,k=3",3959e21c1237b98c,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1286,40,648,0.50388802,0.49611198,49.611198,False,effort-deficiency-above-0.01%
+colouring,planted-3col,5,"n=40,k=3",3959e21c1237b98c,SAT,degree,static descending-degree vertex order,SAT,True,648,45,648,1.0,0.0,0.0,True,
+colouring,planted-3col,5,"n=40,k=3",3959e21c1237b98c,SAT,input,input vertex order,SAT,True,849,55,648,0.76325088,0.23674912,23.674912,False,effort-deficiency-above-0.01%
+colouring,planted-3col,5,"n=40,k=3",3959e21c1237b98c,SAT,random,seeded random static order,SAT,True,34957,1466,648,0.01853706,0.98146294,98.146294,False,effort-deficiency-above-0.01%
+colouring,planted-3col,6,"n=40,k=3",302fc63086e166d6,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1244,40,778,0.62540193,0.37459807,37.459807,False,effort-deficiency-above-0.01%
+colouring,planted-3col,6,"n=40,k=3",302fc63086e166d6,SAT,degree,static descending-degree vertex order,SAT,True,778,53,778,1.0,0.0,0.0,True,
+colouring,planted-3col,6,"n=40,k=3",302fc63086e166d6,SAT,input,input vertex order,SAT,True,5955,302,778,0.13064652,0.86935348,86.935348,False,effort-deficiency-above-0.01%
+colouring,planted-3col,6,"n=40,k=3",302fc63086e166d6,SAT,random,seeded random static order,SAT,True,84010,4760,778,0.0092608,0.9907392,99.07392,False,effort-deficiency-above-0.01%
+colouring,planted-3col,7,"n=40,k=3",40581c2c534393e5,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1291,40,1195,0.92563904,0.07436096,7.436096,False,effort-deficiency-above-0.01%
+colouring,planted-3col,7,"n=40,k=3",40581c2c534393e5,SAT,degree,static descending-degree vertex order,SAT,True,1195,67,1195,1.0,0.0,0.0,True,
+colouring,planted-3col,7,"n=40,k=3",40581c2c534393e5,SAT,input,input vertex order,SAT,True,1349,72,1195,0.88584136,0.11415864,11.415864,False,effort-deficiency-above-0.01%
+colouring,planted-3col,7,"n=40,k=3",40581c2c534393e5,SAT,random,seeded random static order,SAT,True,19551,886,1195,0.06112219,0.93887781,93.887781,False,effort-deficiency-above-0.01%
+colouring,planted-3col,8,"n=40,k=3",01feebdc0ec600ae,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1309,40,687,0.52482811,0.47517189,47.517189,False,effort-deficiency-above-0.01%
+colouring,planted-3col,8,"n=40,k=3",01feebdc0ec600ae,SAT,degree,static descending-degree vertex order,SAT,True,3769,145,687,0.18227647,0.81772353,81.772353,False,effort-deficiency-above-0.01%
+colouring,planted-3col,8,"n=40,k=3",01feebdc0ec600ae,SAT,input,input vertex order,SAT,True,687,47,687,1.0,0.0,0.0,True,
+colouring,planted-3col,8,"n=40,k=3",01feebdc0ec600ae,SAT,random,seeded random static order,SAT,True,6321,261,687,0.10868533,0.89131467,89.131467,False,effort-deficiency-above-0.01%
+colouring,planted-3col,9,"n=40,k=3",11620bee1a97504c,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1300,40,670,0.51538462,0.48461538,48.461538,False,effort-deficiency-above-0.01%
+colouring,planted-3col,9,"n=40,k=3",11620bee1a97504c,SAT,degree,static descending-degree vertex order,SAT,True,670,45,670,1.0,0.0,0.0,True,
+colouring,planted-3col,9,"n=40,k=3",11620bee1a97504c,SAT,input,input vertex order,SAT,True,16776,746,670,0.03993801,0.96006199,96.006199,False,effort-deficiency-above-0.01%
+colouring,planted-3col,9,"n=40,k=3",11620bee1a97504c,SAT,random,seeded random static order,SAT,True,3581,177,670,0.18709858,0.81290142,81.290142,False,effort-deficiency-above-0.01%
+colouring,planted-3col,10,"n=40,k=3",74e9a1b70ac7df82,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1271,40,747,0.5877262,0.4122738,41.22738,False,effort-deficiency-above-0.01%
+colouring,planted-3col,10,"n=40,k=3",74e9a1b70ac7df82,SAT,degree,static descending-degree vertex order,SAT,True,747,49,747,1.0,0.0,0.0,True,
+colouring,planted-3col,10,"n=40,k=3",74e9a1b70ac7df82,SAT,input,input vertex order,SAT,True,13788,722,747,0.05417755,0.94582245,94.582245,False,effort-deficiency-above-0.01%
+colouring,planted-3col,10,"n=40,k=3",74e9a1b70ac7df82,SAT,random,seeded random static order,SAT,True,1785,93,747,0.41848739,0.58151261,58.151261,False,effort-deficiency-above-0.01%
+colouring,planted-3col,11,"n=40,k=3",7d2d71512f23be7e,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1266,40,1236,0.97630332,0.02369668,2.369668,False,effort-deficiency-above-0.01%
+colouring,planted-3col,11,"n=40,k=3",7d2d71512f23be7e,SAT,degree,static descending-degree vertex order,SAT,True,1236,68,1236,1.0,0.0,0.0,True,
+colouring,planted-3col,11,"n=40,k=3",7d2d71512f23be7e,SAT,input,input vertex order,SAT,True,1967,110,1236,0.62836807,0.37163193,37.163193,False,effort-deficiency-above-0.01%
+colouring,planted-3col,11,"n=40,k=3",7d2d71512f23be7e,SAT,random,seeded random static order,SAT,True,13461,686,1236,0.09182082,0.90817918,90.817918,False,effort-deficiency-above-0.01%
+colouring,planted-3col,12,"n=40,k=3",e8fbf99a62df4864,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1283,40,925,0.72096648,0.27903352,27.903352,False,effort-deficiency-above-0.01%
+colouring,planted-3col,12,"n=40,k=3",e8fbf99a62df4864,SAT,degree,static descending-degree vertex order,SAT,True,925,55,925,1.0,0.0,0.0,True,
+colouring,planted-3col,12,"n=40,k=3",e8fbf99a62df4864,SAT,input,input vertex order,SAT,True,8491,393,925,0.10893888,0.89106112,89.106112,False,effort-deficiency-above-0.01%
+colouring,planted-3col,12,"n=40,k=3",e8fbf99a62df4864,SAT,random,seeded random static order,SAT,True,5564,233,925,0.1662473,0.8337527,83.37527,False,effort-deficiency-above-0.01%
+colouring,planted-3col,13,"n=40,k=3",8b37c61349681fde,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1261,40,1261,1.0,0.0,0.0,True,
+colouring,planted-3col,13,"n=40,k=3",8b37c61349681fde,SAT,degree,static descending-degree vertex order,SAT,True,4165,172,1261,0.3027611,0.6972389,69.72389,False,effort-deficiency-above-0.01%
+colouring,planted-3col,13,"n=40,k=3",8b37c61349681fde,SAT,input,input vertex order,SAT,True,2269,122,1261,0.55575143,0.44424857,44.424857,False,effort-deficiency-above-0.01%
+colouring,planted-3col,13,"n=40,k=3",8b37c61349681fde,SAT,random,seeded random static order,SAT,True,59413,3080,1261,0.02122431,0.97877569,97.877569,False,effort-deficiency-above-0.01%
+colouring,planted-3col,14,"n=40,k=3",5bc79f8cfe3c67a7,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1306,40,1306,1.0,0.0,0.0,True,
+colouring,planted-3col,14,"n=40,k=3",5bc79f8cfe3c67a7,SAT,degree,static descending-degree vertex order,SAT,True,1480,72,1306,0.88243243,0.11756757,11.756757,False,effort-deficiency-above-0.01%
+colouring,planted-3col,14,"n=40,k=3",5bc79f8cfe3c67a7,SAT,input,input vertex order,SAT,True,6211,289,1306,0.2102721,0.7897279,78.97279,False,effort-deficiency-above-0.01%
+colouring,planted-3col,14,"n=40,k=3",5bc79f8cfe3c67a7,SAT,random,seeded random static order,SAT,True,5945,260,1306,0.2196804,0.7803196,78.03196,False,effort-deficiency-above-0.01%
+colouring,planted-3col,15,"n=40,k=3",aaf892ce1f7135ee,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1314,40,928,0.70624049,0.29375951,29.375951,False,effort-deficiency-above-0.01%
+colouring,planted-3col,15,"n=40,k=3",aaf892ce1f7135ee,SAT,degree,static descending-degree vertex order,SAT,True,928,54,928,1.0,0.0,0.0,True,
+colouring,planted-3col,15,"n=40,k=3",aaf892ce1f7135ee,SAT,input,input vertex order,SAT,True,7544,336,928,0.12301166,0.87698834,87.698834,False,effort-deficiency-above-0.01%
+colouring,planted-3col,15,"n=40,k=3",aaf892ce1f7135ee,SAT,random,seeded random static order,SAT,True,5569,249,928,0.16663674,0.83336326,83.336326,False,effort-deficiency-above-0.01%
+colouring,dense-3col,0,"n=40,k=3",26150875db2f2b1f,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1477,40,697,0.47190251,0.52809749,52.809749,False,effort-deficiency-above-0.01%
+colouring,dense-3col,0,"n=40,k=3",26150875db2f2b1f,SAT,degree,static descending-degree vertex order,SAT,True,697,40,697,1.0,0.0,0.0,True,
+colouring,dense-3col,0,"n=40,k=3",26150875db2f2b1f,SAT,input,input vertex order,SAT,True,2373,94,697,0.29372103,0.70627897,70.627897,False,effort-deficiency-above-0.01%
+colouring,dense-3col,0,"n=40,k=3",26150875db2f2b1f,SAT,random,seeded random static order,SAT,True,7499,250,697,0.09294573,0.90705427,90.705427,False,effort-deficiency-above-0.01%
+colouring,dense-3col,1,"n=40,k=3",6ca8ecc93c1e9cad,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1514,40,734,0.48480845,0.51519155,51.519155,False,effort-deficiency-above-0.01%
+colouring,dense-3col,1,"n=40,k=3",6ca8ecc93c1e9cad,SAT,degree,static descending-degree vertex order,SAT,True,734,40,734,1.0,0.0,0.0,True,
+colouring,dense-3col,1,"n=40,k=3",6ca8ecc93c1e9cad,SAT,input,input vertex order,SAT,True,867,44,734,0.84659746,0.15340254,15.340254,False,effort-deficiency-above-0.01%
+colouring,dense-3col,1,"n=40,k=3",6ca8ecc93c1e9cad,SAT,random,seeded random static order,SAT,True,10604,342,734,0.06921916,0.93078084,93.078084,False,effort-deficiency-above-0.01%
+colouring,dense-3col,2,"n=40,k=3",11a4fb6c30790ad7,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1487,40,779,0.52387357,0.47612643,47.612643,False,effort-deficiency-above-0.01%
+colouring,dense-3col,2,"n=40,k=3",11a4fb6c30790ad7,SAT,degree,static descending-degree vertex order,SAT,True,779,42,779,1.0,0.0,0.0,True,
+colouring,dense-3col,2,"n=40,k=3",11a4fb6c30790ad7,SAT,input,input vertex order,SAT,True,10398,337,779,0.07491825,0.92508175,92.508175,False,effort-deficiency-above-0.01%
+colouring,dense-3col,2,"n=40,k=3",11a4fb6c30790ad7,SAT,random,seeded random static order,SAT,True,1258,58,779,0.61923688,0.38076312,38.076312,False,effort-deficiency-above-0.01%
+colouring,dense-3col,3,"n=40,k=3",481e0af18208b497,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1460,40,1023,0.70068493,0.29931507,29.931507,False,effort-deficiency-above-0.01%
+colouring,dense-3col,3,"n=40,k=3",481e0af18208b497,SAT,degree,static descending-degree vertex order,SAT,True,1023,49,1023,1.0,0.0,0.0,True,
+colouring,dense-3col,3,"n=40,k=3",481e0af18208b497,SAT,input,input vertex order,SAT,True,26636,932,1023,0.03840667,0.96159333,96.159333,False,effort-deficiency-above-0.01%
+colouring,dense-3col,3,"n=40,k=3",481e0af18208b497,SAT,random,seeded random static order,SAT,True,1599,70,1023,0.63977486,0.36022514,36.022514,False,effort-deficiency-above-0.01%
+colouring,dense-3col,4,"n=40,k=3",8c9d66bc3e737ca7,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1495,40,715,0.47826087,0.52173913,52.173913,False,effort-deficiency-above-0.01%
+colouring,dense-3col,4,"n=40,k=3",8c9d66bc3e737ca7,SAT,degree,static descending-degree vertex order,SAT,True,715,40,715,1.0,0.0,0.0,True,
+colouring,dense-3col,4,"n=40,k=3",8c9d66bc3e737ca7,SAT,input,input vertex order,SAT,True,1486,62,715,0.48115747,0.51884253,51.884253,False,effort-deficiency-above-0.01%
+colouring,dense-3col,4,"n=40,k=3",8c9d66bc3e737ca7,SAT,random,seeded random static order,SAT,True,2688,104,715,0.26599702,0.73400298,73.400298,False,effort-deficiency-above-0.01%
+colouring,dense-3col,5,"n=40,k=3",ec33e1e21312b151,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1447,40,667,0.4609537,0.5390463,53.90463,False,effort-deficiency-above-0.01%
+colouring,dense-3col,5,"n=40,k=3",ec33e1e21312b151,SAT,degree,static descending-degree vertex order,SAT,True,667,40,667,1.0,0.0,0.0,True,
+colouring,dense-3col,5,"n=40,k=3",ec33e1e21312b151,SAT,input,input vertex order,SAT,True,839,45,667,0.79499404,0.20500596,20.500596,False,effort-deficiency-above-0.01%
+colouring,dense-3col,5,"n=40,k=3",ec33e1e21312b151,SAT,random,seeded random static order,SAT,True,3148,119,667,0.21188056,0.78811944,78.811944,False,effort-deficiency-above-0.01%
+colouring,dense-3col,6,"n=40,k=3",f116f256c7c96e03,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1543,40,851,0.55152301,0.44847699,44.847699,False,effort-deficiency-above-0.01%
+colouring,dense-3col,6,"n=40,k=3",f116f256c7c96e03,SAT,degree,static descending-degree vertex order,SAT,True,851,42,851,1.0,0.0,0.0,True,
+colouring,dense-3col,6,"n=40,k=3",f116f256c7c96e03,SAT,input,input vertex order,SAT,True,5040,168,851,0.16884921,0.83115079,83.115079,False,effort-deficiency-above-0.01%
+colouring,dense-3col,6,"n=40,k=3",f116f256c7c96e03,SAT,random,seeded random static order,SAT,True,16817,488,851,0.05060356,0.94939644,94.939644,False,effort-deficiency-above-0.01%
+colouring,dense-3col,7,"n=40,k=3",cc4774193651f590,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1496,40,716,0.47860963,0.52139037,52.139037,False,effort-deficiency-above-0.01%
+colouring,dense-3col,7,"n=40,k=3",cc4774193651f590,SAT,degree,static descending-degree vertex order,SAT,True,716,40,716,1.0,0.0,0.0,True,
+colouring,dense-3col,7,"n=40,k=3",cc4774193651f590,SAT,input,input vertex order,SAT,True,3348,112,716,0.21385902,0.78614098,78.614098,False,effort-deficiency-above-0.01%
+colouring,dense-3col,7,"n=40,k=3",cc4774193651f590,SAT,random,seeded random static order,SAT,True,1851,74,716,0.38681794,0.61318206,61.318206,False,effort-deficiency-above-0.01%
+colouring,dense-3col,8,"n=40,k=3",cae5fc03d5d1cd5c,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1488,40,708,0.47580645,0.52419355,52.419355,False,effort-deficiency-above-0.01%
+colouring,dense-3col,8,"n=40,k=3",cae5fc03d5d1cd5c,SAT,degree,static descending-degree vertex order,SAT,True,1552,62,708,0.45618557,0.54381443,54.381443,False,effort-deficiency-above-0.01%
+colouring,dense-3col,8,"n=40,k=3",cae5fc03d5d1cd5c,SAT,input,input vertex order,SAT,True,708,40,708,1.0,0.0,0.0,True,
+colouring,dense-3col,8,"n=40,k=3",cae5fc03d5d1cd5c,SAT,random,seeded random static order,SAT,True,4861,165,708,0.14564904,0.85435096,85.435096,False,effort-deficiency-above-0.01%
+colouring,dense-3col,9,"n=40,k=3",60f409665df88f81,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1515,40,733,0.48382838,0.51617162,51.617162,False,effort-deficiency-above-0.01%
+colouring,dense-3col,9,"n=40,k=3",60f409665df88f81,SAT,degree,static descending-degree vertex order,SAT,True,735,40,733,0.99727891,0.00272109,0.272109,False,effort-deficiency-above-0.01%
+colouring,dense-3col,9,"n=40,k=3",60f409665df88f81,SAT,input,input vertex order,SAT,True,733,40,733,1.0,0.0,0.0,True,
+colouring,dense-3col,9,"n=40,k=3",60f409665df88f81,SAT,random,seeded random static order,SAT,True,17831,557,733,0.04110818,0.95889182,95.889182,False,effort-deficiency-above-0.01%
+colouring,dense-3col,10,"n=40,k=3",5ff208dbec1a8f70,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1477,40,697,0.47190251,0.52809749,52.809749,False,effort-deficiency-above-0.01%
+colouring,dense-3col,10,"n=40,k=3",5ff208dbec1a8f70,SAT,degree,static descending-degree vertex order,SAT,True,697,40,697,1.0,0.0,0.0,True,
+colouring,dense-3col,10,"n=40,k=3",5ff208dbec1a8f70,SAT,input,input vertex order,SAT,True,2889,105,697,0.24125995,0.75874005,75.874005,False,effort-deficiency-above-0.01%
+colouring,dense-3col,10,"n=40,k=3",5ff208dbec1a8f70,SAT,random,seeded random static order,SAT,True,893,46,697,0.78051512,0.21948488,21.948488,False,effort-deficiency-above-0.01%
+colouring,dense-3col,11,"n=40,k=3",1d7b246ddf5997e3,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1534,40,753,0.49087353,0.50912647,50.912647,False,effort-deficiency-above-0.01%
+colouring,dense-3col,11,"n=40,k=3",1d7b246ddf5997e3,SAT,degree,static descending-degree vertex order,SAT,True,754,40,753,0.99867374,0.00132626,0.132626,False,effort-deficiency-above-0.01%
+colouring,dense-3col,11,"n=40,k=3",1d7b246ddf5997e3,SAT,input,input vertex order,SAT,True,753,40,753,1.0,0.0,0.0,True,
+colouring,dense-3col,11,"n=40,k=3",1d7b246ddf5997e3,SAT,random,seeded random static order,SAT,True,953,46,753,0.79013641,0.20986359,20.986359,False,effort-deficiency-above-0.01%
+colouring,dense-3col,12,"n=40,k=3",7ec2da722b3c4f03,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1499,40,719,0.4796531,0.5203469,52.03469,False,effort-deficiency-above-0.01%
+colouring,dense-3col,12,"n=40,k=3",7ec2da722b3c4f03,SAT,degree,static descending-degree vertex order,SAT,True,719,40,719,1.0,0.0,0.0,True,
+colouring,dense-3col,12,"n=40,k=3",7ec2da722b3c4f03,SAT,input,input vertex order,SAT,True,3411,126,719,0.21078863,0.78921137,78.921137,False,effort-deficiency-above-0.01%
+colouring,dense-3col,12,"n=40,k=3",7ec2da722b3c4f03,SAT,random,seeded random static order,SAT,True,2769,100,719,0.25966053,0.74033947,74.033947,False,effort-deficiency-above-0.01%
+colouring,dense-3col,13,"n=40,k=3",6c17b160b975e4ef,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1463,40,836,0.57142857,0.42857143,42.857143,False,effort-deficiency-above-0.01%
+colouring,dense-3col,13,"n=40,k=3",6c17b160b975e4ef,SAT,degree,static descending-degree vertex order,SAT,True,1635,65,836,0.51131498,0.48868502,48.868502,False,effort-deficiency-above-0.01%
+colouring,dense-3col,13,"n=40,k=3",6c17b160b975e4ef,SAT,input,input vertex order,SAT,True,836,45,836,1.0,0.0,0.0,True,
+colouring,dense-3col,13,"n=40,k=3",6c17b160b975e4ef,SAT,random,seeded random static order,SAT,True,17096,541,836,0.04890033,0.95109967,95.109967,False,effort-deficiency-above-0.01%
+colouring,dense-3col,14,"n=40,k=3",fc1349824520c324,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1465,40,685,0.46757679,0.53242321,53.242321,False,effort-deficiency-above-0.01%
+colouring,dense-3col,14,"n=40,k=3",fc1349824520c324,SAT,degree,static descending-degree vertex order,SAT,True,685,40,685,1.0,0.0,0.0,True,
+colouring,dense-3col,14,"n=40,k=3",fc1349824520c324,SAT,input,input vertex order,SAT,True,3177,121,685,0.21561221,0.78438779,78.438779,False,effort-deficiency-above-0.01%
+colouring,dense-3col,14,"n=40,k=3",fc1349824520c324,SAT,random,seeded random static order,SAT,True,2877,104,685,0.23809524,0.76190476,76.190476,False,effort-deficiency-above-0.01%
+colouring,dense-3col,15,"n=40,k=3",e8e557c646d7230a,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1475,40,695,0.47118644,0.52881356,52.881356,False,effort-deficiency-above-0.01%
+colouring,dense-3col,15,"n=40,k=3",e8e557c646d7230a,SAT,degree,static descending-degree vertex order,SAT,True,695,40,695,1.0,0.0,0.0,True,
+colouring,dense-3col,15,"n=40,k=3",e8e557c646d7230a,SAT,input,input vertex order,SAT,True,1066,52,695,0.65196998,0.34803002,34.803002,False,effort-deficiency-above-0.01%
+colouring,dense-3col,15,"n=40,k=3",e8e557c646d7230a,SAT,random,seeded random static order,SAT,True,695,40,695,1.0,0.0,0.0,True,
+colouring,planted-4col,0,"n=48,k=4",53c6a73a4f62e804,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3066,74,3066,1.0,0.0,0.0,True,
+colouring,planted-4col,0,"n=48,k=4",53c6a73a4f62e804,SAT,degree,static descending-degree vertex order,CAPPED,False,120469,5001,3066,0.0,1.0,100.0,False,capped
+colouring,planted-4col,0,"n=48,k=4",53c6a73a4f62e804,SAT,input,input vertex order,CAPPED,False,108959,5001,3066,0.0,1.0,100.0,False,capped
+colouring,planted-4col,0,"n=48,k=4",53c6a73a4f62e804,SAT,random,seeded random static order,CAPPED,False,102341,5001,3066,0.0,1.0,100.0,False,capped
+colouring,planted-4col,1,"n=48,k=4",5d627b9f11ca748d,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,4030,89,4030,1.0,0.0,0.0,True,
+colouring,planted-4col,1,"n=48,k=4",5d627b9f11ca748d,SAT,degree,static descending-degree vertex order,SAT,True,60018,2552,4030,0.06714652,0.93285348,93.285348,False,effort-deficiency-above-0.01%
+colouring,planted-4col,1,"n=48,k=4",5d627b9f11ca748d,SAT,input,input vertex order,CAPPED,False,106258,5001,4030,0.0,1.0,100.0,False,capped
+colouring,planted-4col,1,"n=48,k=4",5d627b9f11ca748d,SAT,random,seeded random static order,CAPPED,False,107315,5001,4030,0.0,1.0,100.0,False,capped
+colouring,planted-4col,2,"n=48,k=4",a18338967d16d068,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,7363,147,7363,1.0,0.0,0.0,True,
+colouring,planted-4col,2,"n=48,k=4",a18338967d16d068,SAT,degree,static descending-degree vertex order,CAPPED,False,110685,5001,7363,0.0,1.0,100.0,False,capped
+colouring,planted-4col,2,"n=48,k=4",a18338967d16d068,SAT,input,input vertex order,CAPPED,False,106392,5001,7363,0.0,1.0,100.0,False,capped
+colouring,planted-4col,2,"n=48,k=4",a18338967d16d068,SAT,random,seeded random static order,CAPPED,False,97851,5001,7363,0.0,1.0,100.0,False,capped
+colouring,planted-4col,3,"n=48,k=4",c018f729c23f435a,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3057,69,3057,1.0,0.0,0.0,True,
+colouring,planted-4col,3,"n=48,k=4",c018f729c23f435a,SAT,degree,static descending-degree vertex order,SAT,True,120538,4575,3057,0.0253613,0.9746387,97.46387,False,effort-deficiency-above-0.01%
+colouring,planted-4col,3,"n=48,k=4",c018f729c23f435a,SAT,input,input vertex order,CAPPED,False,116165,5001,3057,0.0,1.0,100.0,False,capped
+colouring,planted-4col,3,"n=48,k=4",c018f729c23f435a,SAT,random,seeded random static order,CAPPED,False,101616,5001,3057,0.0,1.0,100.0,False,capped
+colouring,planted-4col,4,"n=48,k=4",233ea573c83dee2b,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3954,91,3954,1.0,0.0,0.0,True,
+colouring,planted-4col,4,"n=48,k=4",233ea573c83dee2b,SAT,degree,static descending-degree vertex order,CAPPED,False,114865,5001,3954,0.0,1.0,100.0,False,capped
+colouring,planted-4col,4,"n=48,k=4",233ea573c83dee2b,SAT,input,input vertex order,CAPPED,False,101776,5001,3954,0.0,1.0,100.0,False,capped
+colouring,planted-4col,4,"n=48,k=4",233ea573c83dee2b,SAT,random,seeded random static order,CAPPED,False,109058,5001,3954,0.0,1.0,100.0,False,capped
+colouring,planted-4col,5,"n=48,k=4",f5dd6456f741ffdd,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3471,74,3471,1.0,0.0,0.0,True,
+colouring,planted-4col,5,"n=48,k=4",f5dd6456f741ffdd,SAT,degree,static descending-degree vertex order,CAPPED,False,122532,5001,3471,0.0,1.0,100.0,False,capped
+colouring,planted-4col,5,"n=48,k=4",f5dd6456f741ffdd,SAT,input,input vertex order,CAPPED,False,110900,5001,3471,0.0,1.0,100.0,False,capped
+colouring,planted-4col,5,"n=48,k=4",f5dd6456f741ffdd,SAT,random,seeded random static order,CAPPED,False,98032,5001,3471,0.0,1.0,100.0,False,capped
+colouring,planted-4col,6,"n=48,k=4",ed5b25fbbcf68823,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,5735,125,5735,1.0,0.0,0.0,True,
+colouring,planted-4col,6,"n=48,k=4",ed5b25fbbcf68823,SAT,degree,static descending-degree vertex order,CAPPED,False,111194,5001,5735,0.0,1.0,100.0,False,capped
+colouring,planted-4col,6,"n=48,k=4",ed5b25fbbcf68823,SAT,input,input vertex order,CAPPED,False,102267,5001,5735,0.0,1.0,100.0,False,capped
+colouring,planted-4col,6,"n=48,k=4",ed5b25fbbcf68823,SAT,random,seeded random static order,CAPPED,False,117179,5001,5735,0.0,1.0,100.0,False,capped
+colouring,planted-4col,7,"n=48,k=4",ba9d40808746196c,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,15697,309,15697,1.0,0.0,0.0,True,
+colouring,planted-4col,7,"n=48,k=4",ba9d40808746196c,SAT,degree,static descending-degree vertex order,CAPPED,False,115698,5001,15697,0.0,1.0,100.0,False,capped
+colouring,planted-4col,7,"n=48,k=4",ba9d40808746196c,SAT,input,input vertex order,CAPPED,False,98922,5001,15697,0.0,1.0,100.0,False,capped
+colouring,planted-4col,7,"n=48,k=4",ba9d40808746196c,SAT,random,seeded random static order,CAPPED,False,107620,5001,15697,0.0,1.0,100.0,False,capped
+colouring,planted-4col,8,"n=48,k=4",5fa7266a945b0320,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,2265,59,2265,1.0,0.0,0.0,True,
+colouring,planted-4col,8,"n=48,k=4",5fa7266a945b0320,SAT,degree,static descending-degree vertex order,CAPPED,False,122338,5001,2265,0.0,1.0,100.0,False,capped
+colouring,planted-4col,8,"n=48,k=4",5fa7266a945b0320,SAT,input,input vertex order,CAPPED,False,79875,5001,2265,0.0,1.0,100.0,False,capped
+colouring,planted-4col,8,"n=48,k=4",5fa7266a945b0320,SAT,random,seeded random static order,CAPPED,False,96902,5001,2265,0.0,1.0,100.0,False,capped
+colouring,planted-4col,9,"n=48,k=4",10e0ffa0a7461ad2,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,2066,53,2066,1.0,0.0,0.0,True,
+colouring,planted-4col,9,"n=48,k=4",10e0ffa0a7461ad2,SAT,degree,static descending-degree vertex order,SAT,True,38298,1454,2066,0.05394538,0.94605462,94.605462,False,effort-deficiency-above-0.01%
+colouring,planted-4col,9,"n=48,k=4",10e0ffa0a7461ad2,SAT,input,input vertex order,CAPPED,False,115499,5001,2066,0.0,1.0,100.0,False,capped
+colouring,planted-4col,9,"n=48,k=4",10e0ffa0a7461ad2,SAT,random,seeded random static order,CAPPED,False,109961,5001,2066,0.0,1.0,100.0,False,capped
+colouring,planted-4col,10,"n=48,k=4",3407acf99b9ec075,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3294,76,3294,1.0,0.0,0.0,True,
+colouring,planted-4col,10,"n=48,k=4",3407acf99b9ec075,SAT,degree,static descending-degree vertex order,CAPPED,False,132724,5001,3294,0.0,1.0,100.0,False,capped
+colouring,planted-4col,10,"n=48,k=4",3407acf99b9ec075,SAT,input,input vertex order,CAPPED,False,127075,5001,3294,0.0,1.0,100.0,False,capped
+colouring,planted-4col,10,"n=48,k=4",3407acf99b9ec075,SAT,random,seeded random static order,CAPPED,False,111738,5001,3294,0.0,1.0,100.0,False,capped
+colouring,planted-4col,11,"n=48,k=4",1b9109c03317ba10,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,2170,55,2170,1.0,0.0,0.0,True,
+colouring,planted-4col,11,"n=48,k=4",1b9109c03317ba10,SAT,degree,static descending-degree vertex order,SAT,True,118707,4528,2170,0.0182803,0.9817197,98.17197,False,effort-deficiency-above-0.01%
+colouring,planted-4col,11,"n=48,k=4",1b9109c03317ba10,SAT,input,input vertex order,CAPPED,False,110428,5001,2170,0.0,1.0,100.0,False,capped
+colouring,planted-4col,11,"n=48,k=4",1b9109c03317ba10,SAT,random,seeded random static order,CAPPED,False,110342,5001,2170,0.0,1.0,100.0,False,capped
+colouring,planted-4col,12,"n=48,k=4",6f417af83b871a7e,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1716,48,1716,1.0,0.0,0.0,True,
+colouring,planted-4col,12,"n=48,k=4",6f417af83b871a7e,SAT,degree,static descending-degree vertex order,CAPPED,False,117364,5001,1716,0.0,1.0,100.0,False,capped
+colouring,planted-4col,12,"n=48,k=4",6f417af83b871a7e,SAT,input,input vertex order,CAPPED,False,118361,5001,1716,0.0,1.0,100.0,False,capped
+colouring,planted-4col,12,"n=48,k=4",6f417af83b871a7e,SAT,random,seeded random static order,CAPPED,False,104686,5001,1716,0.0,1.0,100.0,False,capped
+colouring,planted-4col,13,"n=48,k=4",4b2aa79a1e7f54ad,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,3771,88,3771,1.0,0.0,0.0,True,
+colouring,planted-4col,13,"n=48,k=4",4b2aa79a1e7f54ad,SAT,degree,static descending-degree vertex order,CAPPED,False,123703,5001,3771,0.0,1.0,100.0,False,capped
+colouring,planted-4col,13,"n=48,k=4",4b2aa79a1e7f54ad,SAT,input,input vertex order,CAPPED,False,93200,5001,3771,0.0,1.0,100.0,False,capped
+colouring,planted-4col,13,"n=48,k=4",4b2aa79a1e7f54ad,SAT,random,seeded random static order,CAPPED,False,111973,5001,3771,0.0,1.0,100.0,False,capped
+colouring,planted-4col,14,"n=48,k=4",580ec03780fc3fe3,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,8984,175,8984,1.0,0.0,0.0,True,
+colouring,planted-4col,14,"n=48,k=4",580ec03780fc3fe3,SAT,degree,static descending-degree vertex order,CAPPED,False,123832,5001,8984,0.0,1.0,100.0,False,capped
+colouring,planted-4col,14,"n=48,k=4",580ec03780fc3fe3,SAT,input,input vertex order,CAPPED,False,125037,5001,8984,0.0,1.0,100.0,False,capped
+colouring,planted-4col,14,"n=48,k=4",580ec03780fc3fe3,SAT,random,seeded random static order,CAPPED,False,122183,5001,8984,0.0,1.0,100.0,False,capped
+colouring,planted-4col,15,"n=48,k=4",25b1a08d5ee8e4df,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,4027,85,4027,1.0,0.0,0.0,True,
+colouring,planted-4col,15,"n=48,k=4",25b1a08d5ee8e4df,SAT,degree,static descending-degree vertex order,CAPPED,False,123997,5001,4027,0.0,1.0,100.0,False,capped
+colouring,planted-4col,15,"n=48,k=4",25b1a08d5ee8e4df,SAT,input,input vertex order,CAPPED,False,107731,5001,4027,0.0,1.0,100.0,False,capped
+colouring,planted-4col,15,"n=48,k=4",25b1a08d5ee8e4df,SAT,random,seeded random static order,CAPPED,False,111589,5001,4027,0.0,1.0,100.0,False,capped
+colouring,interval,0,"n=40,k=8",d4f1a6711d0c42e6,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1270,40,491,0.38661417,0.61338583,61.338583,False,effort-deficiency-above-0.01%
+colouring,interval,0,"n=40,k=8",d4f1a6711d0c42e6,SAT,degree,static descending-degree vertex order,SAT,True,496,40,491,0.98991935,0.01008065,1.008065,False,effort-deficiency-above-0.01%
+colouring,interval,0,"n=40,k=8",d4f1a6711d0c42e6,SAT,input,input vertex order,SAT,True,491,40,491,1.0,0.0,0.0,True,
+colouring,interval,0,"n=40,k=8",d4f1a6711d0c42e6,SAT,random,seeded random static order,CAPPED,False,135918,5001,491,0.0,1.0,100.0,False,capped
+colouring,interval,1,"n=40,k=8",6d235f19b8e07350,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1338,40,575,0.42974589,0.57025411,57.025411,False,effort-deficiency-above-0.01%
+colouring,interval,1,"n=40,k=8",6d235f19b8e07350,SAT,degree,static descending-degree vertex order,SAT,True,575,40,575,1.0,0.0,0.0,True,
+colouring,interval,1,"n=40,k=8",6d235f19b8e07350,SAT,input,input vertex order,SAT,True,53650,1864,575,0.01071761,0.98928239,98.928239,False,effort-deficiency-above-0.01%
+colouring,interval,1,"n=40,k=8",6d235f19b8e07350,SAT,random,seeded random static order,CAPPED,False,132700,5001,575,0.0,1.0,100.0,False,capped
+colouring,interval,2,"n=40,k=8",98f8abb214d09372,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1372,40,1372,1.0,0.0,0.0,True,
+colouring,interval,2,"n=40,k=8",98f8abb214d09372,SAT,degree,static descending-degree vertex order,SAT,True,4253,166,1372,0.32259581,0.67740419,67.740419,False,effort-deficiency-above-0.01%
+colouring,interval,2,"n=40,k=8",98f8abb214d09372,SAT,input,input vertex order,CAPPED,False,90605,5001,1372,0.0,1.0,100.0,False,capped
+colouring,interval,2,"n=40,k=8",98f8abb214d09372,SAT,random,seeded random static order,CAPPED,False,115508,5001,1372,0.0,1.0,100.0,False,capped
+colouring,interval,3,"n=40,k=8",f4921d1a80fdf393,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1322,40,549,0.41527988,0.58472012,58.472012,False,effort-deficiency-above-0.01%
+colouring,interval,3,"n=40,k=8",f4921d1a80fdf393,SAT,degree,static descending-degree vertex order,SAT,True,549,40,549,1.0,0.0,0.0,True,
+colouring,interval,3,"n=40,k=8",f4921d1a80fdf393,SAT,input,input vertex order,CAPPED,False,147859,5001,549,0.0,1.0,100.0,False,capped
+colouring,interval,3,"n=40,k=8",f4921d1a80fdf393,SAT,random,seeded random static order,CAPPED,False,125225,5001,549,0.0,1.0,100.0,False,capped
+colouring,interval,4,"n=40,k=8",ed9fff1e12f290bf,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1337,40,549,0.41062079,0.58937921,58.937921,False,effort-deficiency-above-0.01%
+colouring,interval,4,"n=40,k=8",ed9fff1e12f290bf,SAT,degree,static descending-degree vertex order,SAT,True,562,40,549,0.97686833,0.02313167,2.313167,False,effort-deficiency-above-0.01%
+colouring,interval,4,"n=40,k=8",ed9fff1e12f290bf,SAT,input,input vertex order,SAT,True,866,51,549,0.63394919,0.36605081,36.605081,False,effort-deficiency-above-0.01%
+colouring,interval,4,"n=40,k=8",ed9fff1e12f290bf,SAT,random,seeded random static order,SAT,True,549,40,549,1.0,0.0,0.0,True,
+colouring,interval,5,"n=40,k=8",16a0c8e7a1ed7ef1,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1311,40,538,0.41037376,0.58962624,58.962624,False,effort-deficiency-above-0.01%
+colouring,interval,5,"n=40,k=8",16a0c8e7a1ed7ef1,SAT,degree,static descending-degree vertex order,SAT,True,538,40,538,1.0,0.0,0.0,True,
+colouring,interval,5,"n=40,k=8",16a0c8e7a1ed7ef1,SAT,input,input vertex order,CAPPED,False,117566,5001,538,0.0,1.0,100.0,False,capped
+colouring,interval,5,"n=40,k=8",16a0c8e7a1ed7ef1,SAT,random,seeded random static order,CAPPED,False,107506,5001,538,0.0,1.0,100.0,False,capped
+colouring,interval,6,"n=40,k=8",ab1c2a24d527fb82,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1402,40,1402,1.0,0.0,0.0,True,
+colouring,interval,6,"n=40,k=8",ab1c2a24d527fb82,SAT,degree,static descending-degree vertex order,CAPPED,False,154793,5001,1402,0.0,1.0,100.0,False,capped
+colouring,interval,6,"n=40,k=8",ab1c2a24d527fb82,SAT,input,input vertex order,CAPPED,False,126843,5001,1402,0.0,1.0,100.0,False,capped
+colouring,interval,6,"n=40,k=8",ab1c2a24d527fb82,SAT,random,seeded random static order,CAPPED,False,122989,5001,1402,0.0,1.0,100.0,False,capped
+colouring,interval,7,"n=40,k=8",78804075c15df05a,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1347,40,1347,1.0,0.0,0.0,True,
+colouring,interval,7,"n=40,k=8",78804075c15df05a,SAT,degree,static descending-degree vertex order,SAT,True,74458,2423,1347,0.01809074,0.98190926,98.190926,False,effort-deficiency-above-0.01%
+colouring,interval,7,"n=40,k=8",78804075c15df05a,SAT,input,input vertex order,CAPPED,False,142071,5001,1347,0.0,1.0,100.0,False,capped
+colouring,interval,7,"n=40,k=8",78804075c15df05a,SAT,random,seeded random static order,CAPPED,False,144575,5001,1347,0.0,1.0,100.0,False,capped
+colouring,interval,8,"n=40,k=8",92460f15dcad90fa,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1357,40,1357,1.0,0.0,0.0,True,
+colouring,interval,8,"n=40,k=8",92460f15dcad90fa,SAT,degree,static descending-degree vertex order,CAPPED,False,129127,5001,1357,0.0,1.0,100.0,False,capped
+colouring,interval,8,"n=40,k=8",92460f15dcad90fa,SAT,input,input vertex order,CAPPED,False,127879,5001,1357,0.0,1.0,100.0,False,capped
+colouring,interval,8,"n=40,k=8",92460f15dcad90fa,SAT,random,seeded random static order,CAPPED,False,138700,5001,1357,0.0,1.0,100.0,False,capped
+colouring,interval,9,"n=40,k=8",be1bc22998743e86,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1286,40,509,0.39580093,0.60419907,60.419907,False,effort-deficiency-above-0.01%
+colouring,interval,9,"n=40,k=8",be1bc22998743e86,SAT,degree,static descending-degree vertex order,SAT,True,512,40,509,0.99414062,0.00585938,0.585938,False,effort-deficiency-above-0.01%
+colouring,interval,9,"n=40,k=8",be1bc22998743e86,SAT,input,input vertex order,CAPPED,False,117549,5001,509,0.0,1.0,100.0,False,capped
+colouring,interval,9,"n=40,k=8",be1bc22998743e86,SAT,random,seeded random static order,SAT,True,509,40,509,1.0,0.0,0.0,True,
+colouring,interval,10,"n=40,k=8",c861165baa07f98c,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1298,40,506,0.38983051,0.61016949,61.016949,False,effort-deficiency-above-0.01%
+colouring,interval,10,"n=40,k=8",c861165baa07f98c,SAT,degree,static descending-degree vertex order,SAT,True,529,40,506,0.95652174,0.04347826,4.347826,False,effort-deficiency-above-0.01%
+colouring,interval,10,"n=40,k=8",c861165baa07f98c,SAT,input,input vertex order,SAT,True,506,40,506,1.0,0.0,0.0,True,
+colouring,interval,10,"n=40,k=8",c861165baa07f98c,SAT,random,seeded random static order,SAT,True,510,40,506,0.99215686,0.00784314,0.784314,False,effort-deficiency-above-0.01%
+colouring,interval,11,"n=40,k=8",dd8fca437a8e8304,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1345,40,565,0.42007435,0.57992565,57.992565,False,effort-deficiency-above-0.01%
+colouring,interval,11,"n=40,k=8",dd8fca437a8e8304,SAT,degree,static descending-degree vertex order,SAT,True,574,40,565,0.98432056,0.01567944,1.567944,False,effort-deficiency-above-0.01%
+colouring,interval,11,"n=40,k=8",dd8fca437a8e8304,SAT,input,input vertex order,SAT,True,17646,624,565,0.03201859,0.96798141,96.798141,False,effort-deficiency-above-0.01%
+colouring,interval,11,"n=40,k=8",dd8fca437a8e8304,SAT,random,seeded random static order,SAT,True,565,40,565,1.0,0.0,0.0,True,
+colouring,interval,12,"n=40,k=8",0834fd3240a86ed5,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1320,40,530,0.40151515,0.59848485,59.848485,False,effort-deficiency-above-0.01%
+colouring,interval,12,"n=40,k=8",0834fd3240a86ed5,SAT,degree,static descending-degree vertex order,CAPPED,False,134819,5001,530,0.0,1.0,100.0,False,capped
+colouring,interval,12,"n=40,k=8",0834fd3240a86ed5,SAT,input,input vertex order,CAPPED,False,119475,5001,530,0.0,1.0,100.0,False,capped
+colouring,interval,12,"n=40,k=8",0834fd3240a86ed5,SAT,random,seeded random static order,SAT,True,530,40,530,1.0,0.0,0.0,True,
+colouring,interval,13,"n=40,k=8",bbda531918831a78,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1323,40,538,0.40665155,0.59334845,59.334845,False,effort-deficiency-above-0.01%
+colouring,interval,13,"n=40,k=8",bbda531918831a78,SAT,degree,static descending-degree vertex order,SAT,True,553,40,538,0.97287523,0.02712477,2.712477,False,effort-deficiency-above-0.01%
+colouring,interval,13,"n=40,k=8",bbda531918831a78,SAT,input,input vertex order,SAT,True,546,40,538,0.98534799,0.01465201,1.465201,False,effort-deficiency-above-0.01%
+colouring,interval,13,"n=40,k=8",bbda531918831a78,SAT,random,seeded random static order,SAT,True,538,40,538,1.0,0.0,0.0,True,
+colouring,interval,14,"n=40,k=8",7673852ad1fa5bf3,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1332,40,558,0.41891892,0.58108108,58.108108,False,effort-deficiency-above-0.01%
+colouring,interval,14,"n=40,k=8",7673852ad1fa5bf3,SAT,degree,static descending-degree vertex order,SAT,True,566,40,558,0.98586572,0.01413428,1.413428,False,effort-deficiency-above-0.01%
+colouring,interval,14,"n=40,k=8",7673852ad1fa5bf3,SAT,input,input vertex order,CAPPED,False,159991,5001,558,0.0,1.0,100.0,False,capped
+colouring,interval,14,"n=40,k=8",7673852ad1fa5bf3,SAT,random,seeded random static order,SAT,True,558,40,558,1.0,0.0,0.0,True,
+colouring,interval,15,"n=40,k=8",3f1a4739c6b71d85,SAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),SAT,True,1298,40,515,0.39676425,0.60323575,60.323575,False,effort-deficiency-above-0.01%
+colouring,interval,15,"n=40,k=8",3f1a4739c6b71d85,SAT,degree,static descending-degree vertex order,SAT,True,531,40,515,0.96986817,0.03013183,3.013183,False,effort-deficiency-above-0.01%
+colouring,interval,15,"n=40,k=8",3f1a4739c6b71d85,SAT,input,input vertex order,SAT,True,520,40,515,0.99038462,0.00961538,0.961538,False,effort-deficiency-above-0.01%
+colouring,interval,15,"n=40,k=8",3f1a4739c6b71d85,SAT,random,seeded random static order,SAT,True,515,40,515,1.0,0.0,0.0,True,
+colouring,clique-unsat,0,"n=40,k=3",b4de454d5c6cb46b,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,2515,40,2515,1.0,0.0,0.0,True,
+colouring,clique-unsat,0,"n=40,k=3",b4de454d5c6cb46b,UNSAT,degree,static descending-degree vertex order,UNSAT,True,6712,250,2515,0.37470203,0.62529797,62.529797,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,0,"n=40,k=3",b4de454d5c6cb46b,UNSAT,input,input vertex order,CAPPED,False,95776,5001,2515,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,0,"n=40,k=3",b4de454d5c6cb46b,UNSAT,random,seeded random static order,UNSAT,True,36430,1534,2515,0.06903651,0.93096349,93.096349,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,1,"n=40,k=3",ef3bd131488a0255,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,3259,52,3259,1.0,0.0,0.0,True,
+colouring,clique-unsat,1,"n=40,k=3",ef3bd131488a0255,UNSAT,degree,static descending-degree vertex order,UNSAT,True,7126,286,3259,0.45733932,0.54266068,54.266068,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,1,"n=40,k=3",ef3bd131488a0255,UNSAT,input,input vertex order,CAPPED,False,116841,5001,3259,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,1,"n=40,k=3",ef3bd131488a0255,UNSAT,random,seeded random static order,UNSAT,True,42106,1897,3259,0.0773999,0.9226001,92.26001,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,2,"n=40,k=3",ee6f93fa66c79130,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1057,16,1057,1.0,0.0,0.0,True,
+colouring,clique-unsat,2,"n=40,k=3",ee6f93fa66c79130,UNSAT,degree,static descending-degree vertex order,UNSAT,True,8326,292,1057,0.12695172,0.87304828,87.304828,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,2,"n=40,k=3",ee6f93fa66c79130,UNSAT,input,input vertex order,UNSAT,True,33322,1183,1057,0.03172079,0.96827921,96.827921,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,2,"n=40,k=3",ee6f93fa66c79130,UNSAT,random,seeded random static order,CAPPED,False,112704,5001,1057,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,3,"n=40,k=3",8a8711f5add76e5e,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1465,22,1465,1.0,0.0,0.0,True,
+colouring,clique-unsat,3,"n=40,k=3",8a8711f5add76e5e,UNSAT,degree,static descending-degree vertex order,UNSAT,True,2380,82,1465,0.61554622,0.38445378,38.445378,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,3,"n=40,k=3",8a8711f5add76e5e,UNSAT,input,input vertex order,CAPPED,False,116213,5001,1465,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,3,"n=40,k=3",8a8711f5add76e5e,UNSAT,random,seeded random static order,CAPPED,False,124131,5001,1465,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,4,"n=40,k=3",1526f69e83b68f4c,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1837,28,1837,1.0,0.0,0.0,True,
+colouring,clique-unsat,4,"n=40,k=3",1526f69e83b68f4c,UNSAT,degree,static descending-degree vertex order,UNSAT,True,5980,238,1837,0.30719064,0.69280936,69.280936,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,4,"n=40,k=3",1526f69e83b68f4c,UNSAT,input,input vertex order,CAPPED,False,118306,5001,1837,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,4,"n=40,k=3",1526f69e83b68f4c,UNSAT,random,seeded random static order,CAPPED,False,104797,5001,1837,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,5,"n=40,k=3",c1c90d2a4e40252a,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,3571,58,3571,1.0,0.0,0.0,True,
+colouring,clique-unsat,5,"n=40,k=3",c1c90d2a4e40252a,UNSAT,degree,static descending-degree vertex order,UNSAT,True,4336,154,3571,0.82357011,0.17642989,17.642989,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,5,"n=40,k=3",c1c90d2a4e40252a,UNSAT,input,input vertex order,CAPPED,False,103587,5001,3571,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,5,"n=40,k=3",c1c90d2a4e40252a,UNSAT,random,seeded random static order,CAPPED,False,108123,5001,3571,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,6,"n=40,k=3",ab157a3ab515e3aa,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1471,22,1066,0.72467709,0.27532291,27.532291,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,6,"n=40,k=3",ab157a3ab515e3aa,UNSAT,degree,static descending-degree vertex order,UNSAT,True,1066,34,1066,1.0,0.0,0.0,True,
+colouring,clique-unsat,6,"n=40,k=3",ab157a3ab515e3aa,UNSAT,input,input vertex order,CAPPED,False,112432,5001,1066,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,6,"n=40,k=3",ab157a3ab515e3aa,UNSAT,random,seeded random static order,UNSAT,True,20098,886,1066,0.0530401,0.9469599,94.69599,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,7,"n=40,k=3",bec9b52d3776bb14,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,2263,34,2263,1.0,0.0,0.0,True,
+colouring,clique-unsat,7,"n=40,k=3",bec9b52d3776bb14,UNSAT,degree,static descending-degree vertex order,UNSAT,True,7006,235,2263,0.32300885,0.67699115,67.699115,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,7,"n=40,k=3",bec9b52d3776bb14,UNSAT,input,input vertex order,UNSAT,True,85306,3724,2263,0.02652803,0.97347197,97.347197,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,7,"n=40,k=3",bec9b52d3776bb14,UNSAT,random,seeded random static order,CAPPED,False,121652,5001,2263,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,8,"n=40,k=3",713ab6a6e2d4cb0b,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,6247,112,6247,1.0,0.0,0.0,True,
+colouring,clique-unsat,8,"n=40,k=3",713ab6a6e2d4cb0b,UNSAT,degree,static descending-degree vertex order,UNSAT,True,13600,508,6247,0.45933824,0.54066176,54.066176,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,8,"n=40,k=3",713ab6a6e2d4cb0b,UNSAT,input,input vertex order,UNSAT,True,87982,3649,6247,0.07100316,0.92899684,92.899684,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,8,"n=40,k=3",713ab6a6e2d4cb0b,UNSAT,random,seeded random static order,CAPPED,False,106139,5001,6247,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,9,"n=40,k=3",655f23fc8c22391e,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1033,16,1033,1.0,0.0,0.0,True,
+colouring,clique-unsat,9,"n=40,k=3",655f23fc8c22391e,UNSAT,degree,static descending-degree vertex order,UNSAT,True,4996,181,1033,0.20676541,0.79323459,79.323459,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,9,"n=40,k=3",655f23fc8c22391e,UNSAT,input,input vertex order,CAPPED,False,107421,5001,1033,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,9,"n=40,k=3",655f23fc8c22391e,UNSAT,random,seeded random static order,UNSAT,True,103780,4828,1033,0.00995375,0.99004625,99.004625,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,10,"n=40,k=3",a29f16bdb2ac1578,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1069,16,1069,1.0,0.0,0.0,True,
+colouring,clique-unsat,10,"n=40,k=3",a29f16bdb2ac1578,UNSAT,degree,static descending-degree vertex order,UNSAT,True,14878,604,1069,0.07185106,0.92814894,92.814894,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,10,"n=40,k=3",a29f16bdb2ac1578,UNSAT,input,input vertex order,CAPPED,False,109173,5001,1069,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,10,"n=40,k=3",a29f16bdb2ac1578,UNSAT,random,seeded random static order,CAPPED,False,101521,5001,1069,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,11,"n=40,k=3",19e1ab9b083340ce,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,2185,34,2185,1.0,0.0,0.0,True,
+colouring,clique-unsat,11,"n=40,k=3",19e1ab9b083340ce,UNSAT,degree,static descending-degree vertex order,UNSAT,True,3838,136,2185,0.56930693,0.43069307,43.069307,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,11,"n=40,k=3",19e1ab9b083340ce,UNSAT,input,input vertex order,UNSAT,True,57130,2548,2185,0.03824611,0.96175389,96.175389,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,11,"n=40,k=3",19e1ab9b083340ce,UNSAT,random,seeded random static order,UNSAT,True,45778,2194,2185,0.04773035,0.95226965,95.226965,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,12,"n=40,k=3",754d04b4fa8fcb22,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,1789,28,1789,1.0,0.0,0.0,True,
+colouring,clique-unsat,12,"n=40,k=3",754d04b4fa8fcb22,UNSAT,degree,static descending-degree vertex order,UNSAT,True,23182,823,1789,0.07717194,0.92282806,92.282806,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,12,"n=40,k=3",754d04b4fa8fcb22,UNSAT,input,input vertex order,UNSAT,True,46084,2026,1789,0.03882041,0.96117959,96.117959,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,12,"n=40,k=3",754d04b4fa8fcb22,UNSAT,random,seeded random static order,UNSAT,True,27526,1162,1789,0.0649931,0.9350069,93.50069,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,13,"n=40,k=3",7f08970fbf6d49c1,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,3361,52,3040,0.90449271,0.09550729,9.550729,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,13,"n=40,k=3",7f08970fbf6d49c1,UNSAT,degree,static descending-degree vertex order,UNSAT,True,3040,100,3040,1.0,0.0,0.0,True,
+colouring,clique-unsat,13,"n=40,k=3",7f08970fbf6d49c1,UNSAT,input,input vertex order,CAPPED,False,116895,5001,3040,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,13,"n=40,k=3",7f08970fbf6d49c1,UNSAT,random,seeded random static order,CAPPED,False,88943,5001,3040,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,14,"n=40,k=3",9fbaed6721696412,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,2875,46,2875,1.0,0.0,0.0,True,
+colouring,clique-unsat,14,"n=40,k=3",9fbaed6721696412,UNSAT,degree,static descending-degree vertex order,UNSAT,True,5854,208,2875,0.49111718,0.50888282,50.888282,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,14,"n=40,k=3",9fbaed6721696412,UNSAT,input,input vertex order,CAPPED,False,116400,5001,2875,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,14,"n=40,k=3",9fbaed6721696412,UNSAT,random,seeded random static order,CAPPED,False,115539,5001,2875,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,15,"n=40,k=3",4ae63a49c5fea45a,UNSAT,dsatur,choose the uncoloured vertex of greatest saturation (tie: degree),UNSAT,True,3895,64,3895,1.0,0.0,0.0,True,
+colouring,clique-unsat,15,"n=40,k=3",4ae63a49c5fea45a,UNSAT,degree,static descending-degree vertex order,UNSAT,True,32662,1183,3895,0.11925173,0.88074827,88.074827,False,effort-deficiency-above-0.01%
+colouring,clique-unsat,15,"n=40,k=3",4ae63a49c5fea45a,UNSAT,input,input vertex order,CAPPED,False,96382,5001,3895,0.0,1.0,100.0,False,capped
+colouring,clique-unsat,15,"n=40,k=3",4ae63a49c5fea45a,UNSAT,random,seeded random static order,CAPPED,False,97226,5001,3895,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,0,"n=30,subsets=50",4bbe7e1313a7a218,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1169,12,1169,1.0,0.0,0.0,True,
+exact-cover,planted-30,0,"n=30,subsets=50",4bbe7e1313a7a218,SAT,first,first uncovered element / first empty cell in input order,SAT,True,8860,531,1169,0.13194131,0.86805869,86.805869,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,0,"n=30,subsets=50",4bbe7e1313a7a218,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,338028,5001,1169,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,0,"n=30,subsets=50",4bbe7e1313a7a218,SAT,random,seeded random static order,SAT,True,1607,92,1169,0.72744244,0.27255756,27.255756,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,1,"n=30,subsets=50",5c373cdf70a2ba43,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1020,10,163,0.15980392,0.84019608,84.019608,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,1,"n=30,subsets=50",5c373cdf70a2ba43,SAT,first,first uncovered element / first empty cell in input order,SAT,True,163,10,163,1.0,0.0,0.0,True,
+exact-cover,planted-30,1,"n=30,subsets=50",5c373cdf70a2ba43,SAT,max-degree,element with most available subsets first (anti-inclination),SAT,True,186513,2847,163,0.00087393,0.99912607,99.912607,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,1,"n=30,subsets=50",5c373cdf70a2ba43,SAT,random,seeded random static order,SAT,True,5409,305,163,0.03013496,0.96986504,96.986504,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,2,"n=30,subsets=50",1cfd8e6231833691,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2151,21,2151,1.0,0.0,0.0,True,
+exact-cover,planted-30,2,"n=30,subsets=50",1cfd8e6231833691,SAT,first,first uncovered element / first empty cell in input order,SAT,True,10744,569,2151,0.20020477,0.79979523,79.979523,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,2,"n=30,subsets=50",1cfd8e6231833691,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,327034,5001,2151,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,2,"n=30,subsets=50",1cfd8e6231833691,SAT,random,seeded random static order,SAT,True,2727,156,2151,0.78877888,0.21122112,21.122112,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,3,"n=30,subsets=50",02acbc96b9b4ec79,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3050,30,3050,1.0,0.0,0.0,True,
+exact-cover,planted-30,3,"n=30,subsets=50",02acbc96b9b4ec79,SAT,first,first uncovered element / first empty cell in input order,SAT,True,43894,2508,3050,0.06948558,0.93051442,93.051442,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,3,"n=30,subsets=50",02acbc96b9b4ec79,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,331892,5001,3050,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,3,"n=30,subsets=50",02acbc96b9b4ec79,SAT,random,seeded random static order,SAT,True,19288,1310,3050,0.15812941,0.84187059,84.187059,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,4,"n=30,subsets=50",61e2c0fd80aeca48,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2636,24,2636,1.0,0.0,0.0,True,
+exact-cover,planted-30,4,"n=30,subsets=50",61e2c0fd80aeca48,SAT,first,first uncovered element / first empty cell in input order,SAT,True,11386,688,2636,0.23151238,0.76848762,76.848762,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,4,"n=30,subsets=50",61e2c0fd80aeca48,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,334190,5001,2636,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,4,"n=30,subsets=50",61e2c0fd80aeca48,SAT,random,seeded random static order,SAT,True,14242,847,2636,0.18508636,0.81491364,81.491364,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,5,"n=30,subsets=50",6e838b614f56c23a,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1327,13,1327,1.0,0.0,0.0,True,
+exact-cover,planted-30,5,"n=30,subsets=50",6e838b614f56c23a,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1741,125,1327,0.76220563,0.23779437,23.779437,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,5,"n=30,subsets=50",6e838b614f56c23a,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,329392,5001,1327,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,5,"n=30,subsets=50",6e838b614f56c23a,SAT,random,seeded random static order,SAT,True,2654,176,1327,0.5,0.5,50.0,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,6,"n=30,subsets=50",b5dd4ea47c50a49f,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1014,10,1014,1.0,0.0,0.0,True,
+exact-cover,planted-30,6,"n=30,subsets=50",b5dd4ea47c50a49f,SAT,first,first uncovered element / first empty cell in input order,SAT,True,6390,425,1014,0.15868545,0.84131455,84.131455,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,6,"n=30,subsets=50",b5dd4ea47c50a49f,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,331691,5001,1014,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,6,"n=30,subsets=50",b5dd4ea47c50a49f,SAT,random,seeded random static order,SAT,True,6953,406,1014,0.14583633,0.85416367,85.416367,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,7,"n=30,subsets=50",5c065860a0a4d8cb,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1051,10,1051,1.0,0.0,0.0,True,
+exact-cover,planted-30,7,"n=30,subsets=50",5c065860a0a4d8cb,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1881,110,1051,0.55874535,0.44125465,44.125465,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,7,"n=30,subsets=50",5c065860a0a4d8cb,SAT,max-degree,element with most available subsets first (anti-inclination),SAT,True,259200,3884,1051,0.00405478,0.99594522,99.594522,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,7,"n=30,subsets=50",5c065860a0a4d8cb,SAT,random,seeded random static order,SAT,True,2151,146,1051,0.48860995,0.51139005,51.139005,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,8,"n=30,subsets=50",51963336fc7d1031,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1686,15,1686,1.0,0.0,0.0,True,
+exact-cover,planted-30,8,"n=30,subsets=50",51963336fc7d1031,SAT,first,first uncovered element / first empty cell in input order,SAT,True,5183,280,1686,0.32529423,0.67470577,67.470577,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,8,"n=30,subsets=50",51963336fc7d1031,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,333484,5001,1686,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,8,"n=30,subsets=50",51963336fc7d1031,SAT,random,seeded random static order,SAT,True,3861,187,1686,0.43667444,0.56332556,56.332556,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,9,"n=30,subsets=50",d2606a20838f8e43,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1703,17,1703,1.0,0.0,0.0,True,
+exact-cover,planted-30,9,"n=30,subsets=50",d2606a20838f8e43,SAT,first,first uncovered element / first empty cell in input order,SAT,True,7646,460,1703,0.22273084,0.77726916,77.726916,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,9,"n=30,subsets=50",d2606a20838f8e43,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,341175,5001,1703,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,9,"n=30,subsets=50",d2606a20838f8e43,SAT,random,seeded random static order,SAT,True,7878,403,1703,0.21617162,0.78382838,78.382838,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,10,"n=30,subsets=50",bfa394feae380e1e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3301,30,3301,1.0,0.0,0.0,True,
+exact-cover,planted-30,10,"n=30,subsets=50",bfa394feae380e1e,SAT,first,first uncovered element / first empty cell in input order,SAT,True,10702,590,3301,0.30844702,0.69155298,69.155298,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,10,"n=30,subsets=50",bfa394feae380e1e,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,322554,5001,3301,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,10,"n=30,subsets=50",bfa394feae380e1e,SAT,random,seeded random static order,SAT,True,7405,467,3301,0.44577988,0.55422012,55.422012,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,11,"n=30,subsets=50",84d0cdf3408899a5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2577,24,2577,1.0,0.0,0.0,True,
+exact-cover,planted-30,11,"n=30,subsets=50",84d0cdf3408899a5,SAT,first,first uncovered element / first empty cell in input order,SAT,True,19611,1174,2577,0.13140584,0.86859416,86.859416,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,11,"n=30,subsets=50",84d0cdf3408899a5,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,338639,5001,2577,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,11,"n=30,subsets=50",84d0cdf3408899a5,SAT,random,seeded random static order,SAT,True,5842,304,2577,0.44111606,0.55888394,55.888394,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,12,"n=30,subsets=50",8d8313cc3864f840,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3535,35,3535,1.0,0.0,0.0,True,
+exact-cover,planted-30,12,"n=30,subsets=50",8d8313cc3864f840,SAT,first,first uncovered element / first empty cell in input order,SAT,True,13525,757,3535,0.26136784,0.73863216,73.863216,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,12,"n=30,subsets=50",8d8313cc3864f840,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,327614,5001,3535,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,12,"n=30,subsets=50",8d8313cc3864f840,SAT,random,seeded random static order,SAT,True,5121,268,3535,0.69029486,0.30970514,30.970514,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,13,"n=30,subsets=50",92d612644b90e67c,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2930,29,1121,0.38259386,0.61740614,61.740614,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,13,"n=30,subsets=50",92d612644b90e67c,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1121,56,1121,1.0,0.0,0.0,True,
+exact-cover,planted-30,13,"n=30,subsets=50",92d612644b90e67c,SAT,max-degree,element with most available subsets first (anti-inclination),SAT,True,312337,4794,1121,0.00358907,0.99641093,99.641093,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,13,"n=30,subsets=50",92d612644b90e67c,SAT,random,seeded random static order,SAT,True,1581,88,1121,0.70904491,0.29095509,29.095509,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,14,"n=30,subsets=50",50a05691d3b0980c,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1136,11,1136,1.0,0.0,0.0,True,
+exact-cover,planted-30,14,"n=30,subsets=50",50a05691d3b0980c,SAT,first,first uncovered element / first empty cell in input order,SAT,True,17778,1158,1136,0.0638992,0.9361008,93.61008,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,14,"n=30,subsets=50",50a05691d3b0980c,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,342665,5001,1136,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,14,"n=30,subsets=50",50a05691d3b0980c,SAT,random,seeded random static order,SAT,True,2500,137,1136,0.4544,0.5456,54.56,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,15,"n=30,subsets=50",fd61274e4c3f4422,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2709,26,2709,1.0,0.0,0.0,True,
+exact-cover,planted-30,15,"n=30,subsets=50",fd61274e4c3f4422,SAT,first,first uncovered element / first empty cell in input order,SAT,True,4501,255,2709,0.60186625,0.39813375,39.813375,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,15,"n=30,subsets=50",fd61274e4c3f4422,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,341673,5001,2709,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,15,"n=30,subsets=50",fd61274e4c3f4422,SAT,random,seeded random static order,SAT,True,7603,451,2709,0.35630672,0.64369328,64.369328,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,16,"n=30,subsets=50",6376c0d0c05a4299,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1025,10,1025,1.0,0.0,0.0,True,
+exact-cover,planted-30,16,"n=30,subsets=50",6376c0d0c05a4299,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3149,173,1025,0.32550016,0.67449984,67.449984,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,16,"n=30,subsets=50",6376c0d0c05a4299,SAT,max-degree,element with most available subsets first (anti-inclination),SAT,True,235519,3532,1025,0.00435209,0.99564791,99.564791,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,16,"n=30,subsets=50",6376c0d0c05a4299,SAT,random,seeded random static order,SAT,True,3501,224,1025,0.29277349,0.70722651,70.722651,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,17,"n=30,subsets=50",264738aac5ef35f2,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1071,10,1071,1.0,0.0,0.0,True,
+exact-cover,planted-30,17,"n=30,subsets=50",264738aac5ef35f2,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2774,176,1071,0.38608508,0.61391492,61.391492,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,17,"n=30,subsets=50",264738aac5ef35f2,SAT,max-degree,element with most available subsets first (anti-inclination),SAT,True,82837,1233,1071,0.01292901,0.98707099,98.707099,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,17,"n=30,subsets=50",264738aac5ef35f2,SAT,random,seeded random static order,SAT,True,14336,769,1071,0.07470703,0.92529297,92.529297,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,18,"n=30,subsets=50",608fab72ada40ff5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1939,20,1939,1.0,0.0,0.0,True,
+exact-cover,planted-30,18,"n=30,subsets=50",608fab72ada40ff5,SAT,first,first uncovered element / first empty cell in input order,SAT,True,20766,1311,1939,0.09337378,0.90662622,90.662622,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,18,"n=30,subsets=50",608fab72ada40ff5,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,334782,5001,1939,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,18,"n=30,subsets=50",608fab72ada40ff5,SAT,random,seeded random static order,SAT,True,7703,451,1939,0.25172011,0.74827989,74.827989,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,19,"n=30,subsets=50",4a65a13df66d7e3a,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1023,10,1023,1.0,0.0,0.0,True,
+exact-cover,planted-30,19,"n=30,subsets=50",4a65a13df66d7e3a,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2962,206,1023,0.34537475,0.65462525,65.462525,False,effort-deficiency-above-0.01%
+exact-cover,planted-30,19,"n=30,subsets=50",4a65a13df66d7e3a,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,346965,5001,1023,0.0,1.0,100.0,False,capped
+exact-cover,planted-30,19,"n=30,subsets=50",4a65a13df66d7e3a,SAT,random,seeded random static order,SAT,True,3208,153,1023,0.31889027,0.68110973,68.110973,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,0,"n=42,subsets=124",e59089600f795e74,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,4378,23,4378,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,0,"n=42,subsets=124",e59089600f795e74,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,122010,5001,4378,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,0,"n=42,subsets=124",e59089600f795e74,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,640832,5001,4378,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,0,"n=42,subsets=124",e59089600f795e74,SAT,random,seeded random static order,CAPPED,False,131348,5001,4378,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,1,"n=42,subsets=124",42d1886eb6ca078b,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,9958,50,9958,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,1,"n=42,subsets=124",42d1886eb6ca078b,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,117974,5001,9958,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,1,"n=42,subsets=124",42d1886eb6ca078b,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,596240,5001,9958,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,1,"n=42,subsets=124",42d1886eb6ca078b,SAT,random,seeded random static order,CAPPED,False,147405,5001,9958,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,2,"n=42,subsets=124",9ed352b97f986aa5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,6003,29,6003,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,2,"n=42,subsets=124",9ed352b97f986aa5,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,134288,5001,6003,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,2,"n=42,subsets=124",9ed352b97f986aa5,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,648106,5001,6003,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,2,"n=42,subsets=124",9ed352b97f986aa5,SAT,random,seeded random static order,CAPPED,False,137977,5001,6003,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,3,"n=42,subsets=124",add1108588173289,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,29855,178,29855,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,3,"n=42,subsets=124",add1108588173289,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,133978,5001,29855,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,3,"n=42,subsets=124",add1108588173289,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,554379,5001,29855,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,3,"n=42,subsets=124",add1108588173289,SAT,random,seeded random static order,CAPPED,False,126914,5001,29855,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,4,"n=42,subsets=124",a6d1b717dc4c0788,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,44188,253,44188,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,4,"n=42,subsets=124",a6d1b717dc4c0788,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,143046,5001,44188,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,4,"n=42,subsets=124",a6d1b717dc4c0788,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,604081,5001,44188,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,4,"n=42,subsets=124",a6d1b717dc4c0788,SAT,random,seeded random static order,CAPPED,False,129794,5001,44188,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,5,"n=42,subsets=124",741d851754f369ea,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,88780,485,88780,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,5,"n=42,subsets=124",741d851754f369ea,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,140051,5001,88780,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,5,"n=42,subsets=124",741d851754f369ea,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,590448,5001,88780,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,5,"n=42,subsets=124",741d851754f369ea,SAT,random,seeded random static order,CAPPED,False,127016,5001,88780,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,6,"n=42,subsets=124",da0986d44e59559b,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,15358,92,15358,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,6,"n=42,subsets=124",da0986d44e59559b,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,138365,5001,15358,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,6,"n=42,subsets=124",da0986d44e59559b,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,639376,5001,15358,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,6,"n=42,subsets=124",da0986d44e59559b,SAT,random,seeded random static order,SAT,True,50574,2042,15358,0.30367382,0.69632618,69.632618,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,7,"n=42,subsets=124",557eb630ba46cbbc,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3248,15,3248,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,7,"n=42,subsets=124",557eb630ba46cbbc,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,145203,5001,3248,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,7,"n=42,subsets=124",557eb630ba46cbbc,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,601298,5001,3248,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,7,"n=42,subsets=124",557eb630ba46cbbc,SAT,random,seeded random static order,CAPPED,False,139963,5001,3248,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,8,"n=42,subsets=124",ae32985b2a3351ca,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,26923,149,26923,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,8,"n=42,subsets=124",ae32985b2a3351ca,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,134287,5001,26923,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,8,"n=42,subsets=124",ae32985b2a3351ca,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,630372,5001,26923,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,8,"n=42,subsets=124",ae32985b2a3351ca,SAT,random,seeded random static order,CAPPED,False,103425,5001,26923,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,9,"n=42,subsets=124",3ec397d02790d3b2,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,14280,73,14280,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,9,"n=42,subsets=124",3ec397d02790d3b2,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,146971,5001,14280,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,9,"n=42,subsets=124",3ec397d02790d3b2,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,592261,5001,14280,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,9,"n=42,subsets=124",3ec397d02790d3b2,SAT,random,seeded random static order,SAT,True,73774,2625,14280,0.19356413,0.80643587,80.643587,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,10,"n=42,subsets=124",e3247da41dc53988,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,106031,589,106031,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,10,"n=42,subsets=124",e3247da41dc53988,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,128024,5001,106031,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,10,"n=42,subsets=124",e3247da41dc53988,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,597991,5001,106031,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,10,"n=42,subsets=124",e3247da41dc53988,SAT,random,seeded random static order,CAPPED,False,127546,5001,106031,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,11,"n=42,subsets=124",16893277dc2a67e0,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,8573,49,8573,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,11,"n=42,subsets=124",16893277dc2a67e0,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,142564,5001,8573,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,11,"n=42,subsets=124",16893277dc2a67e0,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,598306,5001,8573,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,11,"n=42,subsets=124",16893277dc2a67e0,SAT,random,seeded random static order,CAPPED,False,138512,5001,8573,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,12,"n=42,subsets=124",cac1f0f89cca6372,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,12333,69,12333,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,12,"n=42,subsets=124",cac1f0f89cca6372,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,123641,5001,12333,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,12,"n=42,subsets=124",cac1f0f89cca6372,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,660135,5001,12333,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,12,"n=42,subsets=124",cac1f0f89cca6372,SAT,random,seeded random static order,SAT,True,67167,2909,12333,0.18361695,0.81638305,81.638305,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,13,"n=42,subsets=124",12d40e67e0c9372f,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,9020,46,9020,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,13,"n=42,subsets=124",12d40e67e0c9372f,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,128291,5001,9020,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,13,"n=42,subsets=124",12d40e67e0c9372f,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,592812,5001,9020,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,13,"n=42,subsets=124",12d40e67e0c9372f,SAT,random,seeded random static order,SAT,True,135544,4535,9020,0.06654666,0.93345334,93.345334,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,14,"n=42,subsets=124",d51b8ab927306577,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,46014,280,45975,0.99915243,0.00084757,0.084757,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,14,"n=42,subsets=124",d51b8ab927306577,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,148448,5001,45975,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,14,"n=42,subsets=124",d51b8ab927306577,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,617264,5001,45975,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,14,"n=42,subsets=124",d51b8ab927306577,SAT,random,seeded random static order,SAT,True,45975,1628,45975,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,15,"n=42,subsets=124",ac1e1bb810785982,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,46765,285,46765,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,15,"n=42,subsets=124",ac1e1bb810785982,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,126766,5001,46765,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,15,"n=42,subsets=124",ac1e1bb810785982,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,635555,5001,46765,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,15,"n=42,subsets=124",ac1e1bb810785982,SAT,random,seeded random static order,CAPPED,False,131402,5001,46765,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,16,"n=42,subsets=124",1c76bb07988637e9,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,34471,196,34471,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,16,"n=42,subsets=124",1c76bb07988637e9,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,115875,5001,34471,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,16,"n=42,subsets=124",1c76bb07988637e9,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,643026,5001,34471,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,16,"n=42,subsets=124",1c76bb07988637e9,SAT,random,seeded random static order,CAPPED,False,134404,5001,34471,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,17,"n=42,subsets=124",4ff52acbe273514d,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,24711,142,24711,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,17,"n=42,subsets=124",4ff52acbe273514d,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,119549,5001,24711,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,17,"n=42,subsets=124",4ff52acbe273514d,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,649326,5001,24711,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,17,"n=42,subsets=124",4ff52acbe273514d,SAT,random,seeded random static order,CAPPED,False,131129,5001,24711,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,18,"n=42,subsets=124",e91f63b5cb0f7978,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,47084,255,47084,1.0,0.0,0.0,True,
+exact-cover,planted-42-dense,18,"n=42,subsets=124",e91f63b5cb0f7978,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,127908,5001,47084,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,18,"n=42,subsets=124",e91f63b5cb0f7978,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,667680,5001,47084,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,18,"n=42,subsets=124",e91f63b5cb0f7978,SAT,random,seeded random static order,CAPPED,False,128449,5001,47084,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,19,"n=42,subsets=124",21ceb1f521d2d7aa,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,5175,25,1322,0.25545894,0.74454106,74.454106,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,19,"n=42,subsets=124",21ceb1f521d2d7aa,SAT,first,first uncovered element / first empty cell in input order,SAT,True,29547,1170,1322,0.04474228,0.95525772,95.525772,False,effort-deficiency-above-0.01%
+exact-cover,planted-42-dense,19,"n=42,subsets=124",21ceb1f521d2d7aa,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,581602,5001,1322,0.0,1.0,100.0,False,capped
+exact-cover,planted-42-dense,19,"n=42,subsets=124",21ceb1f521d2d7aa,SAT,random,seeded random static order,SAT,True,1322,51,1322,1.0,0.0,0.0,True,
+exact-cover,random-30,0,"n=30,subsets=70",139573e356441a3d,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,7038,53,7038,1.0,0.0,0.0,True,
+exact-cover,random-30,0,"n=30,subsets=70",139573e356441a3d,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,96112,5001,7038,0.0,1.0,100.0,False,capped
+exact-cover,random-30,0,"n=30,subsets=70",139573e356441a3d,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,389406,5001,7038,0.0,1.0,100.0,False,capped
+exact-cover,random-30,0,"n=30,subsets=70",139573e356441a3d,UNSAT,random,seeded random static order,CAPPED,False,90512,5001,7038,0.0,1.0,100.0,False,capped
+exact-cover,random-30,1,"n=30,subsets=70",753c1b8ac057c33d,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,9672,84,1637,0.16925145,0.83074855,83.074855,False,effort-deficiency-above-0.01%
+exact-cover,random-30,1,"n=30,subsets=70",753c1b8ac057c33d,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1637,82,1637,1.0,0.0,0.0,True,
+exact-cover,random-30,1,"n=30,subsets=70",753c1b8ac057c33d,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,394319,5001,1637,0.0,1.0,100.0,False,capped
+exact-cover,random-30,1,"n=30,subsets=70",753c1b8ac057c33d,SAT,random,seeded random static order,SAT,True,69264,3884,1637,0.02363421,0.97636579,97.636579,False,effort-deficiency-above-0.01%
+exact-cover,random-30,2,"n=30,subsets=70",8810bd5840165d7f,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,7641,60,7641,1.0,0.0,0.0,True,
+exact-cover,random-30,2,"n=30,subsets=70",8810bd5840165d7f,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,107784,5001,7641,0.0,1.0,100.0,False,capped
+exact-cover,random-30,2,"n=30,subsets=70",8810bd5840165d7f,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,386537,5001,7641,0.0,1.0,100.0,False,capped
+exact-cover,random-30,2,"n=30,subsets=70",8810bd5840165d7f,UNSAT,random,seeded random static order,CAPPED,False,100292,5001,7641,0.0,1.0,100.0,False,capped
+exact-cover,random-30,3,"n=30,subsets=70",2a1aebdde1212fea,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,5621,48,894,0.15904643,0.84095357,84.095357,False,effort-deficiency-above-0.01%
+exact-cover,random-30,3,"n=30,subsets=70",2a1aebdde1212fea,SAT,first,first uncovered element / first empty cell in input order,SAT,True,894,49,894,1.0,0.0,0.0,True,
+exact-cover,random-30,3,"n=30,subsets=70",2a1aebdde1212fea,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,400535,5001,894,0.0,1.0,100.0,False,capped
+exact-cover,random-30,3,"n=30,subsets=70",2a1aebdde1212fea,SAT,random,seeded random static order,SAT,True,13942,653,894,0.06412279,0.93587721,93.587721,False,effort-deficiency-above-0.01%
+exact-cover,random-30,4,"n=30,subsets=70",ab772637877472d7,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3540,28,599,0.16920904,0.83079096,83.079096,False,effort-deficiency-above-0.01%
+exact-cover,random-30,4,"n=30,subsets=70",ab772637877472d7,SAT,first,first uncovered element / first empty cell in input order,SAT,True,870,46,599,0.68850575,0.31149425,31.149425,False,effort-deficiency-above-0.01%
+exact-cover,random-30,4,"n=30,subsets=70",ab772637877472d7,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,391828,5001,599,0.0,1.0,100.0,False,capped
+exact-cover,random-30,4,"n=30,subsets=70",ab772637877472d7,SAT,random,seeded random static order,SAT,True,599,32,599,1.0,0.0,0.0,True,
+exact-cover,random-30,5,"n=30,subsets=70",ba81d84627357ec8,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,6164,48,6164,1.0,0.0,0.0,True,
+exact-cover,random-30,5,"n=30,subsets=70",ba81d84627357ec8,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,75622,3581,6164,0.08151067,0.91848933,91.848933,False,effort-deficiency-above-0.01%
+exact-cover,random-30,5,"n=30,subsets=70",ba81d84627357ec8,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,380129,5001,6164,0.0,1.0,100.0,False,capped
+exact-cover,random-30,5,"n=30,subsets=70",ba81d84627357ec8,UNSAT,random,seeded random static order,UNSAT,True,32760,1740,6164,0.18815629,0.81184371,81.184371,False,effort-deficiency-above-0.01%
+exact-cover,random-30,6,"n=30,subsets=70",f6743f55e07a263e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,13901,124,11809,0.84950723,0.15049277,15.049277,False,effort-deficiency-above-0.01%
+exact-cover,random-30,6,"n=30,subsets=70",f6743f55e07a263e,SAT,first,first uncovered element / first empty cell in input order,SAT,True,11809,546,11809,1.0,0.0,0.0,True,
+exact-cover,random-30,6,"n=30,subsets=70",f6743f55e07a263e,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,407916,5001,11809,0.0,1.0,100.0,False,capped
+exact-cover,random-30,6,"n=30,subsets=70",f6743f55e07a263e,SAT,random,seeded random static order,SAT,True,49047,2144,11809,0.24076906,0.75923094,75.923094,False,effort-deficiency-above-0.01%
+exact-cover,random-30,7,"n=30,subsets=70",ef1d869230882f90,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,6128,52,2236,0.36488251,0.63511749,63.511749,False,effort-deficiency-above-0.01%
+exact-cover,random-30,7,"n=30,subsets=70",ef1d869230882f90,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2236,99,2236,1.0,0.0,0.0,True,
+exact-cover,random-30,7,"n=30,subsets=70",ef1d869230882f90,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,404813,5001,2236,0.0,1.0,100.0,False,capped
+exact-cover,random-30,7,"n=30,subsets=70",ef1d869230882f90,SAT,random,seeded random static order,SAT,True,30921,1600,2236,0.07231331,0.92768669,92.768669,False,effort-deficiency-above-0.01%
+exact-cover,random-30,8,"n=30,subsets=70",95455a12c91dabc7,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,1231,9,1231,1.0,0.0,0.0,True,
+exact-cover,random-30,8,"n=30,subsets=70",95455a12c91dabc7,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,60497,2964,1231,0.02034812,0.97965188,97.965188,False,effort-deficiency-above-0.01%
+exact-cover,random-30,8,"n=30,subsets=70",95455a12c91dabc7,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,399467,5001,1231,0.0,1.0,100.0,False,capped
+exact-cover,random-30,8,"n=30,subsets=70",95455a12c91dabc7,UNSAT,random,seeded random static order,UNSAT,True,37138,1874,1231,0.03314664,0.96685336,96.685336,False,effort-deficiency-above-0.01%
+exact-cover,random-30,9,"n=30,subsets=70",b492acf1f063858f,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,11134,89,11134,1.0,0.0,0.0,True,
+exact-cover,random-30,9,"n=30,subsets=70",b492acf1f063858f,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,101779,5001,11134,0.0,1.0,100.0,False,capped
+exact-cover,random-30,9,"n=30,subsets=70",b492acf1f063858f,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,389956,5001,11134,0.0,1.0,100.0,False,capped
+exact-cover,random-30,9,"n=30,subsets=70",b492acf1f063858f,UNSAT,random,seeded random static order,UNSAT,True,100863,4940,11134,0.11038736,0.88961264,88.961264,False,effort-deficiency-above-0.01%
+exact-cover,random-30,10,"n=30,subsets=70",958ed2757f3c43cb,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,3423,24,3423,1.0,0.0,0.0,True,
+exact-cover,random-30,10,"n=30,subsets=70",958ed2757f3c43cb,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,42175,2289,3423,0.08116183,0.91883817,91.883817,False,effort-deficiency-above-0.01%
+exact-cover,random-30,10,"n=30,subsets=70",958ed2757f3c43cb,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,424023,5001,3423,0.0,1.0,100.0,False,capped
+exact-cover,random-30,10,"n=30,subsets=70",958ed2757f3c43cb,UNSAT,random,seeded random static order,UNSAT,True,37966,1953,3423,0.09015962,0.90984038,90.984038,False,effort-deficiency-above-0.01%
+exact-cover,random-30,11,"n=30,subsets=70",d3d4fecdc8127b11,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,10924,93,1072,0.09813255,0.90186745,90.186745,False,effort-deficiency-above-0.01%
+exact-cover,random-30,11,"n=30,subsets=70",d3d4fecdc8127b11,SAT,first,first uncovered element / first empty cell in input order,SAT,True,25768,1158,1072,0.04160199,0.95839801,95.839801,False,effort-deficiency-above-0.01%
+exact-cover,random-30,11,"n=30,subsets=70",d3d4fecdc8127b11,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,399028,5001,1072,0.0,1.0,100.0,False,capped
+exact-cover,random-30,11,"n=30,subsets=70",d3d4fecdc8127b11,SAT,random,seeded random static order,SAT,True,1072,58,1072,1.0,0.0,0.0,True,
+exact-cover,random-30,12,"n=30,subsets=70",d1d4505a86cf64a7,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,1742,12,1742,1.0,0.0,0.0,True,
+exact-cover,random-30,12,"n=30,subsets=70",d1d4505a86cf64a7,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,101892,5001,1742,0.0,1.0,100.0,False,capped
+exact-cover,random-30,12,"n=30,subsets=70",d1d4505a86cf64a7,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,441101,5001,1742,0.0,1.0,100.0,False,capped
+exact-cover,random-30,12,"n=30,subsets=70",d1d4505a86cf64a7,UNSAT,random,seeded random static order,UNSAT,True,74368,4395,1742,0.02342405,0.97657595,97.657595,False,effort-deficiency-above-0.01%
+exact-cover,random-30,13,"n=30,subsets=70",9fa3aea1da00eb7e,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,6942,53,6942,1.0,0.0,0.0,True,
+exact-cover,random-30,13,"n=30,subsets=70",9fa3aea1da00eb7e,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,77448,3782,6942,0.08963434,0.91036566,91.036566,False,effort-deficiency-above-0.01%
+exact-cover,random-30,13,"n=30,subsets=70",9fa3aea1da00eb7e,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,397377,5001,6942,0.0,1.0,100.0,False,capped
+exact-cover,random-30,13,"n=30,subsets=70",9fa3aea1da00eb7e,UNSAT,random,seeded random static order,CAPPED,False,94997,5001,6942,0.0,1.0,100.0,False,capped
+exact-cover,random-30,14,"n=30,subsets=70",dbb9d23edc24e4c1,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3365,27,3365,1.0,0.0,0.0,True,
+exact-cover,random-30,14,"n=30,subsets=70",dbb9d23edc24e4c1,SAT,first,first uncovered element / first empty cell in input order,SAT,True,7962,368,3365,0.4226325,0.5773675,57.73675,False,effort-deficiency-above-0.01%
+exact-cover,random-30,14,"n=30,subsets=70",dbb9d23edc24e4c1,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,402125,5001,3365,0.0,1.0,100.0,False,capped
+exact-cover,random-30,14,"n=30,subsets=70",dbb9d23edc24e4c1,SAT,random,seeded random static order,SAT,True,34188,1624,3365,0.09842635,0.90157365,90.157365,False,effort-deficiency-above-0.01%
+exact-cover,random-30,15,"n=30,subsets=70",020df0bb6169135f,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,8788,71,8788,1.0,0.0,0.0,True,
+exact-cover,random-30,15,"n=30,subsets=70",020df0bb6169135f,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,99280,5001,8788,0.0,1.0,100.0,False,capped
+exact-cover,random-30,15,"n=30,subsets=70",020df0bb6169135f,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,393038,5001,8788,0.0,1.0,100.0,False,capped
+exact-cover,random-30,15,"n=30,subsets=70",020df0bb6169135f,UNSAT,random,seeded random static order,CAPPED,False,97549,5001,8788,0.0,1.0,100.0,False,capped
+exact-cover,random-30,16,"n=30,subsets=70",b2a0f05596ebcd12,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,8114,64,8114,1.0,0.0,0.0,True,
+exact-cover,random-30,16,"n=30,subsets=70",b2a0f05596ebcd12,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,72665,4085,8114,0.11166311,0.88833689,88.833689,False,effort-deficiency-above-0.01%
+exact-cover,random-30,16,"n=30,subsets=70",b2a0f05596ebcd12,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,414210,5001,8114,0.0,1.0,100.0,False,capped
+exact-cover,random-30,16,"n=30,subsets=70",b2a0f05596ebcd12,UNSAT,random,seeded random static order,CAPPED,False,105735,5001,8114,0.0,1.0,100.0,False,capped
+exact-cover,random-30,17,"n=30,subsets=70",1eda52a53aa22077,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,12444,106,12444,1.0,0.0,0.0,True,
+exact-cover,random-30,17,"n=30,subsets=70",1eda52a53aa22077,SAT,first,first uncovered element / first empty cell in input order,SAT,True,27911,1410,12444,0.44584572,0.55415428,55.415428,False,effort-deficiency-above-0.01%
+exact-cover,random-30,17,"n=30,subsets=70",1eda52a53aa22077,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,406048,5001,12444,0.0,1.0,100.0,False,capped
+exact-cover,random-30,17,"n=30,subsets=70",1eda52a53aa22077,SAT,random,seeded random static order,SAT,True,40074,1942,12444,0.31052553,0.68947447,68.947447,False,effort-deficiency-above-0.01%
+exact-cover,random-30,18,"n=30,subsets=70",d8a9fd36c0af1073,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,6433,53,6433,1.0,0.0,0.0,True,
+exact-cover,random-30,18,"n=30,subsets=70",d8a9fd36c0af1073,SAT,first,first uncovered element / first empty cell in input order,SAT,True,14994,721,6433,0.42903828,0.57096172,57.096172,False,effort-deficiency-above-0.01%
+exact-cover,random-30,18,"n=30,subsets=70",d8a9fd36c0af1073,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,416034,5001,6433,0.0,1.0,100.0,False,capped
+exact-cover,random-30,18,"n=30,subsets=70",d8a9fd36c0af1073,SAT,random,seeded random static order,SAT,True,29598,1552,6433,0.21734577,0.78265423,78.265423,False,effort-deficiency-above-0.01%
+exact-cover,random-30,19,"n=30,subsets=70",1d6d894d13e1cfcc,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,6043,48,6043,1.0,0.0,0.0,True,
+exact-cover,random-30,19,"n=30,subsets=70",1d6d894d13e1cfcc,SAT,first,first uncovered element / first empty cell in input order,SAT,True,24730,1064,6043,0.24435908,0.75564092,75.564092,False,effort-deficiency-above-0.01%
+exact-cover,random-30,19,"n=30,subsets=70",1d6d894d13e1cfcc,SAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,381564,5001,6043,0.0,1.0,100.0,False,capped
+exact-cover,random-30,19,"n=30,subsets=70",1d6d894d13e1cfcc,SAT,random,seeded random static order,SAT,True,43025,2307,6043,0.14045322,0.85954678,85.954678,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,0,"n=24,subsets=70",d9e913dfdd1e6f1f,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,16477,165,16477,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,0,"n=24,subsets=70",d9e913dfdd1e6f1f,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,24128,1244,16477,0.68289954,0.31710046,31.710046,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,0,"n=24,subsets=70",d9e913dfdd1e6f1f,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,367768,5001,16477,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,0,"n=24,subsets=70",d9e913dfdd1e6f1f,UNSAT,random,seeded random static order,UNSAT,True,74352,3658,16477,0.22160803,0.77839197,77.839197,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,1,"n=24,subsets=70",c3037c5eeb4177bc,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,26710,281,26710,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,1,"n=24,subsets=70",c3037c5eeb4177bc,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,46365,2704,26710,0.5760811,0.4239189,42.39189,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,1,"n=24,subsets=70",c3037c5eeb4177bc,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,372191,5001,26710,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,1,"n=24,subsets=70",c3037c5eeb4177bc,UNSAT,random,seeded random static order,CAPPED,False,103174,5001,26710,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,2,"n=24,subsets=70",d1e0f658624bdb73,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,13173,127,13173,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,2,"n=24,subsets=70",d1e0f658624bdb73,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,54282,3253,13173,0.24267713,0.75732287,75.732287,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,2,"n=24,subsets=70",d1e0f658624bdb73,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,375724,5001,13173,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,2,"n=24,subsets=70",d1e0f658624bdb73,UNSAT,random,seeded random static order,UNSAT,True,51546,2507,13173,0.25555814,0.74444186,74.444186,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,3,"n=24,subsets=70",4a193c0e28b6f959,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,14353,152,14353,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,3,"n=24,subsets=70",4a193c0e28b6f959,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,27890,1706,14353,0.5146289,0.4853711,48.53711,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,3,"n=24,subsets=70",4a193c0e28b6f959,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,362597,5001,14353,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,3,"n=24,subsets=70",4a193c0e28b6f959,UNSAT,random,seeded random static order,UNSAT,True,42416,1950,14353,0.33838646,0.66161354,66.161354,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,4,"n=24,subsets=70",ef354b18d2ed7704,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,18593,205,18593,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,4,"n=24,subsets=70",ef354b18d2ed7704,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,70432,4244,18593,0.26398512,0.73601488,73.601488,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,4,"n=24,subsets=70",ef354b18d2ed7704,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,373516,5001,18593,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,4,"n=24,subsets=70",ef354b18d2ed7704,UNSAT,random,seeded random static order,UNSAT,True,25667,1459,18593,0.72439319,0.27560681,27.560681,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,5,"n=24,subsets=70",cd8402f94d4023ff,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,9027,87,9027,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,5,"n=24,subsets=70",cd8402f94d4023ff,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,70159,3972,9027,0.12866489,0.87133511,87.133511,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,5,"n=24,subsets=70",cd8402f94d4023ff,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,377711,5001,9027,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,5,"n=24,subsets=70",cd8402f94d4023ff,UNSAT,random,seeded random static order,CAPPED,False,98457,5001,9027,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,6,"n=24,subsets=70",cca4cc020a0f89e4,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,12822,127,12822,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,6,"n=24,subsets=70",cca4cc020a0f89e4,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,19518,1182,12822,0.65693206,0.34306794,34.306794,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,6,"n=24,subsets=70",cca4cc020a0f89e4,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,375629,5001,12822,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,6,"n=24,subsets=70",cca4cc020a0f89e4,UNSAT,random,seeded random static order,UNSAT,True,64895,3329,12822,0.19758071,0.80241929,80.241929,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,7,"n=24,subsets=70",f35192aecc92ad98,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,17729,178,17729,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,7,"n=24,subsets=70",f35192aecc92ad98,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,21258,1311,17729,0.83399191,0.16600809,16.600809,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,7,"n=24,subsets=70",f35192aecc92ad98,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,368382,5001,17729,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,7,"n=24,subsets=70",f35192aecc92ad98,UNSAT,random,seeded random static order,UNSAT,True,102864,4338,17729,0.17235379,0.82764621,82.764621,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,8,"n=24,subsets=70",585e3c379ec7d33b,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,17611,194,17611,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,8,"n=24,subsets=70",585e3c379ec7d33b,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,35513,1972,17611,0.49590291,0.50409709,50.409709,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,8,"n=24,subsets=70",585e3c379ec7d33b,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,376302,5001,17611,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,8,"n=24,subsets=70",585e3c379ec7d33b,UNSAT,random,seeded random static order,UNSAT,True,80096,4117,17611,0.21987365,0.78012635,78.012635,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,9,"n=24,subsets=70",b8d5f4738e6c0bbb,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,17404,169,17404,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,9,"n=24,subsets=70",b8d5f4738e6c0bbb,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,31374,1724,17404,0.55472684,0.44527316,44.527316,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,9,"n=24,subsets=70",b8d5f4738e6c0bbb,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,366096,5001,17404,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,9,"n=24,subsets=70",b8d5f4738e6c0bbb,UNSAT,random,seeded random static order,UNSAT,True,90456,4389,17404,0.19240294,0.80759706,80.759706,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,10,"n=24,subsets=70",46e91ceb9a50ac1f,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,17800,177,17800,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,10,"n=24,subsets=70",46e91ceb9a50ac1f,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,58075,3535,17800,0.30650022,0.69349978,69.349978,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,10,"n=24,subsets=70",46e91ceb9a50ac1f,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,377576,5001,17800,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,10,"n=24,subsets=70",46e91ceb9a50ac1f,UNSAT,random,seeded random static order,CAPPED,False,104945,5001,17800,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,11,"n=24,subsets=70",4800776952759735,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,6875,61,6875,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,11,"n=24,subsets=70",4800776952759735,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,43919,2308,6875,0.15653817,0.84346183,84.346183,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,11,"n=24,subsets=70",4800776952759735,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,363494,5001,6875,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,11,"n=24,subsets=70",4800776952759735,UNSAT,random,seeded random static order,UNSAT,True,60640,2720,6875,0.11337401,0.88662599,88.662599,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,12,"n=24,subsets=70",d271b786088221ca,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,21425,225,21425,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,12,"n=24,subsets=70",d271b786088221ca,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,31327,1694,21425,0.68391483,0.31608517,31.608517,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,12,"n=24,subsets=70",d271b786088221ca,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,352731,5001,21425,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,12,"n=24,subsets=70",d271b786088221ca,UNSAT,random,seeded random static order,CAPPED,False,100452,5001,21425,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,13,"n=24,subsets=70",8506dc0492330164,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,20518,215,20518,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,13,"n=24,subsets=70",8506dc0492330164,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,52334,2933,20518,0.3920587,0.6079413,60.79413,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,13,"n=24,subsets=70",8506dc0492330164,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,357771,5001,20518,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,13,"n=24,subsets=70",8506dc0492330164,UNSAT,random,seeded random static order,CAPPED,False,100470,5001,20518,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,14,"n=24,subsets=70",bd1def47b65b61a1,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,10409,102,10409,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,14,"n=24,subsets=70",bd1def47b65b61a1,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,42145,2554,10409,0.24698066,0.75301934,75.301934,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,14,"n=24,subsets=70",bd1def47b65b61a1,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,351405,5001,10409,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,14,"n=24,subsets=70",bd1def47b65b61a1,UNSAT,random,seeded random static order,UNSAT,True,66070,3149,10409,0.15754503,0.84245497,84.245497,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,15,"n=24,subsets=70",e4deba7d8cb5f115,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,28698,306,28698,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,15,"n=24,subsets=70",e4deba7d8cb5f115,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,44646,2550,28698,0.64278995,0.35721005,35.721005,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,15,"n=24,subsets=70",e4deba7d8cb5f115,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,369455,5001,28698,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,15,"n=24,subsets=70",e4deba7d8cb5f115,UNSAT,random,seeded random static order,UNSAT,True,95177,4791,28698,0.30152243,0.69847757,69.847757,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,16,"n=24,subsets=70",a511fd53dc5cb10a,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,10117,102,10117,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,16,"n=24,subsets=70",a511fd53dc5cb10a,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,19863,1023,10117,0.50933897,0.49066103,49.066103,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,16,"n=24,subsets=70",a511fd53dc5cb10a,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,338004,5001,10117,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,16,"n=24,subsets=70",a511fd53dc5cb10a,UNSAT,random,seeded random static order,UNSAT,True,80805,3671,10117,0.12520265,0.87479735,87.479735,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,17,"n=24,subsets=70",b116f6814b9f60be,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,18614,195,10243,0.55028473,0.44971527,44.971527,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,17,"n=24,subsets=70",b116f6814b9f60be,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,10243,601,10243,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,17,"n=24,subsets=70",b116f6814b9f60be,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,376894,5001,10243,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,17,"n=24,subsets=70",b116f6814b9f60be,UNSAT,random,seeded random static order,UNSAT,True,97934,4725,10243,0.10459085,0.89540915,89.540915,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,18,"n=24,subsets=70",0074898063afd959,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,5507,47,5507,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,18,"n=24,subsets=70",0074898063afd959,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,9933,656,5507,0.55441458,0.44558542,44.558542,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,18,"n=24,subsets=70",0074898063afd959,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,361467,5001,5507,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,18,"n=24,subsets=70",0074898063afd959,UNSAT,random,seeded random static order,CAPPED,False,92147,5001,5507,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,19,"n=24,subsets=70",7191b935ab85419d,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,8410,79,8410,1.0,0.0,0.0,True,
+exact-cover,counting-unsat,19,"n=24,subsets=70",7191b935ab85419d,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,15960,837,8410,0.52694236,0.47305764,47.305764,False,effort-deficiency-above-0.01%
+exact-cover,counting-unsat,19,"n=24,subsets=70",7191b935ab85419d,UNSAT,max-degree,element with most available subsets first (anti-inclination),CAPPED,False,372119,5001,8410,0.0,1.0,100.0,False,capped
+exact-cover,counting-unsat,19,"n=24,subsets=70",7191b935ab85419d,UNSAT,random,seeded random static order,UNSAT,True,58132,2609,8410,0.14467075,0.85532925,85.532925,False,effort-deficiency-above-0.01%
+sudoku,clues-45,0,clues=45,445674860bf04233,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,961,36,961,1.0,0.0,0.0,True,
+sudoku,clues-45,0,clues=45,445674860bf04233,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2243,59,961,0.42844405,0.57155595,57.155595,False,effort-deficiency-above-0.01%
+sudoku,clues-45,0,clues=45,445674860bf04233,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14281,36,961,0.06729221,0.93270779,93.270779,False,effort-deficiency-above-0.01%
+sudoku,clues-45,0,clues=45,445674860bf04233,SAT,random,seeded random static order,SAT,True,88574,1590,961,0.01084969,0.98915031,98.915031,False,effort-deficiency-above-0.01%
+sudoku,clues-45,1,clues=45,8f469a92ead52b65,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,952,36,952,1.0,0.0,0.0,True,
+sudoku,clues-45,1,clues=45,8f469a92ead52b65,SAT,first,first uncovered element / first empty cell in input order,SAT,True,8356,163,952,0.11393011,0.88606989,88.606989,False,effort-deficiency-above-0.01%
+sudoku,clues-45,1,clues=45,8f469a92ead52b65,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14272,36,952,0.06670404,0.93329596,93.329596,False,effort-deficiency-above-0.01%
+sudoku,clues-45,1,clues=45,8f469a92ead52b65,SAT,random,seeded random static order,SAT,True,11800,205,952,0.08067797,0.91932203,91.932203,False,effort-deficiency-above-0.01%
+sudoku,clues-45,2,clues=45,78b93d0e6253ce25,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,943,36,943,1.0,0.0,0.0,True,
+sudoku,clues-45,2,clues=45,78b93d0e6253ce25,SAT,first,first uncovered element / first empty cell in input order,SAT,True,4114,134,943,0.22921731,0.77078269,77.078269,False,effort-deficiency-above-0.01%
+sudoku,clues-45,2,clues=45,78b93d0e6253ce25,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14263,36,943,0.06611512,0.93388488,93.388488,False,effort-deficiency-above-0.01%
+sudoku,clues-45,2,clues=45,78b93d0e6253ce25,SAT,random,seeded random static order,CAPPED,False,312364,5001,943,0.0,1.0,100.0,False,capped
+sudoku,clues-45,3,clues=45,42cb95a1acec5893,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,932,36,932,1.0,0.0,0.0,True,
+sudoku,clues-45,3,clues=45,42cb95a1acec5893,SAT,first,first uncovered element / first empty cell in input order,SAT,True,4458,73,932,0.20906236,0.79093764,79.093764,False,effort-deficiency-above-0.01%
+sudoku,clues-45,3,clues=45,42cb95a1acec5893,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14252,36,932,0.06539433,0.93460567,93.460567,False,effort-deficiency-above-0.01%
+sudoku,clues-45,3,clues=45,42cb95a1acec5893,SAT,random,seeded random static order,SAT,True,25723,518,932,0.03623217,0.96376783,96.376783,False,effort-deficiency-above-0.01%
+sudoku,clues-45,4,clues=45,4674d49a01d54618,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,965,36,965,1.0,0.0,0.0,True,
+sudoku,clues-45,4,clues=45,4674d49a01d54618,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1899,39,965,0.50816219,0.49183781,49.183781,False,effort-deficiency-above-0.01%
+sudoku,clues-45,4,clues=45,4674d49a01d54618,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14285,36,965,0.06755338,0.93244662,93.244662,False,effort-deficiency-above-0.01%
+sudoku,clues-45,4,clues=45,4674d49a01d54618,SAT,random,seeded random static order,SAT,True,104951,1766,965,0.00919477,0.99080523,99.080523,False,effort-deficiency-above-0.01%
+sudoku,clues-45,5,clues=45,47a80721a7d56fc5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,949,36,949,1.0,0.0,0.0,True,
+sudoku,clues-45,5,clues=45,47a80721a7d56fc5,SAT,first,first uncovered element / first empty cell in input order,SAT,True,4411,103,949,0.21514396,0.78485604,78.485604,False,effort-deficiency-above-0.01%
+sudoku,clues-45,5,clues=45,47a80721a7d56fc5,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14269,36,949,0.06650781,0.93349219,93.349219,False,effort-deficiency-above-0.01%
+sudoku,clues-45,5,clues=45,47a80721a7d56fc5,SAT,random,seeded random static order,SAT,True,51959,866,949,0.0182644,0.9817356,98.17356,False,effort-deficiency-above-0.01%
+sudoku,clues-45,6,clues=45,04b260ee462bb79a,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,952,36,952,1.0,0.0,0.0,True,
+sudoku,clues-45,6,clues=45,04b260ee462bb79a,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3181,68,952,0.29927696,0.70072304,70.072304,False,effort-deficiency-above-0.01%
+sudoku,clues-45,6,clues=45,04b260ee462bb79a,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14272,36,952,0.06670404,0.93329596,93.329596,False,effort-deficiency-above-0.01%
+sudoku,clues-45,6,clues=45,04b260ee462bb79a,SAT,random,seeded random static order,SAT,True,27085,522,952,0.03514861,0.96485139,96.485139,False,effort-deficiency-above-0.01%
+sudoku,clues-45,7,clues=45,e6b1f66c275b963d,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,956,36,956,1.0,0.0,0.0,True,
+sudoku,clues-45,7,clues=45,e6b1f66c275b963d,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3178,85,956,0.30081812,0.69918188,69.918188,False,effort-deficiency-above-0.01%
+sudoku,clues-45,7,clues=45,e6b1f66c275b963d,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14276,36,956,0.06696554,0.93303446,93.303446,False,effort-deficiency-above-0.01%
+sudoku,clues-45,7,clues=45,e6b1f66c275b963d,SAT,random,seeded random static order,SAT,True,9620,215,956,0.0993763,0.9006237,90.06237,False,effort-deficiency-above-0.01%
+sudoku,clues-45,8,clues=45,a418efdbc9c78270,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,963,36,963,1.0,0.0,0.0,True,
+sudoku,clues-45,8,clues=45,a418efdbc9c78270,SAT,first,first uncovered element / first empty cell in input order,SAT,True,1986,45,963,0.48489426,0.51510574,51.510574,False,effort-deficiency-above-0.01%
+sudoku,clues-45,8,clues=45,a418efdbc9c78270,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14283,36,963,0.06742281,0.93257719,93.257719,False,effort-deficiency-above-0.01%
+sudoku,clues-45,8,clues=45,a418efdbc9c78270,SAT,random,seeded random static order,SAT,True,9106,185,963,0.10575445,0.89424555,89.424555,False,effort-deficiency-above-0.01%
+sudoku,clues-45,9,clues=45,ac5b2fe8a0f639f4,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,950,36,950,1.0,0.0,0.0,True,
+sudoku,clues-45,9,clues=45,ac5b2fe8a0f639f4,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2135,40,950,0.44496487,0.55503513,55.503513,False,effort-deficiency-above-0.01%
+sudoku,clues-45,9,clues=45,ac5b2fe8a0f639f4,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14270,36,950,0.06657323,0.93342677,93.342677,False,effort-deficiency-above-0.01%
+sudoku,clues-45,9,clues=45,ac5b2fe8a0f639f4,SAT,random,seeded random static order,SAT,True,2326,53,950,0.40842648,0.59157352,59.157352,False,effort-deficiency-above-0.01%
+sudoku,clues-45,10,clues=45,031acadb8cf241d8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,962,36,962,1.0,0.0,0.0,True,
+sudoku,clues-45,10,clues=45,031acadb8cf241d8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2195,39,962,0.43826879,0.56173121,56.173121,False,effort-deficiency-above-0.01%
+sudoku,clues-45,10,clues=45,031acadb8cf241d8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14282,36,962,0.06735751,0.93264249,93.264249,False,effort-deficiency-above-0.01%
+sudoku,clues-45,10,clues=45,031acadb8cf241d8,SAT,random,seeded random static order,SAT,True,7022,140,962,0.13699801,0.86300199,86.300199,False,effort-deficiency-above-0.01%
+sudoku,clues-45,11,clues=45,51438839087c8ed9,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,961,36,961,1.0,0.0,0.0,True,
+sudoku,clues-45,11,clues=45,51438839087c8ed9,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2914,50,961,0.32978723,0.67021277,67.021277,False,effort-deficiency-above-0.01%
+sudoku,clues-45,11,clues=45,51438839087c8ed9,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14281,36,961,0.06729221,0.93270779,93.270779,False,effort-deficiency-above-0.01%
+sudoku,clues-45,11,clues=45,51438839087c8ed9,SAT,random,seeded random static order,SAT,True,23146,693,961,0.04151905,0.95848095,95.848095,False,effort-deficiency-above-0.01%
+sudoku,clues-45,12,clues=45,0d8f343b1eee2e20,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,946,36,946,1.0,0.0,0.0,True,
+sudoku,clues-45,12,clues=45,0d8f343b1eee2e20,SAT,first,first uncovered element / first empty cell in input order,SAT,True,7285,176,946,0.12985587,0.87014413,87.014413,False,effort-deficiency-above-0.01%
+sudoku,clues-45,12,clues=45,0d8f343b1eee2e20,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14266,36,946,0.06631151,0.93368849,93.368849,False,effort-deficiency-above-0.01%
+sudoku,clues-45,12,clues=45,0d8f343b1eee2e20,SAT,random,seeded random static order,SAT,True,105866,2517,946,0.00893582,0.99106418,99.106418,False,effort-deficiency-above-0.01%
+sudoku,clues-45,13,clues=45,710755fac65e2ea8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,968,36,968,1.0,0.0,0.0,True,
+sudoku,clues-45,13,clues=45,710755fac65e2ea8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2807,57,968,0.34485216,0.65514784,65.514784,False,effort-deficiency-above-0.01%
+sudoku,clues-45,13,clues=45,710755fac65e2ea8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14288,36,968,0.06774916,0.93225084,93.225084,False,effort-deficiency-above-0.01%
+sudoku,clues-45,13,clues=45,710755fac65e2ea8,SAT,random,seeded random static order,SAT,True,224089,4762,968,0.00431971,0.99568029,99.568029,False,effort-deficiency-above-0.01%
+sudoku,clues-45,14,clues=45,f269c3e76c4d07d0,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,938,36,938,1.0,0.0,0.0,True,
+sudoku,clues-45,14,clues=45,f269c3e76c4d07d0,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3084,72,938,0.30415045,0.69584955,69.584955,False,effort-deficiency-above-0.01%
+sudoku,clues-45,14,clues=45,f269c3e76c4d07d0,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14258,36,938,0.06578763,0.93421237,93.421237,False,effort-deficiency-above-0.01%
+sudoku,clues-45,14,clues=45,f269c3e76c4d07d0,SAT,random,seeded random static order,SAT,True,4976,123,938,0.18850482,0.81149518,81.149518,False,effort-deficiency-above-0.01%
+sudoku,clues-45,15,clues=45,77f95093f5691f2b,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,966,36,966,1.0,0.0,0.0,True,
+sudoku,clues-45,15,clues=45,77f95093f5691f2b,SAT,first,first uncovered element / first empty cell in input order,SAT,True,5030,90,966,0.19204771,0.80795229,80.795229,False,effort-deficiency-above-0.01%
+sudoku,clues-45,15,clues=45,77f95093f5691f2b,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14286,36,966,0.06761865,0.93238135,93.238135,False,effort-deficiency-above-0.01%
+sudoku,clues-45,15,clues=45,77f95093f5691f2b,SAT,random,seeded random static order,SAT,True,7651,124,966,0.12625801,0.87374199,87.374199,False,effort-deficiency-above-0.01%
+sudoku,clues-45,16,clues=45,d9f4e9d150fa0ce8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,945,36,945,1.0,0.0,0.0,True,
+sudoku,clues-45,16,clues=45,d9f4e9d150fa0ce8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2105,44,945,0.44893112,0.55106888,55.106888,False,effort-deficiency-above-0.01%
+sudoku,clues-45,16,clues=45,d9f4e9d150fa0ce8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14265,36,945,0.06624606,0.93375394,93.375394,False,effort-deficiency-above-0.01%
+sudoku,clues-45,16,clues=45,d9f4e9d150fa0ce8,SAT,random,seeded random static order,SAT,True,23711,507,945,0.03985492,0.96014508,96.014508,False,effort-deficiency-above-0.01%
+sudoku,clues-45,17,clues=45,1ecef3ddde1905be,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,965,36,965,1.0,0.0,0.0,True,
+sudoku,clues-45,17,clues=45,1ecef3ddde1905be,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2065,44,965,0.46731235,0.53268765,53.268765,False,effort-deficiency-above-0.01%
+sudoku,clues-45,17,clues=45,1ecef3ddde1905be,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14285,36,965,0.06755338,0.93244662,93.244662,False,effort-deficiency-above-0.01%
+sudoku,clues-45,17,clues=45,1ecef3ddde1905be,SAT,random,seeded random static order,SAT,True,106125,2151,965,0.00909305,0.99090695,99.090695,False,effort-deficiency-above-0.01%
+sudoku,clues-45,18,clues=45,7d46a50bbe68955e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,973,36,973,1.0,0.0,0.0,True,
+sudoku,clues-45,18,clues=45,7d46a50bbe68955e,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3425,73,973,0.28408759,0.71591241,71.591241,False,effort-deficiency-above-0.01%
+sudoku,clues-45,18,clues=45,7d46a50bbe68955e,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14293,36,973,0.06807528,0.93192472,93.192472,False,effort-deficiency-above-0.01%
+sudoku,clues-45,18,clues=45,7d46a50bbe68955e,SAT,random,seeded random static order,SAT,True,80697,1255,973,0.01205745,0.98794255,98.794255,False,effort-deficiency-above-0.01%
+sudoku,clues-45,19,clues=45,5f938b4525917e01,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,954,36,954,1.0,0.0,0.0,True,
+sudoku,clues-45,19,clues=45,5f938b4525917e01,SAT,first,first uncovered element / first empty cell in input order,SAT,True,2449,58,954,0.38954675,0.61045325,61.045325,False,effort-deficiency-above-0.01%
+sudoku,clues-45,19,clues=45,5f938b4525917e01,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,14274,36,954,0.0668348,0.9331652,93.31652,False,effort-deficiency-above-0.01%
+sudoku,clues-45,19,clues=45,5f938b4525917e01,SAT,random,seeded random static order,SAT,True,10317,188,954,0.09246874,0.90753126,90.753126,False,effort-deficiency-above-0.01%
+sudoku,clues-32,0,clues=32,c359e1b29b9109fa,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1609,49,1609,1.0,0.0,0.0,True,
+sudoku,clues-32,0,clues=32,c359e1b29b9109fa,SAT,first,first uncovered element / first empty cell in input order,SAT,True,19858,358,1609,0.08102528,0.91897472,91.897472,False,effort-deficiency-above-0.01%
+sudoku,clues-32,0,clues=32,c359e1b29b9109fa,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,27444,54,1609,0.05862848,0.94137152,94.137152,False,effort-deficiency-above-0.01%
+sudoku,clues-32,0,clues=32,c359e1b29b9109fa,SAT,random,seeded random static order,CAPPED,False,233732,5001,1609,0.0,1.0,100.0,False,capped
+sudoku,clues-32,1,clues=32,5941cf1ea58b4ad2,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1615,49,1615,1.0,0.0,0.0,True,
+sudoku,clues-32,1,clues=32,5941cf1ea58b4ad2,SAT,first,first uncovered element / first empty cell in input order,SAT,True,39620,788,1615,0.04076224,0.95923776,95.923776,False,effort-deficiency-above-0.01%
+sudoku,clues-32,1,clues=32,5941cf1ea58b4ad2,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,31278,60,1615,0.05163374,0.94836626,94.836626,False,effort-deficiency-above-0.01%
+sudoku,clues-32,1,clues=32,5941cf1ea58b4ad2,SAT,random,seeded random static order,CAPPED,False,261004,5001,1615,0.0,1.0,100.0,False,capped
+sudoku,clues-32,2,clues=32,d49c412606bf654e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2158,63,2158,1.0,0.0,0.0,True,
+sudoku,clues-32,2,clues=32,d49c412606bf654e,SAT,first,first uncovered element / first empty cell in input order,SAT,True,114784,2213,2158,0.01880053,0.98119947,98.119947,False,effort-deficiency-above-0.01%
+sudoku,clues-32,2,clues=32,d49c412606bf654e,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26105,49,2158,0.08266616,0.91733384,91.733384,False,effort-deficiency-above-0.01%
+sudoku,clues-32,2,clues=32,d49c412606bf654e,SAT,random,seeded random static order,CAPPED,False,249468,5001,2158,0.0,1.0,100.0,False,capped
+sudoku,clues-32,3,clues=32,ebf5487980589ec5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1620,49,1620,1.0,0.0,0.0,True,
+sudoku,clues-32,3,clues=32,ebf5487980589ec5,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,283456,5001,1620,0.0,1.0,100.0,False,capped
+sudoku,clues-32,3,clues=32,ebf5487980589ec5,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26120,49,1620,0.06202144,0.93797856,93.797856,False,effort-deficiency-above-0.01%
+sudoku,clues-32,3,clues=32,ebf5487980589ec5,SAT,random,seeded random static order,CAPPED,False,301047,5001,1620,0.0,1.0,100.0,False,capped
+sudoku,clues-32,4,clues=32,6e09527ef889819a,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1631,49,1631,1.0,0.0,0.0,True,
+sudoku,clues-32,4,clues=32,6e09527ef889819a,SAT,first,first uncovered element / first empty cell in input order,SAT,True,13322,252,1631,0.12242906,0.87757094,87.757094,False,effort-deficiency-above-0.01%
+sudoku,clues-32,4,clues=32,6e09527ef889819a,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26131,49,1631,0.06241629,0.93758371,93.758371,False,effort-deficiency-above-0.01%
+sudoku,clues-32,4,clues=32,6e09527ef889819a,SAT,random,seeded random static order,CAPPED,False,251991,5001,1631,0.0,1.0,100.0,False,capped
+sudoku,clues-32,5,clues=32,aaf3d6cc24358f82,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2195,63,2195,1.0,0.0,0.0,True,
+sudoku,clues-32,5,clues=32,aaf3d6cc24358f82,SAT,first,first uncovered element / first empty cell in input order,SAT,True,104900,1755,2195,0.02092469,0.97907531,97.907531,False,effort-deficiency-above-0.01%
+sudoku,clues-32,5,clues=32,aaf3d6cc24358f82,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26114,49,2195,0.08405453,0.91594547,91.594547,False,effort-deficiency-above-0.01%
+sudoku,clues-32,5,clues=32,aaf3d6cc24358f82,SAT,random,seeded random static order,CAPPED,False,271887,5001,2195,0.0,1.0,100.0,False,capped
+sudoku,clues-32,6,clues=32,490b0e8bdeacf694,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1686,51,1686,1.0,0.0,0.0,True,
+sudoku,clues-32,6,clues=32,490b0e8bdeacf694,SAT,first,first uncovered element / first empty cell in input order,SAT,True,19428,342,1686,0.08678196,0.91321804,91.321804,False,effort-deficiency-above-0.01%
+sudoku,clues-32,6,clues=32,490b0e8bdeacf694,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26119,49,1686,0.06455071,0.93544929,93.544929,False,effort-deficiency-above-0.01%
+sudoku,clues-32,6,clues=32,490b0e8bdeacf694,SAT,random,seeded random static order,CAPPED,False,260799,5001,1686,0.0,1.0,100.0,False,capped
+sudoku,clues-32,7,clues=32,0b48dd5f771335e5,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1596,49,1596,1.0,0.0,0.0,True,
+sudoku,clues-32,7,clues=32,0b48dd5f771335e5,SAT,first,first uncovered element / first empty cell in input order,SAT,True,3868,99,1596,0.41261634,0.58738366,58.738366,False,effort-deficiency-above-0.01%
+sudoku,clues-32,7,clues=32,0b48dd5f771335e5,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26096,49,1596,0.0611588,0.9388412,93.88412,False,effort-deficiency-above-0.01%
+sudoku,clues-32,7,clues=32,0b48dd5f771335e5,SAT,random,seeded random static order,CAPPED,False,249723,5001,1596,0.0,1.0,100.0,False,capped
+sudoku,clues-32,8,clues=32,0bd50fb46e70f620,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1598,49,1598,1.0,0.0,0.0,True,
+sudoku,clues-32,8,clues=32,0bd50fb46e70f620,SAT,first,first uncovered element / first empty cell in input order,SAT,True,18373,379,1598,0.08697545,0.91302455,91.302455,False,effort-deficiency-above-0.01%
+sudoku,clues-32,8,clues=32,0bd50fb46e70f620,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,27334,53,1598,0.05846199,0.94153801,94.153801,False,effort-deficiency-above-0.01%
+sudoku,clues-32,8,clues=32,0bd50fb46e70f620,SAT,random,seeded random static order,CAPPED,False,275540,5001,1598,0.0,1.0,100.0,False,capped
+sudoku,clues-32,9,clues=32,be055e5c2d6ae40b,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2550,75,2550,1.0,0.0,0.0,True,
+sudoku,clues-32,9,clues=32,be055e5c2d6ae40b,SAT,first,first uncovered element / first empty cell in input order,SAT,True,11565,329,2550,0.22049287,0.77950713,77.950713,False,effort-deficiency-above-0.01%
+sudoku,clues-32,9,clues=32,be055e5c2d6ae40b,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,35479,69,2550,0.0718735,0.9281265,92.81265,False,effort-deficiency-above-0.01%
+sudoku,clues-32,9,clues=32,be055e5c2d6ae40b,SAT,random,seeded random static order,CAPPED,False,230622,5001,2550,0.0,1.0,100.0,False,capped
+sudoku,clues-32,10,clues=32,3c076412ff285d4a,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1609,49,1609,1.0,0.0,0.0,True,
+sudoku,clues-32,10,clues=32,3c076412ff285d4a,SAT,first,first uncovered element / first empty cell in input order,SAT,True,27081,526,1609,0.05941435,0.94058565,94.058565,False,effort-deficiency-above-0.01%
+sudoku,clues-32,10,clues=32,3c076412ff285d4a,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26109,49,1609,0.06162626,0.93837374,93.837374,False,effort-deficiency-above-0.01%
+sudoku,clues-32,10,clues=32,3c076412ff285d4a,SAT,random,seeded random static order,CAPPED,False,220895,5001,1609,0.0,1.0,100.0,False,capped
+sudoku,clues-32,11,clues=32,ca7139680becf4a2,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1619,49,1619,1.0,0.0,0.0,True,
+sudoku,clues-32,11,clues=32,ca7139680becf4a2,SAT,first,first uncovered element / first empty cell in input order,SAT,True,9570,245,1619,0.1691745,0.8308255,83.08255,False,effort-deficiency-above-0.01%
+sudoku,clues-32,11,clues=32,ca7139680becf4a2,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,39613,68,1619,0.04087042,0.95912958,95.912958,False,effort-deficiency-above-0.01%
+sudoku,clues-32,11,clues=32,ca7139680becf4a2,SAT,random,seeded random static order,SAT,True,295827,4765,1619,0.00547279,0.99452721,99.452721,False,effort-deficiency-above-0.01%
+sudoku,clues-32,12,clues=32,a858d2cee2e24d32,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1876,55,1876,1.0,0.0,0.0,True,
+sudoku,clues-32,12,clues=32,a858d2cee2e24d32,SAT,first,first uncovered element / first empty cell in input order,SAT,True,159718,2839,1876,0.0117457,0.9882543,98.82543,False,effort-deficiency-above-0.01%
+sudoku,clues-32,12,clues=32,a858d2cee2e24d32,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26110,49,1876,0.07184987,0.92815013,92.815013,False,effort-deficiency-above-0.01%
+sudoku,clues-32,12,clues=32,a858d2cee2e24d32,SAT,random,seeded random static order,CAPPED,False,238552,5001,1876,0.0,1.0,100.0,False,capped
+sudoku,clues-32,13,clues=32,6083b1446f8e9521,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2219,66,2219,1.0,0.0,0.0,True,
+sudoku,clues-32,13,clues=32,6083b1446f8e9521,SAT,first,first uncovered element / first empty cell in input order,SAT,True,19035,373,2219,0.11657473,0.88342527,88.342527,False,effort-deficiency-above-0.01%
+sudoku,clues-32,13,clues=32,6083b1446f8e9521,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,27528,55,2219,0.08060883,0.91939117,91.939117,False,effort-deficiency-above-0.01%
+sudoku,clues-32,13,clues=32,6083b1446f8e9521,SAT,random,seeded random static order,CAPPED,False,230405,5001,2219,0.0,1.0,100.0,False,capped
+sudoku,clues-32,14,clues=32,50462070153173d8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1601,49,1601,1.0,0.0,0.0,True,
+sudoku,clues-32,14,clues=32,50462070153173d8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,15633,363,1601,0.10241157,0.89758843,89.758843,False,effort-deficiency-above-0.01%
+sudoku,clues-32,14,clues=32,50462070153173d8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26812,53,1601,0.05971207,0.94028793,94.028793,False,effort-deficiency-above-0.01%
+sudoku,clues-32,14,clues=32,50462070153173d8,SAT,random,seeded random static order,CAPPED,False,263763,5001,1601,0.0,1.0,100.0,False,capped
+sudoku,clues-32,15,clues=32,e208eff6667a3e21,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1723,51,1723,1.0,0.0,0.0,True,
+sudoku,clues-32,15,clues=32,e208eff6667a3e21,SAT,first,first uncovered element / first empty cell in input order,SAT,True,122598,2015,1723,0.01405406,0.98594594,98.594594,False,effort-deficiency-above-0.01%
+sudoku,clues-32,15,clues=32,e208eff6667a3e21,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,39246,72,1723,0.04390256,0.95609744,95.609744,False,effort-deficiency-above-0.01%
+sudoku,clues-32,15,clues=32,e208eff6667a3e21,SAT,random,seeded random static order,CAPPED,False,296473,5001,1723,0.0,1.0,100.0,False,capped
+sudoku,clues-32,16,clues=32,aeeadf6aa81e35a2,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1635,49,1635,1.0,0.0,0.0,True,
+sudoku,clues-32,16,clues=32,aeeadf6aa81e35a2,SAT,first,first uncovered element / first empty cell in input order,SAT,True,50911,879,1635,0.03211487,0.96788513,96.788513,False,effort-deficiency-above-0.01%
+sudoku,clues-32,16,clues=32,aeeadf6aa81e35a2,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26135,49,1635,0.06255979,0.93744021,93.744021,False,effort-deficiency-above-0.01%
+sudoku,clues-32,16,clues=32,aeeadf6aa81e35a2,SAT,random,seeded random static order,CAPPED,False,244986,5001,1635,0.0,1.0,100.0,False,capped
+sudoku,clues-32,17,clues=32,cdfbf6845c05d1c8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1612,49,1612,1.0,0.0,0.0,True,
+sudoku,clues-32,17,clues=32,cdfbf6845c05d1c8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,15498,298,1612,0.10401342,0.89598658,89.598658,False,effort-deficiency-above-0.01%
+sudoku,clues-32,17,clues=32,cdfbf6845c05d1c8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,117840,182,1612,0.01367957,0.98632043,98.632043,False,effort-deficiency-above-0.01%
+sudoku,clues-32,17,clues=32,cdfbf6845c05d1c8,SAT,random,seeded random static order,CAPPED,False,259543,5001,1612,0.0,1.0,100.0,False,capped
+sudoku,clues-32,18,clues=32,29f5584cae2e9687,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2222,65,2222,1.0,0.0,0.0,True,
+sudoku,clues-32,18,clues=32,29f5584cae2e9687,SAT,first,first uncovered element / first empty cell in input order,SAT,True,101916,2067,2222,0.02180227,0.97819773,97.819773,False,effort-deficiency-above-0.01%
+sudoku,clues-32,18,clues=32,29f5584cae2e9687,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,35342,63,2222,0.06287137,0.93712863,93.712863,False,effort-deficiency-above-0.01%
+sudoku,clues-32,18,clues=32,29f5584cae2e9687,SAT,random,seeded random static order,CAPPED,False,297161,5001,2222,0.0,1.0,100.0,False,capped
+sudoku,clues-32,19,clues=32,7e92f85095ca498b,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1635,49,1635,1.0,0.0,0.0,True,
+sudoku,clues-32,19,clues=32,7e92f85095ca498b,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,258436,5001,1635,0.0,1.0,100.0,False,capped
+sudoku,clues-32,19,clues=32,7e92f85095ca498b,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,30989,59,1635,0.05276066,0.94723934,94.723934,False,effort-deficiency-above-0.01%
+sudoku,clues-32,19,clues=32,7e92f85095ca498b,SAT,random,seeded random static order,CAPPED,False,251067,5001,1635,0.0,1.0,100.0,False,capped
+sudoku,clues-26,0,clues=26,d0683868f665a200,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1970,55,1970,1.0,0.0,0.0,True,
+sudoku,clues-26,0,clues=26,d0683868f665a200,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,260672,5001,1970,0.0,1.0,100.0,False,capped
+sudoku,clues-26,0,clues=26,d0683868f665a200,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,49291,77,1970,0.03996673,0.96003327,96.003327,False,effort-deficiency-above-0.01%
+sudoku,clues-26,0,clues=26,d0683868f665a200,SAT,random,seeded random static order,CAPPED,False,244438,5001,1970,0.0,1.0,100.0,False,capped
+sudoku,clues-26,1,clues=26,7cba5898309a694e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2751,72,2751,1.0,0.0,0.0,True,
+sudoku,clues-26,1,clues=26,7cba5898309a694e,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,328518,5001,2751,0.0,1.0,100.0,False,capped
+sudoku,clues-26,1,clues=26,7cba5898309a694e,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,41852,69,2751,0.06573163,0.93426837,93.426837,False,effort-deficiency-above-0.01%
+sudoku,clues-26,1,clues=26,7cba5898309a694e,SAT,random,seeded random static order,CAPPED,False,254721,5001,2751,0.0,1.0,100.0,False,capped
+sudoku,clues-26,2,clues=26,81f469ce0c75c9de,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,4042,111,4042,1.0,0.0,0.0,True,
+sudoku,clues-26,2,clues=26,81f469ce0c75c9de,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,267615,5001,4042,0.0,1.0,100.0,False,capped
+sudoku,clues-26,2,clues=26,81f469ce0c75c9de,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,52742,83,4042,0.07663722,0.92336278,92.336278,False,effort-deficiency-above-0.01%
+sudoku,clues-26,2,clues=26,81f469ce0c75c9de,SAT,random,seeded random static order,CAPPED,False,306587,5001,4042,0.0,1.0,100.0,False,capped
+sudoku,clues-26,3,clues=26,6654236862216cb6,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1975,55,1975,1.0,0.0,0.0,True,
+sudoku,clues-26,3,clues=26,6654236862216cb6,SAT,first,first uncovered element / first empty cell in input order,SAT,True,8204,198,1975,0.24073623,0.75926377,75.926377,False,effort-deficiency-above-0.01%
+sudoku,clues-26,3,clues=26,6654236862216cb6,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,34947,57,1975,0.05651415,0.94348585,94.348585,False,effort-deficiency-above-0.01%
+sudoku,clues-26,3,clues=26,6654236862216cb6,SAT,random,seeded random static order,CAPPED,False,237578,5001,1975,0.0,1.0,100.0,False,capped
+sudoku,clues-26,4,clues=26,3c3fd6cb6395f3c8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1982,55,1982,1.0,0.0,0.0,True,
+sudoku,clues-26,4,clues=26,3c3fd6cb6395f3c8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,5697,112,1982,0.3479024,0.6520976,65.20976,False,effort-deficiency-above-0.01%
+sudoku,clues-26,4,clues=26,3c3fd6cb6395f3c8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32782,55,1982,0.06046001,0.93953999,93.953999,False,effort-deficiency-above-0.01%
+sudoku,clues-26,4,clues=26,3c3fd6cb6395f3c8,SAT,random,seeded random static order,CAPPED,False,322835,5001,1982,0.0,1.0,100.0,False,capped
+sudoku,clues-26,5,clues=26,343cdbcbc3973211,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,5089,136,5089,1.0,0.0,0.0,True,
+sudoku,clues-26,5,clues=26,343cdbcbc3973211,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,357514,5001,5089,0.0,1.0,100.0,False,capped
+sudoku,clues-26,5,clues=26,343cdbcbc3973211,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,39005,67,5089,0.13047045,0.86952955,86.952955,False,effort-deficiency-above-0.01%
+sudoku,clues-26,5,clues=26,343cdbcbc3973211,SAT,random,seeded random static order,CAPPED,False,228235,5001,5089,0.0,1.0,100.0,False,capped
+sudoku,clues-26,6,clues=26,7341c214cbc32bd1,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1959,55,1959,1.0,0.0,0.0,True,
+sudoku,clues-26,6,clues=26,7341c214cbc32bd1,SAT,first,first uncovered element / first empty cell in input order,SAT,True,18721,384,1959,0.10464185,0.89535815,89.535815,False,effort-deficiency-above-0.01%
+sudoku,clues-26,6,clues=26,7341c214cbc32bd1,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32759,55,1959,0.05980036,0.94019964,94.019964,False,effort-deficiency-above-0.01%
+sudoku,clues-26,6,clues=26,7341c214cbc32bd1,SAT,random,seeded random static order,CAPPED,False,269746,5001,1959,0.0,1.0,100.0,False,capped
+sudoku,clues-26,7,clues=26,e18a8b4de1440260,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2068,57,2068,1.0,0.0,0.0,True,
+sudoku,clues-26,7,clues=26,e18a8b4de1440260,SAT,first,first uncovered element / first empty cell in input order,SAT,True,12805,248,2068,0.16149941,0.83850059,83.850059,False,effort-deficiency-above-0.01%
+sudoku,clues-26,7,clues=26,e18a8b4de1440260,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,41613,71,2068,0.04969601,0.95030399,95.030399,False,effort-deficiency-above-0.01%
+sudoku,clues-26,7,clues=26,e18a8b4de1440260,SAT,random,seeded random static order,CAPPED,False,245330,5001,2068,0.0,1.0,100.0,False,capped
+sudoku,clues-26,8,clues=26,f0d4bc1fb9515884,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2405,65,2405,1.0,0.0,0.0,True,
+sudoku,clues-26,8,clues=26,f0d4bc1fb9515884,SAT,first,first uncovered element / first empty cell in input order,SAT,True,67481,1098,2405,0.03563966,0.96436034,96.436034,False,effort-deficiency-above-0.01%
+sudoku,clues-26,8,clues=26,f0d4bc1fb9515884,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32775,55,2405,0.0733791,0.9266209,92.66209,False,effort-deficiency-above-0.01%
+sudoku,clues-26,8,clues=26,f0d4bc1fb9515884,SAT,random,seeded random static order,CAPPED,False,243912,5001,2405,0.0,1.0,100.0,False,capped
+sudoku,clues-26,9,clues=26,a81be0e4269e82e1,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,4369,106,4369,1.0,0.0,0.0,True,
+sudoku,clues-26,9,clues=26,a81be0e4269e82e1,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,245122,5001,4369,0.0,1.0,100.0,False,capped
+sudoku,clues-26,9,clues=26,a81be0e4269e82e1,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32789,55,4369,0.13324591,0.86675409,86.675409,False,effort-deficiency-above-0.01%
+sudoku,clues-26,9,clues=26,a81be0e4269e82e1,SAT,random,seeded random static order,CAPPED,False,321192,5001,4369,0.0,1.0,100.0,False,capped
+sudoku,clues-26,10,clues=26,ae880bbb11054a63,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1986,55,1986,1.0,0.0,0.0,True,
+sudoku,clues-26,10,clues=26,ae880bbb11054a63,SAT,first,first uncovered element / first empty cell in input order,SAT,True,19915,391,1986,0.09972383,0.90027617,90.027617,False,effort-deficiency-above-0.01%
+sudoku,clues-26,10,clues=26,ae880bbb11054a63,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,36065,58,1986,0.05506724,0.94493276,94.493276,False,effort-deficiency-above-0.01%
+sudoku,clues-26,10,clues=26,ae880bbb11054a63,SAT,random,seeded random static order,CAPPED,False,302297,5001,1986,0.0,1.0,100.0,False,capped
+sudoku,clues-26,11,clues=26,c37a23c0cf0c88e3,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1988,55,1988,1.0,0.0,0.0,True,
+sudoku,clues-26,11,clues=26,c37a23c0cf0c88e3,SAT,first,first uncovered element / first empty cell in input order,SAT,True,4313,90,1988,0.46093207,0.53906793,53.906793,False,effort-deficiency-above-0.01%
+sudoku,clues-26,11,clues=26,c37a23c0cf0c88e3,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32788,55,1988,0.06063194,0.93936806,93.936806,False,effort-deficiency-above-0.01%
+sudoku,clues-26,11,clues=26,c37a23c0cf0c88e3,SAT,random,seeded random static order,CAPPED,False,248861,5001,1988,0.0,1.0,100.0,False,capped
+sudoku,clues-26,12,clues=26,eae8846bca6b62a3,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2143,60,2143,1.0,0.0,0.0,True,
+sudoku,clues-26,12,clues=26,eae8846bca6b62a3,SAT,first,first uncovered element / first empty cell in input order,SAT,True,97678,1998,2143,0.02193943,0.97806057,97.806057,False,effort-deficiency-above-0.01%
+sudoku,clues-26,12,clues=26,eae8846bca6b62a3,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32797,55,2143,0.06534134,0.93465866,93.465866,False,effort-deficiency-above-0.01%
+sudoku,clues-26,12,clues=26,eae8846bca6b62a3,SAT,random,seeded random static order,CAPPED,False,288634,5001,2143,0.0,1.0,100.0,False,capped
+sudoku,clues-26,13,clues=26,b2b6de8b637624a6,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2007,55,2007,1.0,0.0,0.0,True,
+sudoku,clues-26,13,clues=26,b2b6de8b637624a6,SAT,first,first uncovered element / first empty cell in input order,SAT,True,122620,2075,2007,0.01636764,0.98363236,98.363236,False,effort-deficiency-above-0.01%
+sudoku,clues-26,13,clues=26,b2b6de8b637624a6,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32807,55,2007,0.06117597,0.93882403,93.882403,False,effort-deficiency-above-0.01%
+sudoku,clues-26,13,clues=26,b2b6de8b637624a6,SAT,random,seeded random static order,CAPPED,False,266595,5001,2007,0.0,1.0,100.0,False,capped
+sudoku,clues-26,14,clues=26,163ef7c9f3563250,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3567,87,3567,1.0,0.0,0.0,True,
+sudoku,clues-26,14,clues=26,163ef7c9f3563250,SAT,first,first uncovered element / first empty cell in input order,SAT,True,7256,129,3567,0.49159316,0.50840684,50.840684,False,effort-deficiency-above-0.01%
+sudoku,clues-26,14,clues=26,163ef7c9f3563250,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32782,55,3567,0.10880971,0.89119029,89.119029,False,effort-deficiency-above-0.01%
+sudoku,clues-26,14,clues=26,163ef7c9f3563250,SAT,random,seeded random static order,CAPPED,False,238762,5001,3567,0.0,1.0,100.0,False,capped
+sudoku,clues-26,15,clues=26,d0b87f072dc64634,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,7964,181,7964,1.0,0.0,0.0,True,
+sudoku,clues-26,15,clues=26,d0b87f072dc64634,SAT,first,first uncovered element / first empty cell in input order,SAT,True,15036,251,7964,0.52966214,0.47033786,47.033786,False,effort-deficiency-above-0.01%
+sudoku,clues-26,15,clues=26,d0b87f072dc64634,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,38020,62,7964,0.2094687,0.7905313,79.05313,False,effort-deficiency-above-0.01%
+sudoku,clues-26,15,clues=26,d0b87f072dc64634,SAT,random,seeded random static order,CAPPED,False,346721,5001,7964,0.0,1.0,100.0,False,capped
+sudoku,clues-26,16,clues=26,1806aa596d0cf2da,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2310,63,2310,1.0,0.0,0.0,True,
+sudoku,clues-26,16,clues=26,1806aa596d0cf2da,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,176053,5001,2310,0.0,1.0,100.0,False,capped
+sudoku,clues-26,16,clues=26,1806aa596d0cf2da,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,107546,179,2310,0.02147918,0.97852082,97.852082,False,effort-deficiency-above-0.01%
+sudoku,clues-26,16,clues=26,1806aa596d0cf2da,SAT,random,seeded random static order,CAPPED,False,261539,5001,2310,0.0,1.0,100.0,False,capped
+sudoku,clues-26,17,clues=26,b3355fe0674ce4f8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3688,97,3688,1.0,0.0,0.0,True,
+sudoku,clues-26,17,clues=26,b3355fe0674ce4f8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,29245,587,3688,0.12610703,0.87389297,87.389297,False,effort-deficiency-above-0.01%
+sudoku,clues-26,17,clues=26,b3355fe0674ce4f8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32759,55,3688,0.11257975,0.88742025,88.742025,False,effort-deficiency-above-0.01%
+sudoku,clues-26,17,clues=26,b3355fe0674ce4f8,SAT,random,seeded random static order,CAPPED,False,244004,5001,3688,0.0,1.0,100.0,False,capped
+sudoku,clues-26,18,clues=26,6b25a67853f0712c,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1977,55,1977,1.0,0.0,0.0,True,
+sudoku,clues-26,18,clues=26,6b25a67853f0712c,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,349466,5001,1977,0.0,1.0,100.0,False,capped
+sudoku,clues-26,18,clues=26,6b25a67853f0712c,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,44027,77,1977,0.04490426,0.95509574,95.509574,False,effort-deficiency-above-0.01%
+sudoku,clues-26,18,clues=26,6b25a67853f0712c,SAT,random,seeded random static order,CAPPED,False,265746,5001,1977,0.0,1.0,100.0,False,capped
+sudoku,clues-26,19,clues=26,fa8bb1e8d4531b14,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2684,71,2684,1.0,0.0,0.0,True,
+sudoku,clues-26,19,clues=26,fa8bb1e8d4531b14,SAT,first,first uncovered element / first empty cell in input order,CAPPED,False,266712,5001,2684,0.0,1.0,100.0,False,capped
+sudoku,clues-26,19,clues=26,fa8bb1e8d4531b14,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,32796,55,2684,0.08183925,0.91816075,91.816075,False,effort-deficiency-above-0.01%
+sudoku,clues-26,19,clues=26,fa8bb1e8d4531b14,SAT,random,seeded random static order,CAPPED,False,298789,5001,2684,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,0,clues=33,78dff4afed5fb12d,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,141,3,141,1.0,0.0,0.0,True,
+sudoku,wrong-given,0,clues=33,78dff4afed5fb12d,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,1648,55,141,0.08555825,0.91444175,91.444175,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,0,clues=33,78dff4afed5fb12d,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,4935,6,141,0.02857143,0.97142857,97.142857,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,0,clues=33,78dff4afed5fb12d,UNSAT,random,seeded random static order,CAPPED,False,242822,5001,141,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,1,clues=33,fc538be4a1e41bf4,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1573,48,1573,1.0,0.0,0.0,True,
+sudoku,wrong-given,1,clues=33,fc538be4a1e41bf4,SAT,first,first uncovered element / first empty cell in input order,SAT,True,17326,357,1573,0.09078841,0.90921159,90.921159,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,1,clues=33,fc538be4a1e41bf4,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,25093,48,1573,0.06268681,0.93731319,93.731319,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,1,clues=33,fc538be4a1e41bf4,SAT,random,seeded random static order,CAPPED,False,250282,5001,1573,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,2,clues=33,b85fb1395051d4b8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,2914,77,2914,1.0,0.0,0.0,True,
+sudoku,wrong-given,2,clues=33,b85fb1395051d4b8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,43566,783,2914,0.06688702,0.93311298,93.311298,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,2,clues=33,b85fb1395051d4b8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,62322,103,2914,0.04675716,0.95324284,95.324284,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,2,clues=33,b85fb1395051d4b8,SAT,random,seeded random static order,CAPPED,False,135183,5001,2914,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,3,clues=33,91b1dd7c9069a7a4,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,1268,25,1268,1.0,0.0,0.0,True,
+sudoku,wrong-given,3,clues=33,91b1dd7c9069a7a4,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,15574,255,1268,0.08141775,0.91858225,91.858225,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,3,clues=33,91b1dd7c9069a7a4,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,16464,20,1268,0.07701652,0.92298348,92.298348,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,3,clues=33,91b1dd7c9069a7a4,UNSAT,random,seeded random static order,CAPPED,False,231365,5001,1268,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,4,clues=33,4b9853a6e009de3e,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1563,48,1563,1.0,0.0,0.0,True,
+sudoku,wrong-given,4,clues=33,4b9853a6e009de3e,SAT,first,first uncovered element / first empty cell in input order,SAT,True,49431,1077,1563,0.03161983,0.96838017,96.838017,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,4,clues=33,4b9853a6e009de3e,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,26052,51,1563,0.05999539,0.94000461,94.000461,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,4,clues=33,4b9853a6e009de3e,SAT,random,seeded random static order,CAPPED,False,197796,5001,1563,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,5,clues=33,262382361765bb29,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1556,48,1556,1.0,0.0,0.0,True,
+sudoku,wrong-given,5,clues=33,262382361765bb29,SAT,first,first uncovered element / first empty cell in input order,SAT,True,11323,221,1556,0.13741941,0.86258059,86.258059,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,5,clues=33,262382361765bb29,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,27197,55,1556,0.05721219,0.94278781,94.278781,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,5,clues=33,262382361765bb29,SAT,random,seeded random static order,CAPPED,False,269374,5001,1556,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,6,clues=33,fd7771f496bf8422,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1559,48,1559,1.0,0.0,0.0,True,
+sudoku,wrong-given,6,clues=33,fd7771f496bf8422,SAT,first,first uncovered element / first empty cell in input order,SAT,True,6499,149,1559,0.23988306,0.76011694,76.011694,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,6,clues=33,fd7771f496bf8422,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,28676,54,1559,0.05436602,0.94563398,94.563398,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,6,clues=33,fd7771f496bf8422,SAT,random,seeded random static order,CAPPED,False,273057,5001,1559,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,7,clues=33,990606cee58922fe,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1537,48,1537,1.0,0.0,0.0,True,
+sudoku,wrong-given,7,clues=33,990606cee58922fe,SAT,first,first uncovered element / first empty cell in input order,SAT,True,15320,243,1537,0.10032637,0.89967363,89.967363,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,7,clues=33,990606cee58922fe,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,25057,48,1537,0.06134014,0.93865986,93.865986,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,7,clues=33,990606cee58922fe,SAT,random,seeded random static order,CAPPED,False,225975,5001,1537,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,8,clues=33,443d6c2ad555a1aa,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,2364,48,2364,1.0,0.0,0.0,True,
+sudoku,wrong-given,8,clues=33,443d6c2ad555a1aa,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,19410,387,2364,0.12179289,0.87820711,87.820711,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,8,clues=33,443d6c2ad555a1aa,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,22914,30,2364,0.10316837,0.89683163,89.683163,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,8,clues=33,443d6c2ad555a1aa,UNSAT,random,seeded random static order,CAPPED,False,291911,5001,2364,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,9,clues=33,49a9bf7edac642b9,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,524,9,524,1.0,0.0,0.0,True,
+sudoku,wrong-given,9,clues=33,49a9bf7edac642b9,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,60311,1427,524,0.0086883,0.9913117,99.13117,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,9,clues=33,49a9bf7edac642b9,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,5796,6,524,0.09040718,0.90959282,90.959282,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,9,clues=33,49a9bf7edac642b9,UNSAT,random,seeded random static order,CAPPED,False,219034,5001,524,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,10,clues=33,1874aaab9352ccee,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1566,48,1566,1.0,0.0,0.0,True,
+sudoku,wrong-given,10,clues=33,1874aaab9352ccee,SAT,first,first uncovered element / first empty cell in input order,SAT,True,15561,259,1566,0.10063621,0.89936379,89.936379,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,10,clues=33,1874aaab9352ccee,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,25086,48,1566,0.06242526,0.93757474,93.757474,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,10,clues=33,1874aaab9352ccee,SAT,random,seeded random static order,CAPPED,False,213179,5001,1566,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,11,clues=33,de22ad0fb23e4478,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,74,2,74,1.0,0.0,0.0,True,
+sudoku,wrong-given,11,clues=33,de22ad0fb23e4478,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,75,4,74,0.98666667,0.01333333,1.333333,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,11,clues=33,de22ad0fb23e4478,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,4956,6,74,0.0149314,0.9850686,98.50686,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,11,clues=33,de22ad0fb23e4478,UNSAT,random,seeded random static order,CAPPED,False,247051,5001,74,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,12,clues=33,e7f77643f78d80d0,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,3210,92,3210,1.0,0.0,0.0,True,
+sudoku,wrong-given,12,clues=33,e7f77643f78d80d0,SAT,first,first uncovered element / first empty cell in input order,SAT,True,25364,461,3210,0.12655733,0.87344267,87.344267,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,12,clues=33,e7f77643f78d80d0,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,53849,100,3210,0.05961113,0.94038887,94.038887,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,12,clues=33,e7f77643f78d80d0,SAT,random,seeded random static order,CAPPED,False,261379,5001,3210,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,13,clues=33,4b3f609a58206e66,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,542,10,542,1.0,0.0,0.0,True,
+sudoku,wrong-given,13,clues=33,4b3f609a58206e66,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,2117,92,542,0.25602267,0.74397733,74.397733,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,13,clues=33,4b3f609a58206e66,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,8628,10,542,0.06281873,0.93718127,93.718127,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,13,clues=33,4b3f609a58206e66,UNSAT,random,seeded random static order,CAPPED,False,207032,5001,542,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,14,clues=33,41b2c589b61a1cab,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,1816,36,1816,1.0,0.0,0.0,True,
+sudoku,wrong-given,14,clues=33,41b2c589b61a1cab,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,212862,5001,1816,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,14,clues=33,41b2c589b61a1cab,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,23004,29,1816,0.07894279,0.92105721,92.105721,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,14,clues=33,41b2c589b61a1cab,UNSAT,random,seeded random static order,CAPPED,False,250042,5001,1816,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,15,clues=33,14e499278ccb8e45,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1921,56,1921,1.0,0.0,0.0,True,
+sudoku,wrong-given,15,clues=33,14e499278ccb8e45,SAT,first,first uncovered element / first empty cell in input order,SAT,True,67404,1682,1921,0.02849979,0.97150021,97.150021,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,15,clues=33,14e499278ccb8e45,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,31966,59,1921,0.0600951,0.9399049,93.99049,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,15,clues=33,14e499278ccb8e45,SAT,random,seeded random static order,CAPPED,False,196511,5001,1921,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,16,clues=33,cb965a833f3fcde8,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1554,48,1554,1.0,0.0,0.0,True,
+sudoku,wrong-given,16,clues=33,cb965a833f3fcde8,SAT,first,first uncovered element / first empty cell in input order,SAT,True,67824,1368,1554,0.02291224,0.97708776,97.708776,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,16,clues=33,cb965a833f3fcde8,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,25074,48,1554,0.06197655,0.93802345,93.802345,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,16,clues=33,cb965a833f3fcde8,SAT,random,seeded random static order,CAPPED,False,173029,5001,1554,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,17,clues=33,0069fbdb4b4f1f1d,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,176,3,176,1.0,0.0,0.0,True,
+sudoku,wrong-given,17,clues=33,0069fbdb4b4f1f1d,UNSAT,first,first uncovered element / first empty cell in input order,CAPPED,False,237981,5001,176,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,17,clues=33,0069fbdb4b4f1f1d,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,4857,5,176,0.03623636,0.96376364,96.376364,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,17,clues=33,0069fbdb4b4f1f1d,UNSAT,random,seeded random static order,CAPPED,False,174576,5001,176,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,18,clues=33,17613530948168a3,SAT,mrv,minimum remaining values: fewest candidates first,SAT,True,1554,48,1554,1.0,0.0,0.0,True,
+sudoku,wrong-given,18,clues=33,17613530948168a3,SAT,first,first uncovered element / first empty cell in input order,SAT,True,24765,540,1554,0.06274985,0.93725015,93.725015,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,18,clues=33,17613530948168a3,SAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",SAT,True,25074,48,1554,0.06197655,0.93802345,93.802345,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,18,clues=33,17613530948168a3,SAT,random,seeded random static order,CAPPED,False,229427,5001,1554,0.0,1.0,100.0,False,capped
+sudoku,wrong-given,19,clues=33,0045606ce2b0a1fc,UNSAT,mrv,minimum remaining values: fewest candidates first,UNSAT,True,77,2,77,1.0,0.0,0.0,True,
+sudoku,wrong-given,19,clues=33,0045606ce2b0a1fc,UNSAT,first,first uncovered element / first empty cell in input order,UNSAT,True,1932,96,77,0.03985507,0.96014493,96.014493,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,19,clues=33,0045606ce2b0a1fc,UNSAT,mrv-degree,"minimum remaining values, tie broken by most empty peers",UNSAT,True,1116,2,77,0.06899642,0.93100358,93.100358,False,effort-deficiency-above-0.01%
+sudoku,wrong-given,19,clues=33,0045606ce2b0a1fc,UNSAT,random,seeded random static order,CAPPED,False,202778,5001,77,0.0,1.0,100.0,False,capped

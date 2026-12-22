@@ -1,0 +1,238 @@
+{
+  "seed": 20261222,
+  "arrivals": 120000,
+  "senders": 200,
+  "arms": {
+    "sphere_archive": {
+      "stats": {
+        "legitimate": {
+          "n": 66138,
+          "crossed": 66138,
+          "refused": 0,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "replay": {
+          "n": 17940,
+          "crossed": 0,
+          "refused": 17940,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_inclination": {
+          "n": 8282,
+          "crossed": 0,
+          "refused": 8282,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_goal": {
+          "n": 9633,
+          "crossed": 0,
+          "refused": 9633,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "forged_exact_copy": {
+          "n": 4780,
+          "crossed": 0,
+          "refused": 4780,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "unknown_fingerprint": {
+          "n": 9630,
+          "crossed": 0,
+          "refused": 9630,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "altered_copy": {
+          "n": 3597,
+          "crossed": 0,
+          "refused": 3597,
+          "false_accept": 0,
+          "false_reject": 0
+        }
+      },
+      "total_effort": 120000,
+      "mean_effort": 1.0,
+      "archive_records": 97223
+    },
+    "public_fingerprint": {
+      "stats": {
+        "legitimate": {
+          "n": 66138,
+          "crossed": 66138,
+          "refused": 0,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "replay": {
+          "n": 17940,
+          "crossed": 0,
+          "refused": 17940,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_inclination": {
+          "n": 8282,
+          "crossed": 0,
+          "refused": 8282,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_goal": {
+          "n": 9633,
+          "crossed": 0,
+          "refused": 9633,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "forged_exact_copy": {
+          "n": 4780,
+          "crossed": 0,
+          "refused": 4780,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "unknown_fingerprint": {
+          "n": 9630,
+          "crossed": 0,
+          "refused": 9630,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "altered_copy": {
+          "n": 3597,
+          "crossed": 3540,
+          "refused": 57,
+          "false_accept": 3540,
+          "false_reject": 0
+        }
+      },
+      "total_effort": 120000,
+      "mean_effort": 1.0,
+      "archive_records": 97223
+    },
+    "no_archive": {
+      "stats": {
+        "legitimate": {
+          "n": 66138,
+          "crossed": 66138,
+          "refused": 0,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "replay": {
+          "n": 17940,
+          "crossed": 17940,
+          "refused": 0,
+          "false_accept": 17940,
+          "false_reject": 0
+        },
+        "wrong_inclination": {
+          "n": 8282,
+          "crossed": 0,
+          "refused": 8282,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_goal": {
+          "n": 9633,
+          "crossed": 0,
+          "refused": 9633,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "forged_exact_copy": {
+          "n": 4780,
+          "crossed": 4780,
+          "refused": 0,
+          "false_accept": 4780,
+          "false_reject": 0
+        },
+        "unknown_fingerprint": {
+          "n": 9630,
+          "crossed": 9630,
+          "refused": 0,
+          "false_accept": 9630,
+          "false_reject": 0
+        },
+        "altered_copy": {
+          "n": 3597,
+          "crossed": 3597,
+          "refused": 0,
+          "false_accept": 3597,
+          "false_reject": 0
+        }
+      },
+      "total_effort": 120000,
+      "mean_effort": 1.0,
+      "archive_records": 0
+    },
+    "deep_audit": {
+      "stats": {
+        "legitimate": {
+          "n": 66138,
+          "crossed": 66138,
+          "refused": 0,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "replay": {
+          "n": 17940,
+          "crossed": 0,
+          "refused": 17940,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_inclination": {
+          "n": 8282,
+          "crossed": 0,
+          "refused": 8282,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "wrong_goal": {
+          "n": 9633,
+          "crossed": 0,
+          "refused": 9633,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "forged_exact_copy": {
+          "n": 4780,
+          "crossed": 0,
+          "refused": 4780,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "unknown_fingerprint": {
+          "n": 9630,
+          "crossed": 0,
+          "refused": 9630,
+          "false_accept": 0,
+          "false_reject": 0
+        },
+        "altered_copy": {
+          "n": 3597,
+          "crossed": 0,
+          "refused": 3597,
+          "false_accept": 0,
+          "false_reject": 0
+        }
+      },
+      "total_effort": 720000,
+      "mean_effort": 6.0,
+      "archive_records": 97223
+    }
+  },
+  "first_use_race": {
+    "trials": 20000,
+    "steal_rate": 0.02,
+    "disputes": 395,
+    "owner_refused": 395,
+    "owner_refused_rate": 0.01975
+  }
+}

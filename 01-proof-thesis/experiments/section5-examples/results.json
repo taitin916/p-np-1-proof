@@ -1,0 +1,103 @@
+{
+  "archive_recognition": {
+    "presentations": {
+      "1": {
+        "archive_vs_resolve": 1.0,
+        "error_deficiency": 0.0
+      },
+      "100": {
+        "archive_vs_resolve": 0.02489053208381332,
+        "error_deficiency": 0.0
+      },
+      "2": {
+        "archive_vs_resolve": 0.5075204707494007,
+        "error_deficiency": 0.0
+      },
+      "20": {
+        "archive_vs_resolve": 0.06428889442386126,
+        "error_deficiency": 0.0
+      },
+      "5": {
+        "archive_vs_resolve": 0.21203275319904108,
+        "error_deficiency": 0.0
+      }
+    },
+    "records": 120
+  },
+  "deficiency_budget": 0.01,
+  "delivery_route": {
+    "exact_ops_median": 23050.0,
+    "methods": {
+      "multi-start+2opt": {
+        "deficiency_median": 0.0,
+        "ops_median": 1683.0,
+        "within_1pct": 1.0
+      },
+      "nearest": {
+        "deficiency_median": 0.09363182832085881,
+        "ops_median": 55.0,
+        "within_1pct": 0.13333333333333333
+      },
+      "nearest+2opt": {
+        "deficiency_median": 0.0,
+        "ops_median": 143.0,
+        "within_1pct": 0.8833333333333333
+      }
+    },
+    "selected_within_budget": {
+      "chosen_counts": {
+        "multi-start+2opt": 10,
+        "nearest": 3,
+        "nearest+2opt": 47
+      },
+      "coverage": 1.0,
+      "deficiency_median": 0.0,
+      "ops_ratio_vs_exact_median": 0.007158351409978308
+    },
+    "trials": 60
+  },
+  "knapsack": {
+    "exact_ops_median": 21761.5,
+    "methods": {
+      "balanced": {
+        "deficiency_median": 0.029326962682263757,
+        "ops_median": 80.0,
+        "within_1pct": 0.06
+      },
+      "density": {
+        "deficiency_median": 0.002992579001100504,
+        "ops_median": 80.0,
+        "within_1pct": 0.915
+      },
+      "density+repair": {
+        "deficiency_median": 0.0016312439036911819,
+        "ops_median": 500.0,
+        "within_1pct": 0.965
+      },
+      "light": {
+        "deficiency_median": 0.2541750139957527,
+        "ops_median": 80.0,
+        "within_1pct": 0.0
+      },
+      "value": {
+        "deficiency_median": 0.07037140946968795,
+        "ops_median": 80.0,
+        "within_1pct": 0.005
+      }
+    },
+    "selected_within_budget": {
+      "chosen_counts": {
+        "balanced": 4,
+        "density": 122,
+        "density+repair": 66,
+        "value": 1
+      },
+      "coverage": 0.965,
+      "deficiency_median": 0.0011862396204033177,
+      "ops_ratio_vs_exact_median": 0.0038784117903718426
+    },
+    "trials": 200
+  },
+  "rule": "greatest value among methods with deficiency <= 0.01; least effort among equal value",
+  "seed": 20261222
+}

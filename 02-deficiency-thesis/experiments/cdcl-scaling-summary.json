@@ -1,0 +1,65 @@
+{
+  "seed": 20261222,
+  "ratio": 4.26,
+  "delta_max": 0.0001,
+  "effort_unit": "declared literal inspections",
+  "summary": {
+    "n=25": {
+      "instances": 40,
+      "sat_instances": 27,
+      "unsat_instances": 13,
+      "reference": "dpll-majority median effort, same instances",
+      "cdcl_median_effort": 904.5,
+      "dpll_majority_median_effort": 20718.0,
+      "effort_ratio_rho": 0.04365768896611642,
+      "effort_loss_lambda": 0.0,
+      "cdcl_failures": 0,
+      "dpll_majority_failures": 0,
+      "delta_cdcl": 0.0,
+      "delta_max": 0.0001,
+      "wilson95_delta_cdcl": [
+        0.0,
+        0.08762160119728664
+      ],
+      "verdict": "PASS-observed"
+    },
+    "n=35": {
+      "instances": 40,
+      "sat_instances": 27,
+      "unsat_instances": 13,
+      "reference": "dpll-majority median effort, same instances",
+      "cdcl_median_effort": 1555.0,
+      "dpll_majority_median_effort": 43725.0,
+      "effort_ratio_rho": 0.035563178959405375,
+      "effort_loss_lambda": 0.0,
+      "cdcl_failures": 0,
+      "dpll_majority_failures": 0,
+      "delta_cdcl": 0.0,
+      "delta_max": 0.0001,
+      "wilson95_delta_cdcl": [
+        0.0,
+        0.08762160119728664
+      ],
+      "verdict": "PASS-observed"
+    },
+    "n=45": {
+      "instances": 30,
+      "sat_instances": 19,
+      "unsat_instances": 11,
+      "reference": "dpll-majority median effort, same instances",
+      "cdcl_median_effort": 3621.5,
+      "dpll_majority_median_effort": 195612.0,
+      "effort_ratio_rho": 0.018513690366644173,
+      "effort_loss_lambda": 0.0,
+      "cdcl_failures": 0,
+      "dpll_majority_failures": 0,
+      "delta_cdcl": 0.0,
+      "delta_max": 0.0001,
+      "wilson95_delta_cdcl": [
+        0.0,
+        0.11351339317396876
+      ],
+      "verdict": "PASS-observed"
+    }
+  }
+}

@@ -51,9 +51,9 @@ Of 240 instances and 960 cases (instance x inclination), **241 cases** reached d
 
 ## Files
 
-- Separate success archive: `SUCCESS-ARCHIVE.md` and `experiments/success_cases.csv`
-- Failure records: `FAILURE-RECORDS.md` and `experiments/failure_cases.csv`
-- Full comparison tables: `COMPARISON-EN.md`
+- Separate success archive: `experiments/success_cases.csv`
+- Failure records: `experiments/failure_cases.csv`
+- Full comparison tables: `COMPARISON-EN.md` (not included in this repository)
 - All cases: `experiments/results.csv`; summary: `experiments/summary.json`
 - Rerun: `python3 experiments/run_experiment.py`
 

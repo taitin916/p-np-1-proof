@@ -1,4 +1,8 @@
-# حزمتا الأطروحتين للموقع
+# P = NP — الصفحة الأمامية المختصرة
+
+**المقدمة والسؤال:** [`INTRODUCTION-AND-QUESTION-AR.md`](INTRODUCTION-AND-QUESTION-AR.md): *P = NP = 1، هل يرى الإنسان هذا الكلام منطقيًا؟ أو لدى أحدكم سؤال؟*
+
+**التوصيات والمنفعة:** [`RECOMMENDATIONS-AND-BENEFIT-AR.md`](RECOMMENDATIONS-AND-BENEFIT-AR.md)
 
 ## موقف المؤلف
 
@@ -6,12 +10,29 @@
 
 للتحقق من الأرقام بنفسك: شغّل 02-deficiency-thesis/scripts/test_examples.py و01-proof-thesis/experiments/section5-examples/run_examples.py.
 
-1. `01-proof-thesis/` أطروحة الإثبات: الصورتان بخط اليد، شرح تجريدي معمق، معادلة بناء نظام P=NP=1 بميل وهدف وأرشيف. الأطروحة اكتشاف وليست اختراعًا أو إثباتًا جديدًا.
-2. `02-deficiency-thesis/` أطروحة القصور: أطروحة ثانية، تطبيق ومثال على تساوي P=NP، حالة الاستعمال القصوى ومعيار قياس النتائج وضبطها نحو هدف ونسبة قصور، مع سكريبتات قابلة للتشغيل وفكرة رفع حزمة بيانات وتشغيلها على الموقع.
-3. `03-closing-circle/` الدائرة المغلقة: كرة المعرفة الكلية، والنظام المطلق، وقصور الأنظمة المصنوعة (بالإنجليزية والعربية، Markdown وPDF؛ ويبقى `03-closing-circle.zip` أيضًا).
-4. `04-human-processor/` P = NP حين يكون الإنسان هو المعالِج (بالإنجليزية والعربية، Markdown وPDF؛ ويبقى `04-human-processor.zip` أيضًا).
-5. [`05-one-additional-factor/`](05-one-additional-factor/) [إضافة عامل واحد إلى المعادلة تساعد البشر على الانتفاع باستعمالها](05-one-additional-factor/ADDING-ONE-FACTOR-AR.md) ([PDF](05-one-additional-factor/ADDING-ONE-FACTOR-AR.pdf)؛ [بالإنجليزية](05-one-additional-factor/ADDING-ONE-FACTOR-EN.md)، [PDF بالإنجليزية](05-one-additional-factor/ADDING-ONE-FACTOR-EN.pdf)؛ ويبقى `05-one-additional-factor.zip` أيضًا).
+## خريطة القراءة
 
-`CLAIM-AUDIT-EN.md` و`CLAIM-AUDIT-AR.md` هما تدقيق ادعاءات الحزمة.
+**المركز:**
+
+0. [`complete-thesis/`](complete-thesis/): الأطروحة الكاملة في نص واحد.
+1. [`IDEA-AR.md`](IDEA-AR.md): الفكرة بكلمات المؤلف.
+2. [`06-p-np/`](06-p-np/): حزمة P = NP.
+3. [`01-proof-thesis/`](01-proof-thesis/): أطروحة الإثبات، والصفحتان بخط اليد.
+4. [`02-deficiency-thesis/`](02-deficiency-thesis/): أطروحة القصور، مع سكريبتات قابلة للتشغيل.
+
+**الأطروحات المكمّلة:**
+
+5. [`03-closing-circle/`](03-closing-circle/): الدائرة المغلقة، كرة المعرفة الكلية.
+6. [`closed-sphere/`](closed-sphere/): الكرة المغلقة وعمى الألوان.
+7. [`04-human-processor/`](04-human-processor/): حين يكون الإنسان هو المعالِج.
+8. [`05-one-additional-factor/`](05-one-additional-factor/): إضافة عامل واحد إلى المعادلة.
+9. [`closed-loop/`](closed-loop/): الحلقة المغلقة، الوقت الكثير = 1s.
+10. [`directed-guessing/`](directed-guessing/): معادلة التخمين الموجّه (بالإنجليزية).
+11. [`knowledge-transfer/`](knowledge-transfer/): المعرفة بين المستقبِلين (بالإنجليزية).
+
+**وأيضًا:** [`DEFICIENCY-EQUATION-COMPLETE-AR.md`](DEFICIENCY-EQUATION-COMPLETE-AR.md) (الفكرة الكاملة في سياق واحد)، و[`Human-Decision-EN.md`](Human-Decision-EN.md) (قصة)، و[`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (جلسة كولاتز)، و[`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md) (تدقيق الادعاءات)، و[`MANIFEST.txt`](MANIFEST.txt) (البصمات).
+
+الصفحة الأمامية الكاملة: [`README.md`](README.md).
+
 "الحق أحق أن يتبع."
 "ما بني على باطل فهو باطل."

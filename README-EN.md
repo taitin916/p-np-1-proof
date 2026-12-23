@@ -1,4 +1,8 @@
-# Two Thesis Packages for the Website
+# P = NP — short front page
+
+**Introduction and the question:** [`INTRODUCTION-AND-QUESTION-EN.md`](INTRODUCTION-AND-QUESTION-EN.md) — *P = NP = 1. Does the human see these words as logical? Or does one of you have a question?*
+
+**Recommendations and benefit:** [`RECOMMENDATIONS-AND-BENEFIT-EN.md`](RECOMMENDATIONS-AND-BENEFIT-EN.md)
 
 ## Author's position
 
@@ -6,12 +10,29 @@ I present this package as a proof that P = NP in reality and in the human world,
 
 To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py and 01-proof-thesis/experiments/section5-examples/run_examples.py.
 
-1. `01-proof-thesis/` The proof thesis: the two handwritten pages, deep abstract explanation, equation for building a P=NP=1 system with inclination, goal, and archive. The thesis is a discovery, not an invention or a new proof from nothing.
-2. `02-deficiency-thesis/` The deficiency thesis: a second thesis, an application and example of P=NP equality, the extreme case of use and the criterion for measuring and tuning results toward a goal and deficiency ratio, with runnable scripts and the upload-data-and-run website concept.
-3. `03-closing-circle/` The Closing Circle: the sphere of total knowledge, the absolute system, and the deficiency of built systems (English and Arabic, Markdown and PDF; `03-closing-circle.zip` is kept as well).
-4. `04-human-processor/` P = NP When the Human Is the Processor (English and Arabic, Markdown and PDF; `04-human-processor.zip` is kept as well).
-5. [`05-one-additional-factor/`](05-one-additional-factor/) [Adding One Additional Factor to the Equation Helps Humans Benefit from Using It](05-one-additional-factor/ADDING-ONE-FACTOR-EN.md) ([PDF](05-one-additional-factor/ADDING-ONE-FACTOR-EN.pdf); [Arabic](05-one-additional-factor/ADDING-ONE-FACTOR-AR.md), [Arabic PDF](05-one-additional-factor/ADDING-ONE-FACTOR-AR.pdf); `05-one-additional-factor.zip` is kept as well).
+## Reading map
 
-`CLAIM-AUDIT-EN.md` and `CLAIM-AUDIT-AR.md` are the claim audit for the package.
+**The centre:**
+
+0. [`complete-thesis/`](complete-thesis/) — the complete thesis in one text.
+1. [`IDEA-EN.md`](IDEA-EN.md) — the idea, in the author's words.
+2. [`06-p-np/`](06-p-np/) — the P–NP package.
+3. [`01-proof-thesis/`](01-proof-thesis/) — the proof thesis and the two handwritten pages.
+4. [`02-deficiency-thesis/`](02-deficiency-thesis/) — the deficiency thesis, with runnable scripts.
+
+**The theses that complete it:**
+
+5. [`03-closing-circle/`](03-closing-circle/) — The Closing Circle.
+6. [`closed-sphere/`](closed-sphere/) — The Closed Sphere and Its Colour-Blindness.
+7. [`04-human-processor/`](04-human-processor/) — When the Human Is the Processor.
+8. [`05-one-additional-factor/`](05-one-additional-factor/) — Adding One Additional Factor to the Equation.
+9. [`closed-loop/`](closed-loop/) — The Closed Loop: much time = 1s (Arabic).
+10. [`directed-guessing/`](directed-guessing/) — The Equation for Directed Guessing.
+11. [`knowledge-transfer/`](knowledge-transfer/) — Knowledge Between Receivers.
+
+**Also:** [`Human-Decision-EN.md`](Human-Decision-EN.md) (story), [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (Collatz session), [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) (claim audit), [`MANIFEST.txt`](MANIFEST.txt) (checksums).
+
+The full front page is [`README.md`](README.md).
+
 "الحق أحق أن يتبع."
 "ما بني على باطل فهو باطل."

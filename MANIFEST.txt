@@ -124,7 +124,7 @@ a61bd9ac3a0f2747bc459e64a289cebe5f80b27e44fdd11cb2213c459f6eeb56  ./INTRODUCTION
 163a383793a479da49aea81fc49088fd351a751bc8009e664b95ae6143e2fa5f  ./LICENSE.md
 5eb39b702910c0a1f0a5f04cbf6df1948a3e80994fbc3f83b274423dc835915f  ./README-AR.md
 7e3ffe0761198518acdb18e150647fcb6321b84f25618e627e26ce113a9b6995  ./README-EN.md
-40c19d47ec60ffde4f8a3f1b8b194b38184b92f812331ab7680d4da5de709b20  ./README.md
+fab74bca60591ad3dcdfcb63cf66c6a06ecce35839721b059060c31a931f7f7d  ./README.md
 56d730b604cfc724b4b6ee6e9114adf3a732cbf450701c05710c0de41e59993d  ./RECOMMENDATIONS-AND-BENEFIT-AR.md
 ebccaa9d733ccccfc0b644ed90f4a38bd85f1abdde94129d779565ca6fcf9323  ./RECOMMENDATIONS-AND-BENEFIT-EN.md
 bd98bd05a7dc7962b7c07929ea792685c438b1535a054ff118468e2f28b72330  ./bank-interest-harm/BANK-INTEREST-HARM-AR.html
@@ -349,6 +349,15 @@ ab44ff9f419826a423c65da64829764a0afef5979219edb616abbd9cdbe14692  ./experiments/
 d74bc379c98cdd37be622f198e78d79a8bfcf0c0bc2c21a25f5212882d276543  ./how-humans-think/HOW-HUMANS-THINK-EN.md
 b7b99a31a98c43e4276ddf65a18d94cc53608348417c9e4034f8bc7e121ba679  ./how-humans-think/HOW-HUMANS-THINK-EN.pdf
 95c2793fcfc740b1b3414eff3d44e9c19ddc1a99b52e42a6b89745a02a048e34  ./how-humans-think/README.md
+dc8b1e288fb0a4dc1cce48aa34ca7341f770c80209caa7f3bc6eb9ae7b83e0da  ./how-to-use-ai-deficiency-equation/HOW-TO-USE-AI-WITH-DEFICIENCY-EQUATION-EN.html
+2c9e1ebb6d5869ce8dab23a1c40814288eee32aa30ed5dfd45f0f7921954f727  ./how-to-use-ai-deficiency-equation/HOW-TO-USE-AI-WITH-DEFICIENCY-EQUATION-EN.md
+0d093ac4fd55fad547277222c2880680f43c023b2cba9557445432a094e7a6d3  ./how-to-use-ai-deficiency-equation/HOW-TO-USE-AI-WITH-DEFICIENCY-EQUATION-EN.pdf
+e98f04f44f161216614dec9d624cafd8a2f0ceccd9428ec2be758afbc93647ab  ./how-to-use-ai-deficiency-equation/MANIFEST.txt
+27ca8bfcb5bab61d321164db6fabf80bf1cc35ed87a4add2336dae6dd8803b0e  ./how-to-use-ai-deficiency-equation/README.md
+f9928ac54f1e03fc69648d21fd4a50dd6fc49e9ecdd34c405999df3c641c27f3  ./how-to-use-ai-deficiency-equation/RESERVATIONS-AR.md
+4e31b4128c5754bd2a80d378f6560478987426aea8c5dfa6501dd48ac912eaeb  ./how-to-use-ai-deficiency-equation/RESERVATIONS-EN.md
+869d5bedd6ce223cae36d0087457a2aa6a7e8adff9471fd1b5ff398bc86ee1aa  ./how-to-use-ai-deficiency-equation/TRY-AND-AVOID-AR.md
+f8cf3f4638a9b1e78eca5b40c1ed7725bd0446bc82c604fae731efdfef3be332  ./how-to-use-ai-deficiency-equation/TRY-AND-AVOID-EN.md
 8863c223b71ac32038a1775a910965de5decfc8f1eec8889f5ad018986547efa  ./human-proof/HUMAN-PROOF-P-NP-EN.md
 5148cabee8b5077796bb8e544ebb7a5a0d1aab5127746501165fe05548550a02  ./human-proof/HUMAN-PROOF-P-NP-EN.pdf
 43ee59a23f6b260c38c38e57475b212f17e457817224b57db859206915406511  ./human-right-to-experiment/README.md

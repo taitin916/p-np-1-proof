@@ -1,0 +1,49 @@
+name: Temporary unpack council package
+on:
+  push:
+    paths:
+      - '.github/workflows/temporary-unpack-council.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and unpack exactly 11 files
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys, zipfile
+          archive = pathlib.Path('council-of-humans-repo-20261224.zip')
+          with zipfile.ZipFile(archive) as z:
+              infos = [i for i in z.infolist() if not i.is_dir()]
+              names = [i.filename for i in infos]
+              print('\n'.join(names))
+              if len(infos) != 11:
+                  sys.exit(f'Expected exactly 11 files, found {len(infos)}')
+              if len(set(names)) != len(names):
+                  sys.exit('Duplicate paths in ZIP')
+              for info in infos:
+                  name = info.filename
+                  p = pathlib.PurePosixPath(name)
+                  mode = info.external_attr >> 16
+                  if p.is_absolute() or '..' in p.parts or '\\' in name:
+                      sys.exit(f'Unsafe path: {name}')
+                  if name in ('README.md', 'index.html') or name.startswith('.github/'):
+                      sys.exit(f'Protected path in ZIP: {name}')
+                  if mode & 0o170000 == 0o120000:
+                      sys.exit(f'Symlink in ZIP: {name}')
+                  if pathlib.Path(name).exists():
+                      sys.exit(f'Would overwrite existing file: {name}')
+              z.extractall('.')
+          PY
+          rm council-of-humans-repo-20261224.zip .github/workflows/temporary-unpack-council.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          test "$(git diff --cached --diff-filter=A --name-only | wc -l)" -eq 11
+          test "$(git diff --cached --diff-filter=D --name-only | wc -l)" -eq 2
+          if git diff --cached --name-only | grep -qx 'README.md'; then echo 'Homepage README would change'; exit 1; fi
+          git commit -m 'Add Council of humans truth registry'
+          git push

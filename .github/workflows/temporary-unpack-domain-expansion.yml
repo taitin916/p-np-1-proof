@@ -1,0 +1,95 @@
+name: Temporary unpack domain expansion skill
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/temporary-unpack-domain-expansion.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate and unpack exactly 40 files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, pathlib, re, shutil, zipfile
+          archive = pathlib.Path('domain-expansion-skill-repo-20261224.zip')
+          prefix = 'domain-expansion-skill-repo-20261224/upload/'
+          with zipfile.ZipFile(archive) as z:
+              names = [n for n in z.namelist() if not n.endswith('/')]
+              print('ZIP files:', len(names))
+              for n in names:
+                  print(n)
+              assert len(names) == 40, names
+              assert all(n.startswith(prefix) for n in names)
+              rel = [n[len(prefix):] for n in names]
+              assert len(set(rel)) == 40
+              assert 'README.md' in rel, rel
+              assert 'MANIFEST.sha256' in rel, rel
+              old_home = pathlib.Path('README.md').read_text(encoding='utf-8')
+              new_home = z.read(prefix + 'README.md').decode('utf-8')
+              marker = '## Reading map'
+              assert marker in old_home and marker in new_home
+              assert old_home.split(marker)[0] == new_home.split(marker)[0], 'homepage text before Reading map changed'
+              items = {}
+              for line in new_home.splitlines():
+                  m = re.match(r'^(\d+)\. (.+)$', line)
+                  if m:
+                      items[int(m.group(1))] = m.group(2)
+              print('Reading map items:', sorted(items))
+              for i in (27, 28, 29):
+                  print(i, items.get(i))
+              assert 28 in items and 29 in items and 30 not in items
+              low28 = items[28].lower()
+              assert 'try-it-once' not in low28
+              assert 'skill' in low28, items[28]
+              assert ('domain' in low28 or 'super' in low28), items[28]
+              assert 'try-it-once' in items[29].lower() and 'closing' in items[29].lower(), items[29]
+              for name, target in zip(names, rel):
+                  dest = pathlib.Path(target)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(name) as src, open(dest, 'wb') as out:
+                      shutil.copyfileobj(src, out)
+          checked = 0
+          for line in pathlib.Path('MANIFEST.sha256').read_text(encoding='utf-8').splitlines():
+              m = re.match(r'^([0-9a-fA-F]{64})[ *]+(.+)$', line.strip())
+              if not m:
+                  continue
+              target = m.group(2).strip()
+              if target == 'MANIFEST.sha256':
+                  continue
+              data = pathlib.Path(target).read_bytes()
+              assert hashlib.sha256(data).hexdigest() == m.group(1).lower(), target
+              checked += 1
+          print('Manifest hashes verified:', checked)
+          PY
+          rm domain-expansion-skill-repo-20261224.zip .github/workflows/temporary-unpack-domain-expansion.yml
+          git add -A
+          git status --short
+          echo "Added: $(git diff --cached --name-only --diff-filter=A | wc -l)"
+          echo "Modified: $(git diff --cached --name-only --diff-filter=M | wc -l)"
+          echo "Deleted: $(git diff --cached --name-only --diff-filter=D | wc -l)"
+          test "$(git diff --cached --name-only --diff-filter=A | wc -l)" -eq 38
+          test "$(git diff --cached --name-only --diff-filter=M | wc -l)" -eq 2
+          test "$(git diff --cached --name-only --diff-filter=D | wc -l)" -eq 2
+          git diff --cached --name-only --diff-filter=M | grep -Fx README.md
+          git diff --cached --name-only --diff-filter=M | grep -Fx MANIFEST.sha256
+          git diff --cached --name-only --diff-filter=D | grep -Fx domain-expansion-skill-repo-20261224.zip
+          git diff --cached --name-only --diff-filter=D | grep -Fx .github/workflows/temporary-unpack-domain-expansion.yml
+      - name: Commit unpacked skill
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add Domain expansion super intelligence skill"
+          git push

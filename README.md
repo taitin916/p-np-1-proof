@@ -58,6 +58,7 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 
 - [`INTRODUCTION-AND-QUESTION-EN.md`](INTRODUCTION-AND-QUESTION-EN.md) / [`INTRODUCTION-AND-QUESTION-AR.md`](INTRODUCTION-AND-QUESTION-AR.md) — **the introduction and the question**, as above.
 - [`RECOMMENDATIONS-AND-BENEFIT-EN.md`](RECOMMENDATIONS-AND-BENEFIT-EN.md) / [`RECOMMENDATIONS-AND-BENEFIT-AR.md`](RECOMMENDATIONS-AND-BENEFIT-AR.md) — **recommendations and benefit:** methods to try and methods we do not recommend, each measurable inside the equation.
+- [`invitation/`](invitation/) — **an invitation to discuss, in 67 languages:** open [`invitation/index.html`](invitation/index.html), switch language, download any version, or download the file to translate it into your own language ([source](invitation/INVITATION-TO-DISCUSS-EN.md)).
 
 0. [`complete-thesis/`](complete-thesis/) — **P = NP = 1 in the Real World: the complete thesis** in one text: the question, the proof, rounding and freedom, the deficiency equation, the closed sphere, the human in the loop, and the request to the human ([English](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.pdf); [Arabic](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.pdf)).
 1. [`IDEA-EN.md`](IDEA-EN.md) / [`IDEA-AR.md`](IDEA-AR.md) — **the idea, in the author's words:** the question, where the idea came from, the problems it answers, the proof, the deficiency equation, the human as processor, and the request to humans.

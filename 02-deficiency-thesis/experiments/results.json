@@ -1,0 +1,125 @@
+{
+  "seed": 20261222,
+  "instances": 100,
+  "summary": {
+    "archive-majority-r1": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 42912.0,
+      "mean_effort_ops": 67700.91
+    },
+    "archive-majority-r100": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 827.6700000000001,
+      "mean_effort_ops": 1107.0651
+    },
+    "archive-majority-r2": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 21657.75,
+      "mean_effort_ops": 34067.655
+    },
+    "archive-majority-r20": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 2544.9,
+      "mean_effort_ops": 3797.7255
+    },
+    "archive-majority-r5": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 8931.3,
+      "mean_effort_ops": 13887.702
+    },
+    "dpll-first": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 142020.0,
+      "mean_effort_ops": 294444.45
+    },
+    "dpll-jw": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 35985.0,
+      "mean_effort_ops": 48694.5
+    },
+    "dpll-majority": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 42912.0,
+      "mean_effort_ops": 67700.91
+    },
+    "dpll-random": {
+      "cases": 100,
+      "failures": 0,
+      "deficiency": 0.0,
+      "efficiency": 1.0,
+      "wilson95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "median_effort_ops": 192837.0,
+      "mean_effort_ops": 304866.84
+    }
+  },
+  "worked_threshold": {
+    "cases": 10000,
+    "failures": 1,
+    "deficiency": 0.0001,
+    "deficiency_percent": 0.01,
+    "efficiency_percent": 99.99,
+    "wilson95": [
+      1.765267360112231e-05,
+      0.0005662688974013381
+    ]
+  }
+}

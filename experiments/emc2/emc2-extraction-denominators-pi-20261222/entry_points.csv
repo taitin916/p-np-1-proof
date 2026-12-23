@@ -1,0 +1,11 @@
+method,delta_A_percent,delta_B_percent,delta_C_percent
+Electron-positron annihilation,0.0,0.0,-100.0
+Proton-antiproton annihilation (usable share),46.27659574468085,46.27659574468085,-7.446808510638303
+Extremal Kerr accretion (theoretical),57.73502691896258,0.0,57.73502691896258
+Schwarzschild accretion (theoretical),94.28090415820634,0.0,94.28090415820634
+Iron-peak binding ceiling (bound),99.06326552348493,0.0,99.06326552348493
+Proton-proton chain,99.30378226967728,2.200000000000002,99.30378226967728
+Deuterium-tritium fusion,99.62437755445406,0.0,99.62437755445406
+Deuterium-deuterium fusion,99.9027249867814,0.0,99.9027249867814
+"Uranium-235 fission, heat",99.90790498085312,4.164694746805497,99.90750976527245
+Methane combustion,99.9999999876173,0.0,99.99999993821925

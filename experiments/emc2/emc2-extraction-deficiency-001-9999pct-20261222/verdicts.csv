@@ -1,0 +1,229 @@
+delta_max_percent,method,canonical,delta_percent,verdict
+1.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+1.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,FAILURE
+1.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+1.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+1.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+1.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+1.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+1.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+1.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+1.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+1.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+1.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+5.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+5.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,FAILURE
+5.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+5.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+5.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+5.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+5.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+5.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+5.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+5.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+5.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+5.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+10.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+10.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,FAILURE
+10.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+10.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+10.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+10.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+10.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+10.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+10.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+10.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+10.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+10.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+25.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+25.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,FAILURE
+25.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+25.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+25.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+25.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+25.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+25.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+25.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+25.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+25.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+25.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+46.27659574468085,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+46.27659574468085,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+46.27659574468085,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+46.27659574468085,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+46.27659574468085,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+46.27659574468085,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+46.27659574468085,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+46.27659574468085,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+46.27659574468085,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+46.27659574468085,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+46.27659574468085,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+46.27659574468085,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+50.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+50.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+50.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,FAILURE
+50.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+50.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+50.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+50.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+50.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+50.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+50.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+50.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+50.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+57.00000000000001,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+57.00000000000001,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+57.00000000000001,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+57.00000000000001,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,FAILURE
+57.00000000000001,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+57.00000000000001,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+57.00000000000001,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+57.00000000000001,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+57.00000000000001,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+57.00000000000001,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+57.00000000000001,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+57.00000000000001,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+57.73502691896258,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+57.73502691896258,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+57.73502691896258,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+57.73502691896258,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+57.73502691896258,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+57.73502691896258,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+57.73502691896258,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+57.73502691896258,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+57.73502691896258,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+57.73502691896258,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+57.73502691896258,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+57.73502691896258,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+75.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+75.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+75.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+75.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+75.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+75.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+75.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+75.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+75.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+75.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+75.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+75.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+90.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+90.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+90.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+90.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+90.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,FAILURE
+90.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+90.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+90.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+90.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+90.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+90.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+90.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+94.28090415820634,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+94.28090415820634,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+94.28090415820634,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+94.28090415820634,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+94.28090415820634,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+94.28090415820634,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+94.28090415820634,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+94.28090415820634,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+94.28090415820634,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+94.28090415820634,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+94.28090415820634,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+94.28090415820634,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.0,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.0,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.0,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.0,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.0,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.0,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,FAILURE
+99.0,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+99.0,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+99.0,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+99.0,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+99.0,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.0,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.06326552348493,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.06326552348493,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.06326552348493,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.06326552348493,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.06326552348493,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.06326552348493,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.06326552348493,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,FAILURE
+99.06326552348493,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+99.06326552348493,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+99.06326552348493,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+99.06326552348493,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.06326552348493,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.30378226967728,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.30378226967728,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.30378226967728,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.30378226967728,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.30378226967728,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.30378226967728,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.30378226967728,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.30378226967728,Deuterium-tritium fusion,True,99.62437755445406,FAILURE
+99.30378226967728,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+99.30378226967728,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+99.30378226967728,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.30378226967728,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.62437755445406,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.62437755445406,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.62437755445406,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.62437755445406,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.62437755445406,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.62437755445406,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.62437755445406,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.62437755445406,Deuterium-tritium fusion,True,99.62437755445406,SUCCESS
+99.62437755445406,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,FAILURE
+99.62437755445406,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+99.62437755445406,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.62437755445406,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.9027249867814,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.9027249867814,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.9027249867814,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.9027249867814,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.9027249867814,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.9027249867814,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.9027249867814,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.9027249867814,Deuterium-tritium fusion,True,99.62437755445406,SUCCESS
+99.9027249867814,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,SUCCESS
+99.9027249867814,"Uranium-235 fission, heat in reactor",True,99.90790498085312,FAILURE
+99.9027249867814,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.9027249867814,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.90790498085312,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.90790498085312,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.90790498085312,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.90790498085312,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.90790498085312,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.90790498085312,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.90790498085312,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.90790498085312,Deuterium-tritium fusion,True,99.62437755445406,SUCCESS
+99.90790498085312,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,SUCCESS
+99.90790498085312,"Uranium-235 fission, heat in reactor",True,99.90790498085312,SUCCESS
+99.90790498085312,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,FAILURE
+99.90790498085312,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.96960864368152,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.96960864368152,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.96960864368152,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.96960864368152,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.96960864368152,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.96960864368152,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.96960864368152,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.96960864368152,Deuterium-tritium fusion,True,99.62437755445406,SUCCESS
+99.96960864368152,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,SUCCESS
+99.96960864368152,"Uranium-235 fission, heat in reactor",True,99.90790498085312,SUCCESS
+99.96960864368152,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,SUCCESS
+99.96960864368152,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE
+99.99,"Electron-positron annihilation, ideal complete gamma capture",True,0.0,SUCCESS
+99.99,"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,46.27659574468085,SUCCESS
+99.99,"Proton-antiproton annihilation, gamma share (lower estimate)",False,57.00000000000001,SUCCESS
+99.99,"Extremal Kerr black-hole accretion, radiated (theoretical)",True,57.73502691896258,SUCCESS
+99.99,"Schwarzschild black-hole accretion, radiated (theoretical)",True,94.28090415820634,SUCCESS
+99.99,"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,99.06326552348493,SUCCESS
+99.99,"Proton-proton chain, heat after pp-I neutrino loss",True,99.30378226967728,SUCCESS
+99.99,Deuterium-tritium fusion,True,99.62437755445406,SUCCESS
+99.99,"Deuterium-deuterium fusion, branch average",True,99.9027249867814,SUCCESS
+99.99,"Uranium-235 fission, heat in reactor",True,99.90790498085312,SUCCESS
+99.99,"Uranium-235 fission, electricity at 33% thermal efficiency",False,99.96960864368152,SUCCESS
+99.99,Methane combustion CH4 + 2O2,True,99.9999999876173,FAILURE

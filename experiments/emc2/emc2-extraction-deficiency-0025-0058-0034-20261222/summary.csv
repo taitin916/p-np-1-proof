@@ -1,0 +1,4 @@
+delta_max,delta_max_percent,required_eta_percent,successes_canonical,total_canonical,successes_all_rows,total_rows,successful_methods,nearest_failure,nearest_failure_delta_percent,margin_percentage_points,allowed_loss_per_ee_pair_keV
+0.025,2.5,97.5,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture","Proton-antiproton annihilation, non-neutrino share (upper estimate)",46.27659574468085,43.77659574468085,25.5499475
+0.058,5.800000000000001,94.19999999999999,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture","Proton-antiproton annihilation, non-neutrino share (upper estimate)",46.27659574468085,40.47659574468085,59.2758782
+0.034,3.4000000000000004,96.6,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture","Proton-antiproton annihilation, non-neutrino share (upper estimate)",46.27659574468085,42.87659574468085,34.7479286

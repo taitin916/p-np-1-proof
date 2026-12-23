@@ -1,0 +1,601 @@
+delta_max_percent,denominator,method,delta_percent,verdict
+1.0,A,Electron-positron annihilation,0.0,SUCCESS
+1.0,B,Electron-positron annihilation,0.0,SUCCESS
+1.0,C,Electron-positron annihilation,-100.0,SUCCESS
+1.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+1.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+1.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+1.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+1.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+1.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+1.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+1.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+1.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+1.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+1.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+1.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+1.0,A,Proton-proton chain,99.30378226967728,FAILURE
+1.0,B,Proton-proton chain,2.200000000000002,FAILURE
+1.0,C,Proton-proton chain,99.30378226967728,FAILURE
+1.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+1.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+1.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+1.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+1.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+1.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+1.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+1.0,B,"Uranium-235 fission, heat",4.164694746805497,FAILURE
+1.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+1.0,A,Methane combustion,99.9999999876173,FAILURE
+1.0,B,Methane combustion,0.0,SUCCESS
+1.0,C,Methane combustion,99.99999993821925,FAILURE
+2.200000000000002,A,Electron-positron annihilation,0.0,SUCCESS
+2.200000000000002,B,Electron-positron annihilation,0.0,SUCCESS
+2.200000000000002,C,Electron-positron annihilation,-100.0,SUCCESS
+2.200000000000002,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+2.200000000000002,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+2.200000000000002,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+2.200000000000002,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+2.200000000000002,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+2.200000000000002,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+2.200000000000002,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+2.200000000000002,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+2.200000000000002,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+2.200000000000002,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+2.200000000000002,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+2.200000000000002,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+2.200000000000002,A,Proton-proton chain,99.30378226967728,FAILURE
+2.200000000000002,B,Proton-proton chain,2.200000000000002,SUCCESS
+2.200000000000002,C,Proton-proton chain,99.30378226967728,FAILURE
+2.200000000000002,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+2.200000000000002,B,Deuterium-tritium fusion,0.0,SUCCESS
+2.200000000000002,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+2.200000000000002,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+2.200000000000002,B,Deuterium-deuterium fusion,0.0,SUCCESS
+2.200000000000002,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+2.200000000000002,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+2.200000000000002,B,"Uranium-235 fission, heat",4.164694746805497,FAILURE
+2.200000000000002,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+2.200000000000002,A,Methane combustion,99.9999999876173,FAILURE
+2.200000000000002,B,Methane combustion,0.0,SUCCESS
+2.200000000000002,C,Methane combustion,99.99999993821925,FAILURE
+4.164694746805497,A,Electron-positron annihilation,0.0,SUCCESS
+4.164694746805497,B,Electron-positron annihilation,0.0,SUCCESS
+4.164694746805497,C,Electron-positron annihilation,-100.0,SUCCESS
+4.164694746805497,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+4.164694746805497,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+4.164694746805497,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+4.164694746805497,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+4.164694746805497,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+4.164694746805497,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+4.164694746805497,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+4.164694746805497,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+4.164694746805497,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+4.164694746805497,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+4.164694746805497,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+4.164694746805497,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+4.164694746805497,A,Proton-proton chain,99.30378226967728,FAILURE
+4.164694746805497,B,Proton-proton chain,2.200000000000002,SUCCESS
+4.164694746805497,C,Proton-proton chain,99.30378226967728,FAILURE
+4.164694746805497,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+4.164694746805497,B,Deuterium-tritium fusion,0.0,SUCCESS
+4.164694746805497,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+4.164694746805497,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+4.164694746805497,B,Deuterium-deuterium fusion,0.0,SUCCESS
+4.164694746805497,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+4.164694746805497,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+4.164694746805497,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+4.164694746805497,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+4.164694746805497,A,Methane combustion,99.9999999876173,FAILURE
+4.164694746805497,B,Methane combustion,0.0,SUCCESS
+4.164694746805497,C,Methane combustion,99.99999993821925,FAILURE
+5.0,A,Electron-positron annihilation,0.0,SUCCESS
+5.0,B,Electron-positron annihilation,0.0,SUCCESS
+5.0,C,Electron-positron annihilation,-100.0,SUCCESS
+5.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+5.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+5.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+5.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+5.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+5.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+5.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+5.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+5.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+5.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+5.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+5.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+5.0,A,Proton-proton chain,99.30378226967728,FAILURE
+5.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+5.0,C,Proton-proton chain,99.30378226967728,FAILURE
+5.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+5.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+5.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+5.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+5.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+5.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+5.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+5.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+5.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+5.0,A,Methane combustion,99.9999999876173,FAILURE
+5.0,B,Methane combustion,0.0,SUCCESS
+5.0,C,Methane combustion,99.99999993821925,FAILURE
+10.0,A,Electron-positron annihilation,0.0,SUCCESS
+10.0,B,Electron-positron annihilation,0.0,SUCCESS
+10.0,C,Electron-positron annihilation,-100.0,SUCCESS
+10.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+10.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+10.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+10.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+10.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+10.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+10.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+10.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+10.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+10.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+10.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+10.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+10.0,A,Proton-proton chain,99.30378226967728,FAILURE
+10.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+10.0,C,Proton-proton chain,99.30378226967728,FAILURE
+10.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+10.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+10.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+10.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+10.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+10.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+10.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+10.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+10.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+10.0,A,Methane combustion,99.9999999876173,FAILURE
+10.0,B,Methane combustion,0.0,SUCCESS
+10.0,C,Methane combustion,99.99999993821925,FAILURE
+25.0,A,Electron-positron annihilation,0.0,SUCCESS
+25.0,B,Electron-positron annihilation,0.0,SUCCESS
+25.0,C,Electron-positron annihilation,-100.0,SUCCESS
+25.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+25.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,FAILURE
+25.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+25.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+25.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+25.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+25.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+25.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+25.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+25.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+25.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+25.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+25.0,A,Proton-proton chain,99.30378226967728,FAILURE
+25.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+25.0,C,Proton-proton chain,99.30378226967728,FAILURE
+25.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+25.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+25.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+25.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+25.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+25.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+25.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+25.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+25.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+25.0,A,Methane combustion,99.9999999876173,FAILURE
+25.0,B,Methane combustion,0.0,SUCCESS
+25.0,C,Methane combustion,99.99999993821925,FAILURE
+46.27659574468085,A,Electron-positron annihilation,0.0,SUCCESS
+46.27659574468085,B,Electron-positron annihilation,0.0,SUCCESS
+46.27659574468085,C,Electron-positron annihilation,-100.0,SUCCESS
+46.27659574468085,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+46.27659574468085,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+46.27659574468085,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+46.27659574468085,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+46.27659574468085,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+46.27659574468085,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+46.27659574468085,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+46.27659574468085,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+46.27659574468085,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+46.27659574468085,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+46.27659574468085,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+46.27659574468085,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+46.27659574468085,A,Proton-proton chain,99.30378226967728,FAILURE
+46.27659574468085,B,Proton-proton chain,2.200000000000002,SUCCESS
+46.27659574468085,C,Proton-proton chain,99.30378226967728,FAILURE
+46.27659574468085,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+46.27659574468085,B,Deuterium-tritium fusion,0.0,SUCCESS
+46.27659574468085,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+46.27659574468085,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+46.27659574468085,B,Deuterium-deuterium fusion,0.0,SUCCESS
+46.27659574468085,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+46.27659574468085,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+46.27659574468085,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+46.27659574468085,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+46.27659574468085,A,Methane combustion,99.9999999876173,FAILURE
+46.27659574468085,B,Methane combustion,0.0,SUCCESS
+46.27659574468085,C,Methane combustion,99.99999993821925,FAILURE
+50.0,A,Electron-positron annihilation,0.0,SUCCESS
+50.0,B,Electron-positron annihilation,0.0,SUCCESS
+50.0,C,Electron-positron annihilation,-100.0,SUCCESS
+50.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+50.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+50.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+50.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+50.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+50.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,FAILURE
+50.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+50.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+50.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+50.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+50.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+50.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+50.0,A,Proton-proton chain,99.30378226967728,FAILURE
+50.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+50.0,C,Proton-proton chain,99.30378226967728,FAILURE
+50.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+50.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+50.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+50.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+50.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+50.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+50.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+50.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+50.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+50.0,A,Methane combustion,99.9999999876173,FAILURE
+50.0,B,Methane combustion,0.0,SUCCESS
+50.0,C,Methane combustion,99.99999993821925,FAILURE
+57.73502691896258,A,Electron-positron annihilation,0.0,SUCCESS
+57.73502691896258,B,Electron-positron annihilation,0.0,SUCCESS
+57.73502691896258,C,Electron-positron annihilation,-100.0,SUCCESS
+57.73502691896258,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+57.73502691896258,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+57.73502691896258,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+57.73502691896258,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+57.73502691896258,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+57.73502691896258,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+57.73502691896258,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+57.73502691896258,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+57.73502691896258,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+57.73502691896258,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+57.73502691896258,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+57.73502691896258,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+57.73502691896258,A,Proton-proton chain,99.30378226967728,FAILURE
+57.73502691896258,B,Proton-proton chain,2.200000000000002,SUCCESS
+57.73502691896258,C,Proton-proton chain,99.30378226967728,FAILURE
+57.73502691896258,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+57.73502691896258,B,Deuterium-tritium fusion,0.0,SUCCESS
+57.73502691896258,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+57.73502691896258,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+57.73502691896258,B,Deuterium-deuterium fusion,0.0,SUCCESS
+57.73502691896258,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+57.73502691896258,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+57.73502691896258,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+57.73502691896258,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+57.73502691896258,A,Methane combustion,99.9999999876173,FAILURE
+57.73502691896258,B,Methane combustion,0.0,SUCCESS
+57.73502691896258,C,Methane combustion,99.99999993821925,FAILURE
+75.0,A,Electron-positron annihilation,0.0,SUCCESS
+75.0,B,Electron-positron annihilation,0.0,SUCCESS
+75.0,C,Electron-positron annihilation,-100.0,SUCCESS
+75.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+75.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+75.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+75.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+75.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+75.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+75.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+75.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+75.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+75.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+75.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+75.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+75.0,A,Proton-proton chain,99.30378226967728,FAILURE
+75.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+75.0,C,Proton-proton chain,99.30378226967728,FAILURE
+75.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+75.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+75.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+75.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+75.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+75.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+75.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+75.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+75.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+75.0,A,Methane combustion,99.9999999876173,FAILURE
+75.0,B,Methane combustion,0.0,SUCCESS
+75.0,C,Methane combustion,99.99999993821925,FAILURE
+90.0,A,Electron-positron annihilation,0.0,SUCCESS
+90.0,B,Electron-positron annihilation,0.0,SUCCESS
+90.0,C,Electron-positron annihilation,-100.0,SUCCESS
+90.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+90.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+90.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+90.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+90.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+90.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+90.0,A,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+90.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+90.0,C,Schwarzschild accretion (theoretical),94.28090415820634,FAILURE
+90.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+90.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+90.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+90.0,A,Proton-proton chain,99.30378226967728,FAILURE
+90.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+90.0,C,Proton-proton chain,99.30378226967728,FAILURE
+90.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+90.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+90.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+90.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+90.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+90.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+90.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+90.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+90.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+90.0,A,Methane combustion,99.9999999876173,FAILURE
+90.0,B,Methane combustion,0.0,SUCCESS
+90.0,C,Methane combustion,99.99999993821925,FAILURE
+94.28090415820634,A,Electron-positron annihilation,0.0,SUCCESS
+94.28090415820634,B,Electron-positron annihilation,0.0,SUCCESS
+94.28090415820634,C,Electron-positron annihilation,-100.0,SUCCESS
+94.28090415820634,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+94.28090415820634,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+94.28090415820634,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+94.28090415820634,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+94.28090415820634,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+94.28090415820634,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+94.28090415820634,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+94.28090415820634,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+94.28090415820634,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+94.28090415820634,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+94.28090415820634,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+94.28090415820634,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+94.28090415820634,A,Proton-proton chain,99.30378226967728,FAILURE
+94.28090415820634,B,Proton-proton chain,2.200000000000002,SUCCESS
+94.28090415820634,C,Proton-proton chain,99.30378226967728,FAILURE
+94.28090415820634,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+94.28090415820634,B,Deuterium-tritium fusion,0.0,SUCCESS
+94.28090415820634,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+94.28090415820634,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+94.28090415820634,B,Deuterium-deuterium fusion,0.0,SUCCESS
+94.28090415820634,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+94.28090415820634,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+94.28090415820634,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+94.28090415820634,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+94.28090415820634,A,Methane combustion,99.9999999876173,FAILURE
+94.28090415820634,B,Methane combustion,0.0,SUCCESS
+94.28090415820634,C,Methane combustion,99.99999993821925,FAILURE
+99.0,A,Electron-positron annihilation,0.0,SUCCESS
+99.0,B,Electron-positron annihilation,0.0,SUCCESS
+99.0,C,Electron-positron annihilation,-100.0,SUCCESS
+99.0,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.0,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.0,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.0,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.0,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.0,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.0,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.0,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.0,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.0,A,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+99.0,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.0,C,Iron-peak binding ceiling (bound),99.06326552348493,FAILURE
+99.0,A,Proton-proton chain,99.30378226967728,FAILURE
+99.0,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.0,C,Proton-proton chain,99.30378226967728,FAILURE
+99.0,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.0,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.0,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.0,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.0,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.0,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.0,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.0,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.0,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+99.0,A,Methane combustion,99.9999999876173,FAILURE
+99.0,B,Methane combustion,0.0,SUCCESS
+99.0,C,Methane combustion,99.99999993821925,FAILURE
+99.06326552348493,A,Electron-positron annihilation,0.0,SUCCESS
+99.06326552348493,B,Electron-positron annihilation,0.0,SUCCESS
+99.06326552348493,C,Electron-positron annihilation,-100.0,SUCCESS
+99.06326552348493,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.06326552348493,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.06326552348493,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.06326552348493,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.06326552348493,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.06326552348493,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.06326552348493,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.06326552348493,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.06326552348493,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.06326552348493,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.06326552348493,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.06326552348493,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.06326552348493,A,Proton-proton chain,99.30378226967728,FAILURE
+99.06326552348493,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.06326552348493,C,Proton-proton chain,99.30378226967728,FAILURE
+99.06326552348493,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.06326552348493,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.06326552348493,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.06326552348493,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.06326552348493,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.06326552348493,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.06326552348493,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.06326552348493,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.06326552348493,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+99.06326552348493,A,Methane combustion,99.9999999876173,FAILURE
+99.06326552348493,B,Methane combustion,0.0,SUCCESS
+99.06326552348493,C,Methane combustion,99.99999993821925,FAILURE
+99.30378226967728,A,Electron-positron annihilation,0.0,SUCCESS
+99.30378226967728,B,Electron-positron annihilation,0.0,SUCCESS
+99.30378226967728,C,Electron-positron annihilation,-100.0,SUCCESS
+99.30378226967728,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.30378226967728,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.30378226967728,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.30378226967728,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.30378226967728,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.30378226967728,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.30378226967728,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.30378226967728,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.30378226967728,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.30378226967728,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.30378226967728,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.30378226967728,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.30378226967728,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.30378226967728,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.30378226967728,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.30378226967728,A,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.30378226967728,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.30378226967728,C,Deuterium-tritium fusion,99.62437755445406,FAILURE
+99.30378226967728,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.30378226967728,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.30378226967728,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.30378226967728,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.30378226967728,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.30378226967728,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+99.30378226967728,A,Methane combustion,99.9999999876173,FAILURE
+99.30378226967728,B,Methane combustion,0.0,SUCCESS
+99.30378226967728,C,Methane combustion,99.99999993821925,FAILURE
+99.62437755445406,A,Electron-positron annihilation,0.0,SUCCESS
+99.62437755445406,B,Electron-positron annihilation,0.0,SUCCESS
+99.62437755445406,C,Electron-positron annihilation,-100.0,SUCCESS
+99.62437755445406,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.62437755445406,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.62437755445406,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.62437755445406,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.62437755445406,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.62437755445406,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.62437755445406,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.62437755445406,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.62437755445406,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.62437755445406,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.62437755445406,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.62437755445406,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.62437755445406,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.62437755445406,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.62437755445406,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.62437755445406,A,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.62437755445406,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.62437755445406,C,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.62437755445406,A,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.62437755445406,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.62437755445406,C,Deuterium-deuterium fusion,99.9027249867814,FAILURE
+99.62437755445406,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.62437755445406,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.62437755445406,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+99.62437755445406,A,Methane combustion,99.9999999876173,FAILURE
+99.62437755445406,B,Methane combustion,0.0,SUCCESS
+99.62437755445406,C,Methane combustion,99.99999993821925,FAILURE
+99.9027249867814,A,Electron-positron annihilation,0.0,SUCCESS
+99.9027249867814,B,Electron-positron annihilation,0.0,SUCCESS
+99.9027249867814,C,Electron-positron annihilation,-100.0,SUCCESS
+99.9027249867814,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.9027249867814,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.9027249867814,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.9027249867814,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.9027249867814,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.9027249867814,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.9027249867814,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.9027249867814,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.9027249867814,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.9027249867814,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.9027249867814,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.9027249867814,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.9027249867814,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.9027249867814,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.9027249867814,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.9027249867814,A,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.9027249867814,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.9027249867814,C,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.9027249867814,A,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.9027249867814,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.9027249867814,C,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.9027249867814,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.9027249867814,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.9027249867814,C,"Uranium-235 fission, heat",99.90750976527245,FAILURE
+99.9027249867814,A,Methane combustion,99.9999999876173,FAILURE
+99.9027249867814,B,Methane combustion,0.0,SUCCESS
+99.9027249867814,C,Methane combustion,99.99999993821925,FAILURE
+99.90750976527245,A,Electron-positron annihilation,0.0,SUCCESS
+99.90750976527245,B,Electron-positron annihilation,0.0,SUCCESS
+99.90750976527245,C,Electron-positron annihilation,-100.0,SUCCESS
+99.90750976527245,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.90750976527245,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.90750976527245,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.90750976527245,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.90750976527245,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.90750976527245,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.90750976527245,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.90750976527245,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.90750976527245,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.90750976527245,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.90750976527245,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.90750976527245,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.90750976527245,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.90750976527245,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.90750976527245,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.90750976527245,A,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.90750976527245,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.90750976527245,C,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.90750976527245,A,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.90750976527245,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.90750976527245,C,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.90750976527245,A,"Uranium-235 fission, heat",99.90790498085312,FAILURE
+99.90750976527245,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.90750976527245,C,"Uranium-235 fission, heat",99.90750976527245,SUCCESS
+99.90750976527245,A,Methane combustion,99.9999999876173,FAILURE
+99.90750976527245,B,Methane combustion,0.0,SUCCESS
+99.90750976527245,C,Methane combustion,99.99999993821925,FAILURE
+99.90790498085312,A,Electron-positron annihilation,0.0,SUCCESS
+99.90790498085312,B,Electron-positron annihilation,0.0,SUCCESS
+99.90790498085312,C,Electron-positron annihilation,-100.0,SUCCESS
+99.90790498085312,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.90790498085312,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.90790498085312,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.90790498085312,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.90790498085312,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.90790498085312,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.90790498085312,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.90790498085312,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.90790498085312,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.90790498085312,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.90790498085312,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.90790498085312,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.90790498085312,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.90790498085312,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.90790498085312,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.90790498085312,A,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.90790498085312,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.90790498085312,C,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.90790498085312,A,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.90790498085312,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.90790498085312,C,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.90790498085312,A,"Uranium-235 fission, heat",99.90790498085312,SUCCESS
+99.90790498085312,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.90790498085312,C,"Uranium-235 fission, heat",99.90750976527245,SUCCESS
+99.90790498085312,A,Methane combustion,99.9999999876173,FAILURE
+99.90790498085312,B,Methane combustion,0.0,SUCCESS
+99.90790498085312,C,Methane combustion,99.99999993821925,FAILURE
+99.99,A,Electron-positron annihilation,0.0,SUCCESS
+99.99,B,Electron-positron annihilation,0.0,SUCCESS
+99.99,C,Electron-positron annihilation,-100.0,SUCCESS
+99.99,A,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.99,B,Proton-antiproton annihilation (usable share),46.27659574468085,SUCCESS
+99.99,C,Proton-antiproton annihilation (usable share),-7.446808510638303,SUCCESS
+99.99,A,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.99,B,Extremal Kerr accretion (theoretical),0.0,SUCCESS
+99.99,C,Extremal Kerr accretion (theoretical),57.73502691896258,SUCCESS
+99.99,A,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.99,B,Schwarzschild accretion (theoretical),0.0,SUCCESS
+99.99,C,Schwarzschild accretion (theoretical),94.28090415820634,SUCCESS
+99.99,A,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.99,B,Iron-peak binding ceiling (bound),0.0,SUCCESS
+99.99,C,Iron-peak binding ceiling (bound),99.06326552348493,SUCCESS
+99.99,A,Proton-proton chain,99.30378226967728,SUCCESS
+99.99,B,Proton-proton chain,2.200000000000002,SUCCESS
+99.99,C,Proton-proton chain,99.30378226967728,SUCCESS
+99.99,A,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.99,B,Deuterium-tritium fusion,0.0,SUCCESS
+99.99,C,Deuterium-tritium fusion,99.62437755445406,SUCCESS
+99.99,A,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.99,B,Deuterium-deuterium fusion,0.0,SUCCESS
+99.99,C,Deuterium-deuterium fusion,99.9027249867814,SUCCESS
+99.99,A,"Uranium-235 fission, heat",99.90790498085312,SUCCESS
+99.99,B,"Uranium-235 fission, heat",4.164694746805497,SUCCESS
+99.99,C,"Uranium-235 fission, heat",99.90750976527245,SUCCESS
+99.99,A,Methane combustion,99.9999999876173,FAILURE
+99.99,B,Methane combustion,0.0,SUCCESS
+99.99,C,Methane combustion,99.99999993821925,FAILURE

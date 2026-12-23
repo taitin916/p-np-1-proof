@@ -1,0 +1,20 @@
+delta_max_percent,required_eta_percent,successes_canonical,total_canonical,successes_all_rows,total_rows,entered_at_this_line
+1.0,99.0,1,10,1,12,-
+5.0,95.0,1,10,1,12,-
+10.0,90.0,1,10,1,12,-
+25.0,75.0,1,10,1,12,-
+46.27659574468085,53.72340425531915,2,10,2,12,"Proton-antiproton annihilation, non-neutrino share (upper estimate)"
+50.0,50.0,2,10,2,12,-
+57.00000000000001,42.99999999999999,2,10,3,12,"Proton-antiproton annihilation, gamma share (lower estimate)"
+57.73502691896258,42.26497308103742,3,10,4,12,"Extremal Kerr black-hole accretion, radiated (theoretical)"
+75.0,25.0,3,10,4,12,-
+90.0,9.999999999999998,3,10,4,12,-
+94.28090415820634,5.719095841793664,4,10,5,12,"Schwarzschild black-hole accretion, radiated (theoretical)"
+99.0,1.0000000000000009,4,10,5,12,-
+99.06326552348493,0.9367344765150665,5,10,6,12,"Iron-peak binding ceiling per free nucleon (bound, not a process)"
+99.30378226967728,0.6962177303227124,6,10,7,12,"Proton-proton chain, heat after pp-I neutrino loss"
+99.62437755445406,0.37562244554594226,7,10,8,12,Deuterium-tritium fusion
+99.9027249867814,0.09727501321861176,8,10,9,12,"Deuterium-deuterium fusion, branch average"
+99.90790498085312,0.09209501914688722,9,10,10,12,"Uranium-235 fission, heat in reactor"
+99.96960864368152,0.030391356318471008,9,10,11,12,"Uranium-235 fission, electricity at 33% thermal efficiency"
+99.99,0.009999999999998899,9,10,11,12,-

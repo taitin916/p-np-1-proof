@@ -1,0 +1,118 @@
+{
+  "ratios": [
+    0.025,
+    0.058,
+    0.034
+  ],
+  "thresholds": [
+    {
+      "delta_max": 0.025,
+      "delta_max_percent": 2.5,
+      "minimum_achieved_ratio": 0.975,
+      "alpha_min_hold_E_move_c": 0.9874208829065749,
+      "mass_factor_at_boundary": 1.0256410256410258,
+      "passed": 6,
+      "failed": 20,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 0,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation"
+      ]
+    },
+    {
+      "delta_max": 0.058,
+      "delta_max_percent": 5.800000000000001,
+      "minimum_achieved_ratio": 0.942,
+      "alpha_min_hold_E_move_c": 0.9705668446840743,
+      "mass_factor_at_boundary": 1.0615711252653928,
+      "passed": 7,
+      "failed": 19,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 1,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.034,
+      "delta_max_percent": 3.4000000000000004,
+      "minimum_achieved_ratio": 0.966,
+      "alpha_min_hold_E_move_c": 0.9828529900244491,
+      "mass_factor_at_boundary": 1.0351966873706004,
+      "passed": 6,
+      "failed": 20,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 0,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation"
+      ]
+    }
+  ],
+  "flip_points_in_range": [
+    0.050000000000000044
+  ]
+}

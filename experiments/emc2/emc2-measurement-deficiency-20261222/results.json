@@ -1,0 +1,107 @@
+{
+  "delta_max_pct": 6.7669999999999995,
+  "kappa_excluded_outside": [
+    0.93233,
+    1.06767
+  ],
+  "modern_delta_m_u": 0.018621960569999985,
+  "modern_delta_m_uncertainty_u": 4.50249930594109e-09,
+  "modern_mass_archive_relative_uncertainty_pct": 2.417843861829793e-05,
+  "modern_Q_MeV": 17.346246470661317,
+  "historical_E_rounding_floor_pct": 0.29069767441860467,
+  "rainville_combined_abs_plus_1sigma_pct": 5.800000000000001e-05,
+  "delta_max_over_rainville_bound": 116672.41379310342,
+  "rows": [
+    {
+      "case": "A1-1932-archive",
+      "archive_or_tool": "1932 mass table (dm=0.0154 u)",
+      "delta_m_u": 0.0154,
+      "E_pred_MeV": 14.345009197288,
+      "E_meas_MeV": 17.2,
+      "signed_residual_pct": -16.59878373669767,
+      "delta_pct": 16.59878373669767,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "FAIL",
+      "kappa_implied": 1.1990232814386588,
+      "note": "Mass archive of the day; energy tool frozen at quoted 17.2 MeV"
+    },
+    {
+      "case": "A2-Bainbridge-archive",
+      "archive_or_tool": "Bainbridge revised Li-7 (dm=0.0180 u)",
+      "delta_m_u": 0.018,
+      "E_pred_MeV": 16.76689386696,
+      "E_meas_MeV": 17.2,
+      "signed_residual_pct": -2.5180589130232502,
+      "delta_pct": 2.5180589130232502,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "PASS",
+      "kappa_implied": 1.025831029675297,
+      "note": "One archive entry remeasured; everything else frozen"
+    },
+    {
+      "case": "A3-modern-archive",
+      "archive_or_tool": "AME2020/NIST atomic masses + CODATA 2022",
+      "delta_m_u": 0.018621960569999985,
+      "E_pred_MeV": 17.346246470661317,
+      "E_meas_MeV": 17.2,
+      "signed_residual_pct": 0.8502701782634743,
+      "delta_pct": 0.8502701782634743,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "PASS",
+      "kappa_implied": 0.9915689846268083,
+      "note": "Modern mass archive; historical energy still frozen, so residual now indicts the old energy tool"
+    },
+    {
+      "case": "A4-mismatched-archive",
+      "archive_or_tool": "DELIBERATE ERROR: atomic reactants - nuclear alphas",
+      "delta_m_u": 0.020816110575999858,
+      "E_pred_MeV": 19.3900842639274,
+      "E_meas_MeV": 17.2,
+      "signed_residual_pct": 12.733048046089534,
+      "delta_pct": 12.733048046089534,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "FAIL",
+      "kappa_implied": 0.8870513281883075,
+      "note": "Electron bookkeeping broken on purpose: manufactures a fake missing coefficient"
+    },
+    {
+      "case": "B1-Rainville-S",
+      "archive_or_tool": "Penning-trap masses + crystal-diffraction gamma (2005)",
+      "delta_m_u": "",
+      "E_pred_MeV": "",
+      "E_meas_MeV": "",
+      "signed_residual_pct": -2.1e-05,
+      "delta_pct": 2.1e-05,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "PASS",
+      "kappa_implied": 1.000000210000044,
+      "note": "published 1-dmc2/E = (+2.1 +/- 5.2)e-7; |residual|+1sigma = 0.000073%"
+    },
+    {
+      "case": "B2-Rainville-Si",
+      "archive_or_tool": "Penning-trap masses + crystal-diffraction gamma (2005)",
+      "delta_m_u": "",
+      "E_pred_MeV": "",
+      "E_meas_MeV": "",
+      "signed_residual_pct": 9.7e-05,
+      "delta_pct": 9.7e-05,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "PASS",
+      "kappa_implied": 0.9999990300009408,
+      "note": "published 1-dmc2/E = (-9.7 +/- 8.0)e-7; |residual|+1sigma = 0.000177%"
+    },
+    {
+      "case": "B3-Rainville-combined",
+      "archive_or_tool": "Penning-trap masses + crystal-diffraction gamma (2005)",
+      "delta_m_u": "",
+      "E_pred_MeV": "",
+      "E_meas_MeV": "",
+      "signed_residual_pct": 1.4000000000000001e-05,
+      "delta_pct": 1.4000000000000001e-05,
+      "delta_max_pct": 6.7669999999999995,
+      "verdict": "PASS",
+      "kappa_implied": 0.9999998600000196,
+      "note": "published 1-dmc2/E = (-1.4 +/- 4.4)e-7; |residual|+1sigma = 0.000058%"
+    }
+  ]
+}

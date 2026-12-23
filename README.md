@@ -1,0 +1,160 @@
+# P = NP
+
+بما أن: يظل الجسم الساكن ساكن المتحرك متحرك ما لم يؤثر عليه عامل خارجي يغير من حالته.
+اذا معادلة القصور هنا تقيس مع العام الخارجي باضبط وشكله ونوعه او تأثيره.
+نحن لدينا الاجابة طول الوقة المجهول فقط هو قبول الانسان لها
+# P = NP = 1 =?
+حيث "?" هو المجول: "قبول الانسان".. 
+الشرط الاخير والحلقة الاخيرة هو الانسان وقبول الانسان لهذه المعادلة والصيغة والتصديق ان P=NP
+
+وبهذا انتهي كلامي الان بسؤال "مفتاح".. ارسلهم لكم... "ما رأيك في أن P=NP وان هناك حالة تساوي فعلا واي نظام له قصور واحد مثل ان يظل ساكن او يظل متحرك.. العامل المشترك هو "العامل الخارجي".. ودعني اسئلك شيئا اخر.. هل لا يظل الجسم الساكن ساكن لو لم يكن هناك عامل خارجي يغير حاله؟
+هل لو تحرك سيتحرك الا ما لا نهاية؟
+بل قد ادعي ان هذه الجملة 
+يظل الجسم على حالته من سكون أو حركة منتظمة في خط مستقيم ما لم تؤثر عليه قوة محصلة تغير من حالته»
+قد تكون جملة تصف الذكاء الخارق والانسان بشكل افضل من كل جملي..
+
+أنا أقدم أيضا أداة معايرة واختبار "معادلة القصور" هذه المعادلة تقيس المعامل الخارجي "المجهول" بانها تبدأ افترضاه وتثبيته.
+استلم المفتاح-> افحص المفتاح ->> ارسله للانسان لتقييمه.
+خلوني انا كمان اسئل سؤال.. لو لعبة تم فك تشفيرها.. بيتم فك التشفير على سيرفرات الشركة؟ ولا لما يكون المخترق قادر على استخراج ملفات اللعبة بحجمها الكامل.. ويبدأ يجرب.. هو يجرب عشوائي بشكل بحت وكل تجربة تنجح تتكون من خطوات معقدة جدا وغير موحدة في كسر كل طبقة جديدة.
+الفكرة انه يجب ان تكون لديه الملفات التي تم سحبها.. وتكون نسخه المعدلة هي من الملفات التي لديه..
+وليس للسيرفرات نفسها..
+لو انت تريد اياف مخترق لديه بيانات لعبتك بالفعل.. ارسل له مفتاح مخرب واحد يدمر جزء من اهم جزء للتشغيل.
+من اخترقك اخترقته.. لو اخترقك لحظيا انت اخترقته لحظيا.. ولو كان لديه قصور.. وطريقة فكه للتشفير بدائية.. اذا لعبتك محمية بنسبة كبيرة.. طالما تخرج لتخربها.. او تجعلها تخرج مخربة.. او تخرج وهي عليها نظام تشفير متعدد الطبقات تعمل بالتوالي والتوازي بمعادلة القصور عند كل باب..
+مراحلك انت.. التي اخترتها انت.. بعشوائيتك انت.. هي ما يجب ان يتم كسرها ليتم الكسر الكامل..
+ولكن اي كسر جزئي حتى لو فعلا مكننا من تشغيل اللغة.. هو محاكاة لطريقة التشغيل وليس تشغيلا صحيحا..
+قيمته تزيد عن واحد صحيح مع وجود عشوائية في التركيب والفهم..
+نعم ستعمل ولكن وفقا لقصورها.. الصورة لكن تكون افضل.. حينها سيبدل المخترق ملفات الصور التي لديه بصور جديدة صالحة ويزرعها في نسخه. ويظل في حالة مفرغة يطبق المجهول ويجربه. حتى يصل لفك التشفير الكامل + حلول بديلة.
+وانت لديك طريقة ومفتاح فك التشفير اللحظي حيث العبور يساوي 1 صحيح ضمن الشروط والقصور.
+هذه ايضا اطروحة اقدمها لكم لاثبات P=NP=1 او P=NP فقط واقدم معها اداة التشفير واداة المعايرة في نفس الوقت "معادلة القصور".
+معادلة القصور صيغتها كالآتي
+حيث أن : P=NP ولان التساوي متحقق اذا يمكن طرف الطرفين في نفس الوسيط او وضع علامة يساوي جديدة وتكون P=NP=1 ثم نشتق منها معادلة القصور حيث: 
+المعادلة = الهدف + الميل + الأرشيف + القصور + التأكيد
+
+وبصيغتها الحاكمة:
+
+G = (μ, γ, A, δmax, π)
+
+
+P = NP = 1
+
+وبصيغتها في النظام المطلق:
+
+E = 1 + R
+هنا نحن اضفنا المجهول وحددناه بنفسنا في مرحلة التشفير.. واخذ الانسان القيم.. واعاد استعمالها ك ارشيف في مكان اخر واكمل الحل..
+نحن اضفنا +? للطرفين بشكل ما في كل مرة حاولنا نثبت..
+حاولنا نلقى العلاقة الخفية.. مش نفترضها.. ونشوف هل نقدر نكتب حالة افتراض ناقص وبه قصور محدد مسبقا؟
+لا اعرف لاي مدى وصلتك فكرتي.. ولكني مرحب بالنقاش!
+
+
+**TaiTin — co-authored Humanity**
+
+## Introduction and the question
+
+*The same introduction in Arabic, as the author wrote it: [`INTRODUCTION-AND-QUESTION-AR.md`](INTRODUCTION-AND-QUESTION-AR.md).*
+
+Does "the human" accept, as "truth", that "P = NP = 1"? Not what the deficiency ratio of this hypothesis is, even if the ratio became only 0.0000001%.
+
+The human remains the one who tries the information, the different equations, and the different examples, so that each person understands in his own way. He processes information instantly, where much time = 1s, on Earth, in life.
+
+And how far does it benefit the human? And how far can it be tried, applied, compared, and used to produce new hypotheses endlessly in the space of possibilities? And only what is true of it remains with the human, in a world. Each world works separately.
+
+The defective system runs on servers made of metals that we extracted from the earth before there were references filling a library about mathematics, or before all branches of science were named and agreed upon, along with their pictures and their simplifications.
+
+The deficiency equation makes you try with a goal fixed in advance and declared. You try in order to see the results, and you try them, and you compare.
+
+An additional file will come out for you, with a short list of the recommendations and the benefit in this experiment, where we use the deficiency equation to explore the unknown with a goal declared in advance and measurable inside the equation, in its form and its rules.
+
+Read the result of your own composition of the equations, and try it, and change the study materials themselves, and your own perspective on the question. And try, compare, benefit, and be useful to others. Do not monopolise knowledge, for perhaps someone else holds it and will share it. Share the truth you know, try to prove it, and put it before people for review.
+
+I am a human and you are humans, and we can speak for a while when we meet by chance. Perhaps one of us will remember the other.
+
+This is my key, and in it are my fingerprint and my request. Examine the key, and if you do not accept it, and you found that it is a "valid" key, simply refuse it. And do not try the key, or the fingerprint, or any contact again with me or with my key. "Simply ignore me."
+
+But if one of you has a question, let him come forward, and I will listen to him for much time, and we will try to decode the equation of his question together, until I answer him in a correct way, if I hold the truth and know that P = NP = 1. And I do not claim that I alone know it; rather, everyone knows it in other, different forms, and different reductions or compositions of the equation. We discuss it if its value and its benefit exceed its deficiency, whether that deficiency is 0.0123456789% or 99.99%.
+
+Each person sees a part, and much talk remains around it. The part I present is what I wrote in my own hand in my notebook and photographed, and it will be attached and available for everyone to see my simplification of the idea and the proof.
+
+![Handwritten page (Arabic)](01-proof-thesis/images/handwritten-ar.jpg)
+
+![Handwritten page (English)](01-proof-thesis/images/handwritten-en.jpg)
+
+I do not know how much imagination is in my words, or whether I am drowning in the space of possibilities. But I tell you that in my estimation, and in my present proposal, and in whatever may follow it in the form of files or talk between humans, whatever the form, the field is always open for discussion.
+
+And thank you.
+
+Written by TaiTin
+
+The processing of the texts and data, in their different stages, was done by: many personal assistants and different local models. It is enough to name them by what they truly are, and there is no need to name them, so that we may know them from something else, or another file, or even another question we study, which becomes the goal of the deficiency equation you try.
+
+Recommendations and benefit: [`RECOMMENDATIONS-AND-BENEFIT-EN.md`](RECOMMENDATIONS-AND-BENEFIT-EN.md) · [Arabic](RECOMMENDATIONS-AND-BENEFIT-AR.md)
+
+---
+
+**The question: P = NP = 1. Does the human see these words as logical? Or does one of you have a question?**
+
+## Author's position
+
+I present this package as a proof that P = NP in reality and in the human world, as 1 + 1 = 2. I have offered the knowledge I hold, and every reader is free to read it and accept it or not. Whoever accepts only the deficiency equation and uses it has benefited, even if they accept P = NP only within the hypothesis of the deficiency equation.
+
+To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py and 01-proof-thesis/experiments/section5-examples/run_examples.py.
+
+## Reading map
+
+### The centre: the question, the equation, the proof
+
+- [`INTRODUCTION-AND-QUESTION-EN.md`](INTRODUCTION-AND-QUESTION-EN.md) / [`INTRODUCTION-AND-QUESTION-AR.md`](INTRODUCTION-AND-QUESTION-AR.md) — **the introduction and the question**, as above.
+- [`RECOMMENDATIONS-AND-BENEFIT-EN.md`](RECOMMENDATIONS-AND-BENEFIT-EN.md) / [`RECOMMENDATIONS-AND-BENEFIT-AR.md`](RECOMMENDATIONS-AND-BENEFIT-AR.md) — **recommendations and benefit:** methods to try and methods we do not recommend, each measurable inside the equation.
+- [`invitation/`](invitation/) — **an invitation to discuss, in 67 languages:** open [`invitation/index.html`](invitation/index.html), switch language, download any version, or download the file to translate it into your own language ([source](invitation/INVITATION-TO-DISCUSS-EN.md)).
+
+0. [`complete-thesis/`](complete-thesis/) — **P = NP = 1 in the Real World: the complete thesis** in one text: the question, the proof, rounding and freedom, the deficiency equation, the closed sphere, the human in the loop, and the request to the human ([English](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.pdf); [Arabic](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.pdf)).
+1. [`IDEA-EN.md`](IDEA-EN.md) / [`IDEA-AR.md`](IDEA-AR.md) — **the idea, in the author's words:** the question, where the idea came from, the problems it answers, the proof, the deficiency equation, the human as processor, and the request to humans.
+2. [`06-p-np/`](06-p-np/) — **the P–NP package, revised edition:** what this thesis is and what it is not, its problems (déjà vu, the ship, the library/archive, decryption between two systems), the human question measured by the equation, and the study of deficiency ratios: [`P-NP-EN.md`](06-p-np/P-NP-EN.md) ([PDF](06-p-np/P-NP-EN.pdf)) and the mathematical formulation [`DEFICIENCY-EQUATION-PROOF-EN.md`](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.md) ([PDF](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.pdf)).
+3. [`01-proof-thesis/`](01-proof-thesis/) — the proof thesis: the two handwritten pages, the deep abstract explanation, and the equation for building a P = NP = 1 system with inclination, goal, and archive. The thesis is a discovery, not an invention or a new proof from nothing.
+4. [`02-deficiency-thesis/`](02-deficiency-thesis/) — the deficiency thesis: an application and example of P = NP equality, the criterion for measuring and tuning results toward a goal and a deficiency ratio, with runnable scripts.
+
+### The theses that complete it, in the order of the idea
+
+5. [`03-closing-circle/`](03-closing-circle/) — **The Closing Circle:** the sphere of total knowledge, the absolute system, and the deficiency of built systems.
+6. [`closed-sphere/`](closed-sphere/) — **The Closed Sphere and Its Colour-Blindness:** every built system is a small sphere closed by its own deficiency; why the human stands outside the equation ([English](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-EN.md), [PDF](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-EN.pdf); [Arabic](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-AR.md), [PDF](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-AR.pdf)).
+7. [`04-human-processor/`](04-human-processor/) — **When the Human Is the Processor:** the human is the processor, the analyser, and the passer of the data, and the system that contains him is two-stage.
+8. [`05-one-additional-factor/`](05-one-additional-factor/) — **Adding One Additional Factor to the Equation:** confirmation, human decision as the confirmation stage, the decision archive, and the two-step key.
+9. [`closed-loop/`](closed-loop/) — **The Closed Loop: much time = 1s:** encryption between humans before encryption between systems ([English](closed-loop/CLOSED-LOOP-EN.md), [PDF](closed-loop/CLOSED-LOOP-EN.pdf); [Arabic](closed-loop/CLOSED-LOOP-AR.md), [PDF](closed-loop/CLOSED-LOOP-AR.pdf)).
+12. [`human-proof/`](human-proof/) — **The Human: A Proof that P = NP** ([Markdown](human-proof/HUMAN-PROOF-P-NP-EN.md), [PDF](human-proof/HUMAN-PROOF-P-NP-EN.pdf)).
+13. [`deja-vu/`](deja-vu/) — **Déjà Vu: When Imagination and Reality Meet in a Moment** ([English](deja-vu/DEJA-VU-EN.md); reservations and critique in Arabic: [RESERVATIONS-AR.md](deja-vu/RESERVATIONS-AR.md), [CRITIQUE-AR.md](deja-vu/CRITIQUE-AR.md)).
+10. [`directed-guessing/`](directed-guessing/) — **The Equation for Directed Guessing** ([Markdown](directed-guessing/DIRECTED-GUESSING-EN.md), [PDF](directed-guessing/DIRECTED-GUESSING-EN.pdf)).
+11. [`knowledge-transfer/`](knowledge-transfer/) — **Knowledge Between Receivers:** V₁ − V₀ = G − H, measured at the receiver ([Markdown](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.md), [PDF](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.pdf)).
+14. [`measuring-inequality/`](measuring-inequality/) — **To Believe the Equality, Measure the Inequality:** why the deficiency equation needs the cases where inequality appears, measured in the Collatz, P-versus-NP, and Hodge sessions ([Markdown](measuring-inequality/MEASURING-INEQUALITY-EN.md)).
+15. [`rejected-correct-key/`](rejected-correct-key/) — **The Rejected Correct Key:** false refusal as the measure of wasted time, counted in the same three sessions ([Markdown](rejected-correct-key/THE-REJECTED-CORRECT-KEY-EN.md)).
+16. [`try-it-once/`](try-it-once/) — **Try It Once:** the last paper, and a closing page in 67 languages where the visitor chooses — try the deficiency equation in five minutes, read only, or download the complete package ([Markdown](try-it-once/TRY-IT-ONCE-EN.md), [closing page](try-it-once/index.html)).
+
+### The whole idea in one context
+
+- [`DEFICIENCY-EQUATION-COMPLETE-AR.md`](DEFICIENCY-EQUATION-COMPLETE-AR.md) — the question, the equation, the proof, the human, the closed loop, and the experiment, in one Arabic text.
+
+### Stories
+
+- [`Human-Decision-EN.md`](Human-Decision-EN.md) / [`Human-Decision-AR.md`](Human-Decision-AR.md) — Human Decision and the Additional Factor, in English and in the Arabic original.
+
+### Experiments, audit, and checksums
+
+Each thesis keeps its experiments and scripts in its own `experiments/` and `scripts/` folders. The declared sessions of the equation are in [`experiments/`](experiments/), each with its frozen declaration, its results, and its page of methods to try and methods we do not recommend:
+
+- [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) — the first session of the equation on an open problem in mathematics ([try and avoid, English](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-EN.md), [Arabic](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-AR.md)).
+- [`experiments/p-vs-np-deficiency-20261222/`](experiments/p-vs-np-deficiency-20261222/) — P≠NP inside deficiency theory: as factors are added one by one, does δ reach zero or stay above a floor? ([session](experiments/p-vs-np-deficiency-20261222/SESSION-EN.md), [report in Arabic](experiments/p-vs-np-deficiency-20261222/REPORT-AR.md), [try and avoid, English](experiments/p-vs-np-deficiency-20261222/TRY-AND-AVOID-EN.md), [Arabic](experiments/p-vs-np-deficiency-20261222/TRY-AND-AVOID-AR.md)).
+- [`experiments/serve-70b-deficiency-20261222/`](experiments/serve-70b-deficiency-20261222/) — serving a 70B model to 10,000 users at once, measured by the equation ([session](experiments/serve-70b-deficiency-20261222/SESSION.md), [report in Arabic](experiments/serve-70b-deficiency-20261222/REPORT-AR.md)).
+- [`experiments/emc2/`](experiments/emc2/) — nineteen sessions on E = mc²: extraction, measurement, moving factors, deficiency ranges and ratios, and the denominator π.
+- [`experiments/hodge-deficiency-20261223/`](experiments/hodge-deficiency-20261223/) — Hodge classes measured by the equation: where the known archive reaches, where it stops, and what the denominator does to the reading ([session](experiments/hodge-deficiency-20261223/SESSION-EN.md), [report in Arabic](experiments/hodge-deficiency-20261223/REPORT-AR.md), [try and avoid, English](experiments/hodge-deficiency-20261223/TRY-AND-AVOID-EN.md), [Arabic](experiments/hodge-deficiency-20261223/TRY-AND-AVOID-AR.md)).
+
+The claim audit is [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) / [`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md); package checksums are in [`MANIFEST.txt`](MANIFEST.txt); the work is shared humanity knowledge in the public domain, see [`LICENSE.md`](LICENSE.md). Shorter front pages: [`README-EN.md`](README-EN.md), [`README-AR.md`](README-AR.md).
+
+## My request of humans
+
+If you do not benefit from the proof, or are not convinced by it, there is still the deficiency equation, and it has its experiments.
+
+Try the equation on a question you live today, discuss it with scientists, researchers, and sources you trust, and return with what you found — including where it failed you. If it benefits your work, say so in your own words and in your own time; nothing here asks you to testify to a benefit that has not happened.
+
+*The thesis awaits the world's acceptance of it.*
+
+الحق أحق أن يُتبع.
+
+وما يأتي على باطل فهو باطل.

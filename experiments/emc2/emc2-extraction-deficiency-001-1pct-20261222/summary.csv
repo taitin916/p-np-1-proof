@@ -1,0 +1,7 @@
+delta_max,delta_max_percent,required_eta_percent,successes_canonical,total_canonical,successes_all_rows,total_rows,successful_methods,nearest_failure_delta_percent,margin_percentage_points,allowed_loss_per_ee_pair_eV
+0.0001,0.01,99.99,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,46.26659574468085,102.19979
+0.00065,0.065,99.935,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,46.21159574468085,664.2986349999999
+0.001,0.1,99.9,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,46.176595744680846,1021.9978999999998
+0.0025,0.25,99.75,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,46.02659574468085,2554.99475
+0.005,0.5,99.5,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,45.77659574468085,5109.9895
+0.01,1.0,99.0,1,10,1,12,"Electron-positron annihilation, ideal complete gamma capture",46.27659574468085,45.27659574468085,10219.979

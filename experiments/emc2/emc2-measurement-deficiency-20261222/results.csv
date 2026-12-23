@@ -1,0 +1,8 @@
+case,archive_or_tool,delta_m_u,E_pred_MeV,E_meas_MeV,signed_residual_pct,delta_pct,delta_max_pct,verdict,kappa_implied,note
+A1-1932-archive,1932 mass table (dm=0.0154 u),0.0154,14.345009197288,17.2,-16.59878373669767,16.59878373669767,6.7669999999999995,FAIL,1.1990232814386588,Mass archive of the day; energy tool frozen at quoted 17.2 MeV
+A2-Bainbridge-archive,Bainbridge revised Li-7 (dm=0.0180 u),0.018,16.76689386696,17.2,-2.5180589130232502,2.5180589130232502,6.7669999999999995,PASS,1.025831029675297,One archive entry remeasured; everything else frozen
+A3-modern-archive,AME2020/NIST atomic masses + CODATA 2022,0.018621960569999985,17.346246470661317,17.2,0.8502701782634743,0.8502701782634743,6.7669999999999995,PASS,0.9915689846268083,"Modern mass archive; historical energy still frozen, so residual now indicts the old energy tool"
+A4-mismatched-archive,DELIBERATE ERROR: atomic reactants - nuclear alphas,0.020816110575999858,19.3900842639274,17.2,12.733048046089534,12.733048046089534,6.7669999999999995,FAIL,0.8870513281883075,Electron bookkeeping broken on purpose: manufactures a fake missing coefficient
+B1-Rainville-S,Penning-trap masses + crystal-diffraction gamma (2005),,,,-2.1e-05,2.1e-05,6.7669999999999995,PASS,1.000000210000044,published 1-dmc2/E = (+2.1 +/- 5.2)e-7; |residual|+1sigma = 0.000073%
+B2-Rainville-Si,Penning-trap masses + crystal-diffraction gamma (2005),,,,9.7e-05,9.7e-05,6.7669999999999995,PASS,0.9999990300009408,published 1-dmc2/E = (-9.7 +/- 8.0)e-7; |residual|+1sigma = 0.000177%
+B3-Rainville-combined,Penning-trap masses + crystal-diffraction gamma (2005),,,,1.4000000000000001e-05,1.4000000000000001e-05,6.7669999999999995,PASS,0.9999998600000196,published 1-dmc2/E = (-1.4 +/- 4.4)e-7; |residual|+1sigma = 0.000058%

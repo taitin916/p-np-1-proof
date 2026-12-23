@@ -1,0 +1,39 @@
+[
+  {
+    "line": 0.9,
+    "passing": 0,
+    "entered": []
+  },
+  {
+    "line": 0.95,
+    "passing": 0,
+    "entered": []
+  },
+  {
+    "line": 0.98,
+    "passing": 5,
+    "entered": [
+      "FP16 TP8",
+      "FP8 TP4",
+      "FP8 TP8",
+      "INT4 TP4",
+      "INT4 TP8"
+    ]
+  },
+  {
+    "line": 0.99,
+    "passing": 8,
+    "entered": [
+      "FP16 TP4",
+      "FP8 TP2",
+      "INT4 TP2"
+    ]
+  },
+  {
+    "line": 0.999,
+    "passing": 9,
+    "entered": [
+      "INT4 TP1"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+delta_max,passes_primary,n_primary,passing
+-0.025,0,6,
+-0.01,0,6,
+0.0,0,6,
+1.4e-07,0,6,
+2.1e-07,1,6,B1-Rainville-S
+9.7e-07,2,6,B1-Rainville-S;B2-Rainville-Si
+0.001,2,6,B1-Rainville-S;B2-Rainville-Si
+0.008502701782634743,3,6,A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.01,3,6,A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.025,3,6,A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.0251805891302325,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.04,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.058,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si
+0.06767,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si

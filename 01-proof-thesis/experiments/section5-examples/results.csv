@@ -1,0 +1,9 @@
+application,method,deficiency_median,within_1pct,ops_median
+knapsack,density,0.002993,0.9150,80.0
+knapsack,value,0.070371,0.0050,80.0
+knapsack,light,0.254175,0.0000,80.0
+knapsack,balanced,0.029327,0.0600,80.0
+knapsack,density+repair,0.001631,0.9650,500.0
+delivery_route,nearest,0.093632,0.1333,55.0
+delivery_route,nearest+2opt,0.000000,0.8833,143.0
+delivery_route,multi-start+2opt,0.000000,1.0000,1683.0

@@ -1,0 +1,27 @@
+experiment,case,reference,achieved_ratio,delta,delta_percent,excess_ratio,verdict_at_67_67_percent,note
+A_hold_E_move_c,alpha=0.100000,E_ref = (1 kg) c^2,0.010000000000000002,0.99,99.0,0.0,FAILURE,mass needed for same E = 100.000000 kg
+A_hold_E_move_c,alpha=0.250000,E_ref = (1 kg) c^2,0.0625,0.9375,93.75,0.0,FAILURE,mass needed for same E = 16.000000 kg
+A_hold_E_move_c,alpha=0.500000,E_ref = (1 kg) c^2,0.25,0.75,75.0,0.0,FAILURE,mass needed for same E = 4.000000 kg
+A_hold_E_move_c,alpha=0.568595,E_ref = (1 kg) c^2,0.32330000000000003,0.6767,67.67,0.0,SUCCESS,mass needed for same E = 3.093102 kg
+A_hold_E_move_c,alpha=0.750000,E_ref = (1 kg) c^2,0.5625,0.4375,43.75,0.0,SUCCESS,mass needed for same E = 1.777778 kg
+A_hold_E_move_c,alpha=0.900000,E_ref = (1 kg) c^2,0.81,0.18999999999999995,18.999999999999993,0.0,SUCCESS,mass needed for same E = 1.234568 kg
+A_hold_E_move_c,alpha=1.000000,E_ref = (1 kg) c^2,1.0,0.0,0.0,0.0,SUCCESS,mass needed for same E = 1.000000 kg
+A_hold_E_move_c,alpha=1.100000,E_ref = (1 kg) c^2,1.2100000000000002,0.0,0.0,0.2100000000000002,SUCCESS,mass needed for same E = 0.826446 kg
+A_hold_E_move_c,alpha=1.500000,E_ref = (1 kg) c^2,2.25,0.0,0.0,1.25,SUCCESS,mass needed for same E = 0.444444 kg
+A_hold_E_move_c,alpha=2.000000,E_ref = (1 kg) c^2,4.0,0.0,0.0,3.0,SUCCESS,mass needed for same E = 0.250000 kg
+B_medium_speed_substitution,air,electron rest energy 510.99895069 keV,0.9994002698920407,0.0005997301079593287,0.05997301079593287,0.0,SUCCESS,n=1.0003; predicted photon 510.692 keV; observed line ~511 keV
+B_medium_speed_substitution,water,electron rest energy 510.99895069 keV,0.5627813555039173,0.4372186444960827,43.72186444960827,0.0,SUCCESS,n=1.333; predicted photon 287.581 keV; observed line ~511 keV
+B_medium_speed_substitution,crown glass,electron rest energy 510.99895069 keV,0.4328254847645429,0.567174515235457,56.717451523545705,0.0,SUCCESS,n=1.52; predicted photon 221.173 keV; observed line ~511 keV
+B_medium_speed_substitution,diamond,electron rest energy 510.99895069 keV,0.17075336384126769,0.8292466361587323,82.92466361587323,0.0,FAILURE,n=2.42; predicted photon 87.255 keV; observed line ~511 keV
+C_hold_mass_extract_rest_energy,TNT chemical energy,1 kg c^2,4.6553278345283394e-11,0.9999999999534467,99.99999999534467,0.0,FAILURE,4.184 MJ/kg
+C_hold_mass_extract_rest_energy,U-235 fission,235 u c^2,0.0009136545551670053,0.999086345444833,99.9086345444833,0.0,FAILURE,about 200 MeV per fission
+C_hold_mass_extract_rest_energy,D-T fusion,5.030151 u c^2,0.003756224455459423,0.9962437755445406,99.62437755445406,0.0,FAILURE,17.6 MeV per reaction
+C_hold_mass_extract_rest_energy,electron-positron annihilation,pair rest energy,1.0,0.0,0.0,0.0,SUCCESS,"ideal at-rest pair, two 511 keV photons"
+D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,energy entering stage,0.326726036579527,0.673273963420473,67.3273963420473,0.0,SUCCESS,EIA heat-rate example/table value
+D_move_goal,produce electricity: commercial solar panel,energy entering stage,0.2,0.8,80.0,0.0,FAILURE,representative 20% module efficiency
+D_move_goal,"produce motion: gasoline vehicle, upper end",energy entering stage,0.3,0.7,70.0,0.0,FAILURE,12-30% fuel-to-wheels range; upper end used
+D_move_goal,store: pumped hydro round trip,energy entering stage,0.8,0.19999999999999996,19.999999999999996,0.0,SUCCESS,reference round-trip value
+D_move_goal,store: lithium-ion round trip,energy entering stage,0.83,0.17000000000000004,17.000000000000004,0.0,SUCCESS,PNNL reference AC-to-AC value
+D_move_goal,"store: hydrogen round trip, low power",energy entering stage,0.351,0.649,64.9,0.0,SUCCESS,NREL measured case
+D_move_goal,"store: hydrogen round trip, full power",energy entering stage,0.283,0.7170000000000001,71.7,0.0,FAILURE,NREL measured case
+D_move_goal,transfer: electricity T&D,energy entering stage,0.95,0.050000000000000044,5.000000000000004,0.0,SUCCESS,about 5% T&D loss

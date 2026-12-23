@@ -1,0 +1,13 @@
+method,reactant_rest_energy_MeV,usable_energy_MeV,eta_percent,delta_percent,verdict,basis
+"Electron-positron annihilation, ideal complete gamma capture",1.0220,1.0220,100.0,0.0,SUCCESS,2 x 0.511 MeV photons; capture assumed complete
+"Proton-antiproton annihilation, non-neutrino share (upper estimate)",1876.5442,1008.1434,53.72340425531915,46.27659574468085,FAILURE,NASA-slide accounting: ~1010 of ~1880 MeV not lost to neutrinos
+"Proton-antiproton annihilation, gamma share (lower estimate)",1876.5442,806.9140,43.0,57.00000000000001,FAILURE,gamma rays ~43% of released energy
+"Extremal Kerr black-hole accretion, radiated (theoretical)",100.0000,42.2650,42.26497308103742,57.73502691896258,FAILURE,eta = 1 - 1/sqrt(3)
+"Schwarzschild black-hole accretion, radiated (theoretical)",100.0000,5.7191,5.719095841793664,94.28090415820634,FAILURE,eta = 1 - sqrt(8/9)
+"Iron-peak binding ceiling per free nucleon (bound, not a process)",938.9000,8.7950,0.9367344765150708,99.06326552348493,FAILURE,Ni-62 binding 8.795 MeV/nucleon over ~938.9 MeV/nucleon rest energy
+"Proton-proton chain, heat after pp-I neutrino loss",3755.1322,26.1439,0.6962177303227154,99.30378226967728,FAILURE,"26.732 MeV total, 2.2% lost to neutrinos (pp-I)"
+Deuterium-tritium fusion,4685.5560,17.6000,0.3756224455459423,99.62437755445406,FAILURE,"D+T -> He-4 + n, Q = 17.6 MeV"
+"Deuterium-deuterium fusion, branch average",3752.2483,3.6500,0.09727501321860797,99.9027249867814,FAILURE,"branches 3.27 and 4.03 MeV, average ~3.65 MeV"
+"Uranium-235 fission, heat in reactor",219881.5982,202.5000,0.09209501914687689,99.90790498085312,FAILURE,202.5 MeV heat; another 8.8 MeV escapes as antineutrinos
+"Uranium-235 fission, electricity at 33% thermal efficiency",219881.5982,66.8250,0.03039135631846937,99.96960864368152,FAILURE,"delivered-electricity layer, shown separately"
+Methane combustion CH4 + 2O2,0.080043 kg/mol x c^2,890.8 kJ/mol,1.2382702671471127e-08,99.9999999876173,FAILURE,890.8 kJ/mol over reactant mass 80.043 g/mol

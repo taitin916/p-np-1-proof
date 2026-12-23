@@ -1,0 +1,992 @@
+{
+  "ratios": [
+    0.01,
+    0.050000000000000044,
+    0.17000000000000004,
+    0.18999999999999995,
+    0.19999999999999996,
+    0.4372186444960827,
+    0.4375,
+    0.567174515235457,
+    0.649,
+    0.673273963420473,
+    0.6767,
+    0.7,
+    0.7170000000000001,
+    0.75,
+    0.8,
+    0.8292466361587323,
+    0.9375,
+    0.99,
+    0.9962437755445406,
+    0.999086345444833,
+    0.9999
+  ],
+  "thresholds": [
+    {
+      "delta_max": 0.01,
+      "delta_max_percent": 1.0,
+      "minimum_achieved_ratio": 0.99,
+      "alpha_min_hold_E_move_c": 0.99498743710662,
+      "mass_factor_at_boundary": 1.0101010101010102,
+      "passed": 6,
+      "failed": 20,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 0,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation"
+      ]
+    },
+    {
+      "delta_max": 0.050000000000000044,
+      "delta_max_percent": 5.000000000000004,
+      "minimum_achieved_ratio": 0.95,
+      "alpha_min_hold_E_move_c": 0.9746794344808963,
+      "mass_factor_at_boundary": 1.0526315789473684,
+      "passed": 7,
+      "failed": 19,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 1,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.17000000000000004,
+      "delta_max_percent": 17.000000000000004,
+      "minimum_achieved_ratio": 0.83,
+      "alpha_min_hold_E_move_c": 0.9110433579144299,
+      "mass_factor_at_boundary": 1.2048192771084338,
+      "passed": 8,
+      "failed": 18,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 4,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 2,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.18999999999999995,
+      "delta_max_percent": 18.999999999999993,
+      "minimum_achieved_ratio": 0.81,
+      "alpha_min_hold_E_move_c": 0.9,
+      "mass_factor_at_boundary": 1.2345679012345678,
+      "passed": 9,
+      "failed": 17,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 5,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 2,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.19999999999999996,
+      "delta_max_percent": 19.999999999999996,
+      "minimum_achieved_ratio": 0.8,
+      "alpha_min_hold_E_move_c": 0.8944271909999159,
+      "mass_factor_at_boundary": 1.25,
+      "passed": 10,
+      "failed": 16,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 5,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 1,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 3,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.4372186444960827,
+      "delta_max_percent": 43.72186444960827,
+      "minimum_achieved_ratio": 0.5627813555039173,
+      "alpha_min_hold_E_move_c": 0.7501875468867217,
+      "mass_factor_at_boundary": 1.776889,
+      "passed": 11,
+      "failed": 15,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 5,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 2,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 3,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.4375,
+      "delta_max_percent": 43.75,
+      "minimum_achieved_ratio": 0.5625,
+      "alpha_min_hold_E_move_c": 0.75,
+      "mass_factor_at_boundary": 1.7777777777777777,
+      "passed": 12,
+      "failed": 14,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 6,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 2,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 3,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.567174515235457,
+      "delta_max_percent": 56.717451523545705,
+      "minimum_achieved_ratio": 0.43282548476454297,
+      "alpha_min_hold_E_move_c": 0.6578947368421053,
+      "mass_factor_at_boundary": 2.3104,
+      "passed": 13,
+      "failed": 13,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 6,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 3,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.649,
+      "delta_max_percent": 64.9,
+      "minimum_achieved_ratio": 0.351,
+      "alpha_min_hold_E_move_c": 0.5924525297439449,
+      "mass_factor_at_boundary": 2.8490028490028494,
+      "passed": 14,
+      "failed": 12,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 6,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 4,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.673273963420473,
+      "delta_max_percent": 67.3273963420473,
+      "minimum_achieved_ratio": 0.32672603657952703,
+      "alpha_min_hold_E_move_c": 0.5715995421442595,
+      "mass_factor_at_boundary": 3.060668229777256,
+      "passed": 15,
+      "failed": 11,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 6,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 5,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.6767,
+      "delta_max_percent": 67.67,
+      "minimum_achieved_ratio": 0.32330000000000003,
+      "alpha_min_hold_E_move_c": 0.56859475903318,
+      "mass_factor_at_boundary": 3.0931023816888334,
+      "passed": 16,
+      "failed": 10,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 7,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 5,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.7,
+      "delta_max_percent": 70.0,
+      "minimum_achieved_ratio": 0.30000000000000004,
+      "alpha_min_hold_E_move_c": 0.5477225575051662,
+      "mass_factor_at_boundary": 3.333333333333333,
+      "passed": 17,
+      "failed": 9,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 7,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 6,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.7170000000000001,
+      "delta_max_percent": 71.7,
+      "minimum_achieved_ratio": 0.2829999999999999,
+      "alpha_min_hold_E_move_c": 0.5319774431308154,
+      "mass_factor_at_boundary": 3.5335689045936407,
+      "passed": 18,
+      "failed": 8,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 7,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 7,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.75,
+      "delta_max_percent": 75.0,
+      "minimum_achieved_ratio": 0.25,
+      "alpha_min_hold_E_move_c": 0.5,
+      "mass_factor_at_boundary": 4.0,
+      "passed": 19,
+      "failed": 7,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 8,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 7,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.8,
+      "delta_max_percent": 80.0,
+      "minimum_achieved_ratio": 0.19999999999999996,
+      "alpha_min_hold_E_move_c": 0.44721359549995787,
+      "mass_factor_at_boundary": 5.000000000000001,
+      "passed": 20,
+      "failed": 6,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 8,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 3,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.8292466361587323,
+      "delta_max_percent": 82.92466361587323,
+      "minimum_achieved_ratio": 0.1707533638412677,
+      "alpha_min_hold_E_move_c": 0.41322314049586784,
+      "mass_factor_at_boundary": 5.856399999999999,
+      "passed": 21,
+      "failed": 5,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 8,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.9375,
+      "delta_max_percent": 93.75,
+      "minimum_achieved_ratio": 0.0625,
+      "alpha_min_hold_E_move_c": 0.25,
+      "mass_factor_at_boundary": 16.0,
+      "passed": 22,
+      "failed": 4,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 9,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.250000",
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.99,
+      "delta_max_percent": 99.0,
+      "minimum_achieved_ratio": 0.010000000000000009,
+      "alpha_min_hold_E_move_c": 0.10000000000000005,
+      "mass_factor_at_boundary": 99.99999999999991,
+      "passed": 23,
+      "failed": 3,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 10,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 1,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.100000",
+        "A_hold_E_move_c: alpha=0.250000",
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.9962437755445406,
+      "delta_max_percent": 99.62437755445406,
+      "minimum_achieved_ratio": 0.0037562244554594226,
+      "alpha_min_hold_E_move_c": 0.061288044963593205,
+      "mass_factor_at_boundary": 266.22477220352647,
+      "passed": 24,
+      "failed": 2,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 10,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 2,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.100000",
+        "A_hold_E_move_c: alpha=0.250000",
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: D-T fusion",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.999086345444833,
+      "delta_max_percent": 99.9086345444833,
+      "minimum_achieved_ratio": 0.0009136545551670094,
+      "alpha_min_hold_E_move_c": 0.03022671922599291,
+      "mass_factor_at_boundary": 1094.505570343495,
+      "passed": 25,
+      "failed": 1,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 10,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 3,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.100000",
+        "A_hold_E_move_c: alpha=0.250000",
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: U-235 fission",
+        "C_hold_mass_extract_rest_energy: D-T fusion",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    },
+    {
+      "delta_max": 0.9999,
+      "delta_max_percent": 99.99,
+      "minimum_achieved_ratio": 9.999999999998899e-05,
+      "alpha_min_hold_E_move_c": 0.009999999999999449,
+      "mass_factor_at_boundary": 10000.0000000011,
+      "passed": 25,
+      "failed": 1,
+      "by_experiment": {
+        "A_hold_E_move_c": {
+          "passed": 10,
+          "cases": 10
+        },
+        "B_medium_speed_substitution": {
+          "passed": 4,
+          "cases": 4
+        },
+        "C_hold_mass_extract_rest_energy": {
+          "passed": 3,
+          "cases": 4
+        },
+        "D_move_goal": {
+          "passed": 8,
+          "cases": 8
+        }
+      },
+      "passed_cases": [
+        "A_hold_E_move_c: alpha=0.100000",
+        "A_hold_E_move_c: alpha=0.250000",
+        "A_hold_E_move_c: alpha=0.500000",
+        "A_hold_E_move_c: alpha=0.568595",
+        "A_hold_E_move_c: alpha=0.750000",
+        "A_hold_E_move_c: alpha=0.900000",
+        "A_hold_E_move_c: alpha=1.000000",
+        "A_hold_E_move_c: alpha=1.100000",
+        "A_hold_E_move_c: alpha=1.500000",
+        "A_hold_E_move_c: alpha=2.000000",
+        "B_medium_speed_substitution: air",
+        "B_medium_speed_substitution: water",
+        "B_medium_speed_substitution: crown glass",
+        "B_medium_speed_substitution: diamond",
+        "C_hold_mass_extract_rest_energy: U-235 fission",
+        "C_hold_mass_extract_rest_energy: D-T fusion",
+        "C_hold_mass_extract_rest_energy: electron-positron annihilation",
+        "D_move_goal: produce electricity: nuclear heat rate 10443 Btu/kWh",
+        "D_move_goal: produce electricity: commercial solar panel",
+        "D_move_goal: produce motion: gasoline vehicle, upper end",
+        "D_move_goal: store: pumped hydro round trip",
+        "D_move_goal: store: lithium-ion round trip",
+        "D_move_goal: store: hydrogen round trip, low power",
+        "D_move_goal: store: hydrogen round trip, full power",
+        "D_move_goal: transfer: electricity T&D"
+      ]
+    }
+  ],
+  "flip_points_in_range": [
+    0.050000000000000044,
+    0.17000000000000004,
+    0.18999999999999995,
+    0.19999999999999996,
+    0.4372186444960827,
+    0.4375,
+    0.567174515235457,
+    0.649,
+    0.673273963420473,
+    0.6767,
+    0.7,
+    0.7170000000000001,
+    0.75,
+    0.8,
+    0.8292466361587323,
+    0.9375,
+    0.99,
+    0.9962437755445406,
+    0.999086345444833
+  ]
+}

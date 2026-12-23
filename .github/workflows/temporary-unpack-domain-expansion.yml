@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Validate and unpack exactly 40 ZIP files
+      - name: Validate and unpack exactly 40 upload files
         shell: bash
         run: |
           set -euo pipefail
@@ -30,18 +30,18 @@ jobs:
               print('ZIP files:', len(names))
               for n in names:
                   print(n)
-              assert len(names) == 40, names
+              assert len(names) == 42, names
               upload = [n for n in names if n.startswith(prefix)]
               meta = [n for n in names if not n.startswith(prefix)]
               print('Upload files:', len(upload))
               print('Meta files:', meta)
-              assert len(upload) == 38, upload
+              assert len(upload) == 40, upload
               assert sorted(meta) == [root + 'README-DIFF.patch', root + 'UPLOAD-LIST.txt'], meta
               rel = [n[len(prefix):] for n in upload]
-              assert len(set(rel)) == 38
+              assert len(set(rel)) == 40
               assert 'README.md' in rel, rel
               assert 'MANIFEST.txt' in rel, rel
-              assert all(r.startswith('super-intelligence-domain-expansion-skill/') for r in rel if r not in ('README.md', 'MANIFEST.txt')), rel
+              assert all(r.startswith('domain-expansion-super-intelligence-skill/') for r in rel if r not in ('README.md', 'MANIFEST.txt')), rel
               print('--- UPLOAD-LIST.txt ---')
               print(z.read(root + 'UPLOAD-LIST.txt').decode('utf-8'))
               print('--- README-DIFF.patch ---')
@@ -90,7 +90,7 @@ jobs:
           echo "Added: $(git diff --cached --name-only --diff-filter=A | wc -l)"
           echo "Modified: $(git diff --cached --name-only --diff-filter=M | wc -l)"
           echo "Deleted: $(git diff --cached --name-only --diff-filter=D | wc -l)"
-          test "$(git diff --cached --name-only --diff-filter=A | wc -l)" -eq 36
+          test "$(git diff --cached --name-only --diff-filter=A | wc -l)" -eq 38
           test "$(git diff --cached --name-only --diff-filter=M | wc -l)" -eq 2
           test "$(git diff --cached --name-only --diff-filter=D | wc -l)" -eq 2
           git diff --cached --name-only --diff-filter=M | grep -Fx README.md

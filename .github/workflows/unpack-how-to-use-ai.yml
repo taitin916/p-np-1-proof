@@ -1,0 +1,31 @@
+name: Temporary unpack How to Use AI
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack verify and commit
+        run: |
+          set -euo pipefail
+          ZIP=how-to-use-ai-repo-20261223.zip
+          echo "ZIP contents:"
+          unzip -Z1 "$ZIP"
+          COUNT=$(unzip -Z1 "$ZIP" | grep -vc '/$' || true)
+          echo "File count: $COUNT"
+          test "$COUNT" -eq 11
+          unzip -o "$ZIP"
+          rm "$ZIP" .github/workflows/unpack-how-to-use-ai.yml
+          echo "Homepage items 24-26:"
+          grep -E '^(24|25|26)\.' README.md || true
+          grep -E '^25\..*how-to-use-ai' README.md
+          grep -E '^26\..*try-it-once' README.md
+          git config user.name "TaiTin"
+          git config user.email "taitin916@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git commit -m "How to use AI with deficiency equation"
+          git push

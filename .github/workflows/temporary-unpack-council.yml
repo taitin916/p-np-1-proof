@@ -37,7 +37,7 @@ jobs:
                       sys.exit(f'Protected path in ZIP: {name}')
                   if mode & 0o170000 == 0o120000:
                       sys.exit(f'Symlink in ZIP: {name}')
-                  if name != 'README.md' and pathlib.Path(name).exists():
+                  if name not in ('README.md', 'MANIFEST.txt') and pathlib.Path(name).exists():
                       sys.exit(f'Would overwrite existing file: {name}')
               for info, name in zip(infos, names):
                   dest = pathlib.Path(name)
@@ -65,10 +65,9 @@ jobs:
           git add -A
           git status --short
           git diff --cached --stat
-          test "$(git diff --cached --diff-filter=A --name-only | wc -l)" -eq 10
-          test "$(git diff --cached --diff-filter=M --name-only | wc -l)" -eq 1
-          test "$(git diff --cached --diff-filter=M --name-only)" = 'README.md'
+          test "$(git diff --cached --diff-filter=A --name-only | wc -l)" -eq 9
+          test "$(git diff --cached --diff-filter=M --name-only | wc -l)" -eq 2
           test "$(git diff --cached --diff-filter=D --name-only | wc -l)" -eq 2
-          git diff --cached -- README.md
+          git diff --cached -- README.md MANIFEST.txt
           git commit -m 'Add Council of humans truth registry'
           git push

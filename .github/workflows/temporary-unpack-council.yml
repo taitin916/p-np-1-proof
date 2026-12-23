@@ -54,7 +54,7 @@ jobs:
           print('ITEM28:', item28)
           if not item27 or 'council-of-humans-truth-registry' not in item27[0]:
               sys.exit('Reading map item 27 council verification failed')
-          if not item28 or 'try-it-once' not in item28[0] or 'closing special page' not in item28[0]:
+          if not item28 or 'try-it-once' not in item28[0] or 'closing page' not in item28[0]:
               sys.exit('Reading map closing item 28 verification failed')
           page = pathlib.Path('council-of-humans-truth-registry/README.md')
           if not page.exists() or 'council of humans' not in page.read_text(encoding='utf-8', errors='ignore').lower():

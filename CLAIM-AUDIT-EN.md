@@ -1,5 +1,7 @@
 # Claim Audit — Two Theses (2026-12-22)
 
+Audit scope, stated explicitly: the two theses 01 and 02 as edited on 2026-12-22; δ = 17/54 does not cover papers added after them, including `human-proof/`, and widening this scope is Tai's decision.
+
 Scope: `01-proof-thesis/PROOF-EN.md` / `PROOF-AR.md` and
 `02-deficiency-thesis/SPEC-EN.md` / `SPEC-AR.md`, as edited on 2026-12-22.
 The Arabic editions carry the same claims; each distinct claim is counted

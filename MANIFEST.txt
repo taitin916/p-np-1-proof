@@ -378,7 +378,7 @@ ebafbf7ebee512ed13046433a9813a5556706bd2c05fa8e244c0e9a9bea32924  ./knowledge-an
 5226880fcb8835c178726b4007989da84adec247221c2ab5b33e24bf922e50d0  ./knowledge-transfer/MANIFEST-SHA256.txt
 756f112b08dbe46b42a85b16aeae557af1777d23847cd38ddb4972f18d34f29d  ./knowledge-transfer/README.md
 456b20bb8a77fa035156f593a283571e82ffd1013ca49305a3637c62fcf34bb1  ./measuring-inequality/MEASURING-INEQUALITY-EN.md
-d6dd0aff269ce5f5fdf9fcd39880acdcd443bee39e35e5ec7d849bd84f043c7c  ./question-for-the-human/README.md
+6a64995450854c95b83082f17592ee403fd94e812c142d7a032f989efc8ee184  ./question-for-the-human/README.md
 44597b3b0b9dfd34b8402cf6dee3d1c53fe039b2e0314226f8caf8bd72c9cdef  ./rejected-correct-key/THE-REJECTED-CORRECT-KEY-EN.md
 6b620d72d910258171ec530926f2855abdbb140dd81553220cf702f313aff9a8  ./security-nonexistent-company/README.md
 193e2ecf132ca876431958b94edbad8eb585640c1c331fc2a71792738027ddbb  ./security-nonexistent-company/RESERVATIONS-AR.md

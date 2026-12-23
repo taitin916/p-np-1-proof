@@ -1,0 +1,157 @@
+delta_max,experiment,case,achieved_ratio,delta_signed,verdict
+0.0001,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.0001,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.0001,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.0001,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.0001,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.0001,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.0001,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.0001,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.0001,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.0001,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.0001,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,FAIL
+0.0001,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.0001,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.0001,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.0001,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.0001,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.0001,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.0001,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.0001,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.0001,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.0001,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.0001,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.0001,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.0001,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.0001,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.0001,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL
+0.0005,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.0005,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.0005,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.0005,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.0005,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.0005,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.0005,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.0005,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.0005,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.0005,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.0005,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,FAIL
+0.0005,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.0005,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.0005,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.0005,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.0005,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.0005,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.0005,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.0005,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.0005,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.0005,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.0005,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.0005,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.0005,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.0005,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.0005,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.0005997301079593287,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.0005997301079593287,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.0005997301079593287,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.0005997301079593287,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.0005997301079593287,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,PASS
+0.0005997301079593287,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.0005997301079593287,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.0005997301079593287,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.0005997301079593287,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.0005997301079593287,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.0005997301079593287,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.0005997301079593287,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.0005997301079593287,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.0005997301079593287,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.0005997301079593287,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.0005997301079593287,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.0005997301079593287,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.0005997301079593287,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.0005997301079593287,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.0005997301079593287,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL
+0.001,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.001,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.001,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.001,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.001,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.001,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.001,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.001,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.001,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.001,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.001,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,PASS
+0.001,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.001,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.001,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.001,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.001,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.001,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.001,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.001,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.001,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.001,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.001,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.001,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.001,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.001,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.001,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL
+0.005,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.005,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.005,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.005,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.005,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.005,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.005,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.005,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.005,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.005,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.005,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,PASS
+0.005,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.005,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.005,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.005,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.005,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.005,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.005,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.005,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.005,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.005,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.005,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.005,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.005,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.005,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.005,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL
+0.01,A_hold_E_move_c,alpha=0.100000,0.010000000000000002,0.99,FAIL
+0.01,A_hold_E_move_c,alpha=0.250000,0.0625,0.9375,FAIL
+0.01,A_hold_E_move_c,alpha=0.500000,0.25,0.75,FAIL
+0.01,A_hold_E_move_c,alpha=0.568595,0.32330000000000003,0.6767,FAIL
+0.01,A_hold_E_move_c,alpha=0.750000,0.5625,0.4375,FAIL
+0.01,A_hold_E_move_c,alpha=0.900000,0.81,0.18999999999999995,FAIL
+0.01,A_hold_E_move_c,alpha=1.000000,1.0,0.0,PASS
+0.01,A_hold_E_move_c,alpha=1.100000,1.2100000000000002,-0.2100000000000002,PASS
+0.01,A_hold_E_move_c,alpha=1.500000,2.25,-1.25,PASS
+0.01,A_hold_E_move_c,alpha=2.000000,4.0,-3.0,PASS
+0.01,B_medium_speed_substitution,air,0.9994002698920407,0.0005997301079593287,PASS
+0.01,B_medium_speed_substitution,water,0.5627813555039173,0.4372186444960827,FAIL
+0.01,B_medium_speed_substitution,crown glass,0.4328254847645429,0.567174515235457,FAIL
+0.01,B_medium_speed_substitution,diamond,0.17075336384126769,0.8292466361587323,FAIL
+0.01,C_hold_mass_extract_rest_energy,TNT chemical energy,4.6553278345283394e-11,0.9999999999534467,FAIL
+0.01,C_hold_mass_extract_rest_energy,U-235 fission,0.0009136545551670053,0.999086345444833,FAIL
+0.01,C_hold_mass_extract_rest_energy,D-T fusion,0.003756224455459423,0.9962437755445406,FAIL
+0.01,C_hold_mass_extract_rest_energy,electron-positron annihilation,1.0,0.0,PASS
+0.01,D_move_goal,produce electricity: nuclear heat rate 10443 Btu/kWh,0.326726036579527,0.673273963420473,FAIL
+0.01,D_move_goal,produce electricity: commercial solar panel,0.2,0.8,FAIL
+0.01,D_move_goal,"produce motion: gasoline vehicle, upper end",0.3,0.7,FAIL
+0.01,D_move_goal,store: pumped hydro round trip,0.8,0.19999999999999996,FAIL
+0.01,D_move_goal,store: lithium-ion round trip,0.83,0.17000000000000004,FAIL
+0.01,D_move_goal,"store: hydrogen round trip, low power",0.351,0.649,FAIL
+0.01,D_move_goal,"store: hydrogen round trip, full power",0.283,0.7170000000000001,FAIL
+0.01,D_move_goal,transfer: electricity T&D,0.95,0.050000000000000044,FAIL

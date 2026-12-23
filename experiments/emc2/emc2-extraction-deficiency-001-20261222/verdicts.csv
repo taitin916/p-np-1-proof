@@ -1,0 +1,13 @@
+method,canonical,eta_percent,delta_percent,verdict,margin_percentage_points
+"Electron-positron annihilation, ideal complete gamma capture",True,100.0,0.0,SUCCESS,-1.0
+"Proton-antiproton annihilation, non-neutrino share (upper estimate)",True,53.72340425531915,46.27659574468085,FAILURE,45.27659574468085
+"Proton-antiproton annihilation, gamma share (lower estimate)",False,43.0,57.00000000000001,FAILURE,56.00000000000001
+"Extremal Kerr black-hole accretion, radiated (theoretical)",True,42.26497308103742,57.73502691896258,FAILURE,56.73502691896258
+"Schwarzschild black-hole accretion, radiated (theoretical)",True,5.719095841793664,94.28090415820634,FAILURE,93.28090415820634
+"Iron-peak binding ceiling per free nucleon (bound, not a process)",True,0.9367344765150708,99.06326552348493,FAILURE,98.06326552348493
+"Proton-proton chain, heat after pp-I neutrino loss",True,0.6962177303227154,99.30378226967728,FAILURE,98.30378226967728
+Deuterium-tritium fusion,True,0.3756224455459423,99.62437755445406,FAILURE,98.62437755445406
+"Deuterium-deuterium fusion, branch average",True,0.09727501321860797,99.9027249867814,FAILURE,98.9027249867814
+"Uranium-235 fission, heat in reactor",True,0.09209501914687689,99.90790498085312,FAILURE,98.90790498085312
+"Uranium-235 fission, electricity at 33% thermal efficiency",False,0.03039135631846937,99.96960864368152,FAILURE,98.96960864368152
+Methane combustion CH4 + 2O2,True,1.2382702671471127e-08,99.9999999876173,FAILURE,98.9999999876173

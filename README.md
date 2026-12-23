@@ -62,7 +62,7 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 
 0. [`complete-thesis/`](complete-thesis/) — **P = NP = 1 in the Real World: the complete thesis** in one text: the question, the proof, rounding and freedom, the deficiency equation, the closed sphere, the human in the loop, and the request to the human ([English](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-EN.pdf); [Arabic](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.md), [PDF](complete-thesis/P-NP-1-THE-COMPLETE-THESIS-AR.pdf)).
 1. [`IDEA-EN.md`](IDEA-EN.md) / [`IDEA-AR.md`](IDEA-AR.md) — **the idea, in the author's words:** the question, where the idea came from, the problems it answers, the proof, the deficiency equation, the human as processor, and the request to humans.
-2. [`06-p-np/`](06-p-np/) — **the P–NP package:** [`P-NP-EN.md`](06-p-np/P-NP-EN.md) ([PDF](06-p-np/P-NP-EN.pdf)) and the mathematical formulation [`DEFICIENCY-EQUATION-PROOF-EN.md`](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.md) ([PDF](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.pdf)).
+2. [`06-p-np/`](06-p-np/) — **the P–NP package, revised edition:** what this thesis is and what it is not, its problems (déjà vu, the ship, the library/archive, decryption between two systems), the human question measured by the equation, and the study of deficiency ratios: [`P-NP-EN.md`](06-p-np/P-NP-EN.md) ([PDF](06-p-np/P-NP-EN.pdf)) and the mathematical formulation [`DEFICIENCY-EQUATION-PROOF-EN.md`](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.md) ([PDF](06-p-np/DEFICIENCY-EQUATION-PROOF-EN.pdf)).
 3. [`01-proof-thesis/`](01-proof-thesis/) — the proof thesis: the two handwritten pages, the deep abstract explanation, and the equation for building a P = NP = 1 system with inclination, goal, and archive. The thesis is a discovery, not an invention or a new proof from nothing.
 4. [`02-deficiency-thesis/`](02-deficiency-thesis/) — the deficiency thesis: an application and example of P = NP equality, the criterion for measuring and tuning results toward a goal and a deficiency ratio, with runnable scripts.
 
@@ -72,9 +72,12 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 6. [`closed-sphere/`](closed-sphere/) — **The Closed Sphere and Its Colour-Blindness:** every built system is a small sphere closed by its own deficiency; why the human stands outside the equation ([English](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-EN.md), [PDF](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-EN.pdf); [Arabic](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-AR.md), [PDF](closed-sphere/THE-CLOSED-SPHERE-AND-ITS-COLOUR-BLINDNESS-AR.pdf)).
 7. [`04-human-processor/`](04-human-processor/) — **When the Human Is the Processor:** the human is the processor, the analyser, and the passer of the data, and the system that contains him is two-stage.
 8. [`05-one-additional-factor/`](05-one-additional-factor/) — **Adding One Additional Factor to the Equation:** confirmation, human decision as the confirmation stage, the decision archive, and the two-step key.
-9. [`closed-loop/`](closed-loop/) — **The Closed Loop: much time = 1s:** encryption between humans before encryption between systems ([Arabic](closed-loop/CLOSED-LOOP-AR.md), [PDF](closed-loop/CLOSED-LOOP-AR.pdf)).
+9. [`closed-loop/`](closed-loop/) — **The Closed Loop: much time = 1s:** encryption between humans before encryption between systems ([English](closed-loop/CLOSED-LOOP-EN.md), [PDF](closed-loop/CLOSED-LOOP-EN.pdf); [Arabic](closed-loop/CLOSED-LOOP-AR.md), [PDF](closed-loop/CLOSED-LOOP-AR.pdf)).
+12. [`human-proof/`](human-proof/) — **The Human: A Proof that P = NP** ([Markdown](human-proof/HUMAN-PROOF-P-NP-EN.md), [PDF](human-proof/HUMAN-PROOF-P-NP-EN.pdf)).
+13. [`deja-vu/`](deja-vu/) — **Déjà Vu: When Imagination and Reality Meet in a Moment** ([English](deja-vu/DEJA-VU-EN.md); reservations and critique in Arabic: [RESERVATIONS-AR.md](deja-vu/RESERVATIONS-AR.md), [CRITIQUE-AR.md](deja-vu/CRITIQUE-AR.md)).
 10. [`directed-guessing/`](directed-guessing/) — **The Equation for Directed Guessing** ([Markdown](directed-guessing/DIRECTED-GUESSING-EN.md), [PDF](directed-guessing/DIRECTED-GUESSING-EN.pdf)).
 11. [`knowledge-transfer/`](knowledge-transfer/) — **Knowledge Between Receivers:** V₁ − V₀ = G − H, measured at the receiver ([Markdown](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.md), [PDF](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.pdf)).
+14. [`measuring-inequality/`](measuring-inequality/) — **To Believe the Equality, Measure the Inequality:** why the deficiency equation needs the cases where inequality appears, measured in the Collatz, P-versus-NP, and Hodge sessions ([Markdown](measuring-inequality/MEASURING-INEQUALITY-EN.md)).
 
 ### The whole idea in one context
 
@@ -82,13 +85,19 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 
 ### Stories
 
-- [`Human-Decision-EN.md`](Human-Decision-EN.md) — Human Decision and the Additional Factor.
+- [`Human-Decision-EN.md`](Human-Decision-EN.md) / [`Human-Decision-AR.md`](Human-Decision-AR.md) — Human Decision and the Additional Factor, in English and in the Arabic original.
 
 ### Experiments, audit, and checksums
 
-Each thesis keeps its experiments and scripts in its own `experiments/` and `scripts/` folders. [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) is the first session of the equation on an open problem in mathematics, with its page of methods to try and methods we do not recommend ([English](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-EN.md), [Arabic](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-AR.md)).
+Each thesis keeps its experiments and scripts in its own `experiments/` and `scripts/` folders. The declared sessions of the equation are in [`experiments/`](experiments/), each with its frozen declaration, its results, and its page of methods to try and methods we do not recommend:
 
-The claim audit is [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) / [`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md); package checksums are in [`MANIFEST.txt`](MANIFEST.txt). Shorter front pages: [`README-EN.md`](README-EN.md), [`README-AR.md`](README-AR.md).
+- [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) — the first session of the equation on an open problem in mathematics ([try and avoid, English](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-EN.md), [Arabic](experiments/collatz-deficiency-20261222/TRY-AND-AVOID-AR.md)).
+- [`experiments/p-vs-np-deficiency-20261222/`](experiments/p-vs-np-deficiency-20261222/) — P≠NP inside deficiency theory: as factors are added one by one, does δ reach zero or stay above a floor? ([session](experiments/p-vs-np-deficiency-20261222/SESSION-EN.md), [report in Arabic](experiments/p-vs-np-deficiency-20261222/REPORT-AR.md), [try and avoid, English](experiments/p-vs-np-deficiency-20261222/TRY-AND-AVOID-EN.md), [Arabic](experiments/p-vs-np-deficiency-20261222/TRY-AND-AVOID-AR.md)).
+- [`experiments/serve-70b-deficiency-20261222/`](experiments/serve-70b-deficiency-20261222/) — serving a 70B model to 10,000 users at once, measured by the equation ([session](experiments/serve-70b-deficiency-20261222/SESSION.md), [report in Arabic](experiments/serve-70b-deficiency-20261222/REPORT-AR.md)).
+- [`experiments/emc2/`](experiments/emc2/) — nineteen sessions on E = mc²: extraction, measurement, moving factors, deficiency ranges and ratios, and the denominator π.
+- [`experiments/hodge-deficiency-20261223/`](experiments/hodge-deficiency-20261223/) — Hodge classes measured by the equation: where the known archive reaches, where it stops, and what the denominator does to the reading ([session](experiments/hodge-deficiency-20261223/SESSION-EN.md), [report in Arabic](experiments/hodge-deficiency-20261223/REPORT-AR.md), [try and avoid, English](experiments/hodge-deficiency-20261223/TRY-AND-AVOID-EN.md), [Arabic](experiments/hodge-deficiency-20261223/TRY-AND-AVOID-AR.md)).
+
+The claim audit is [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) / [`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md); package checksums are in [`MANIFEST.txt`](MANIFEST.txt); the work is shared humanity knowledge in the public domain, see [`LICENSE.md`](LICENSE.md). Shorter front pages: [`README-EN.md`](README-EN.md), [`README-AR.md`](README-AR.md).
 
 ## My request of humans
 

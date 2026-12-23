@@ -1,0 +1,13 @@
+delta_max_pct,passes_primary,n_primary,passing,kappa_lo,kappa_hi
+1.0,3,6,A3-modern-archive;B1-Rainville-S;B2-Rainville-Si,0.9900990099009901,1.0101010101010102
+2.0,3,6,A3-modern-archive;B1-Rainville-S;B2-Rainville-Si,0.9803921568627451,1.0204081632653061
+2.5180589130232502,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si,0.975437899042162,1.025831029675297
+5.0,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si,0.9523809523809523,1.0526315789473684
+10.0,4,6,A2-Bainbridge-archive;A3-modern-archive;B1-Rainville-S;B2-Rainville-Si,0.9090909090909091,1.1111111111111112
+12.733048046089534,5,6,A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.8870513281883076,1.145909164477458
+16.59878373669767,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.8576418792310827,1.199023281438659
+25.0,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.8,1.3333333333333333
+50.0,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.6666666666666666,2.0
+90.0,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.5263157894736842,10.000000000000002
+99.0,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.5025125628140703,99.99999999999991
+99.99,6,6,A1-1932-archive;A2-Bainbridge-archive;A3-modern-archive;A4-mismatched-archive;B1-Rainville-S;B2-Rainville-Si,0.5000250012500626,9999.99999999

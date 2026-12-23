@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "delta_max": 0.6767,
+    "delta_max_percent": 67.67,
+    "minimum_achieved_ratio": 0.32330000000000003,
+    "alpha_min_for_c_scaling": 0.56859475903318,
+    "max_mass_factor_at_boundary": 3.0931023816888334,
+    "rest_energy_1kg_J": 89875517873681764,
+    "cases": 26,
+    "successes": 16,
+    "failures": 10,
+    "by_experiment": {
+      "A_hold_E_move_c": {
+        "cases": 10,
+        "successes": 7,
+        "failures": 3
+      },
+      "B_medium_speed_substitution": {
+        "cases": 4,
+        "successes": 3,
+        "failures": 1
+      },
+      "C_hold_mass_extract_rest_energy": {
+        "cases": 4,
+        "successes": 1,
+        "failures": 3
+      },
+      "D_move_goal": {
+        "cases": 8,
+        "successes": 5,
+        "failures": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.100000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.010000000000000002,
+      "delta": 0.99,
+      "delta_percent": 99.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "mass needed for same E = 100.000000 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.250000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.0625,
+      "delta": 0.9375,
+      "delta_percent": 93.75,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "mass needed for same E = 16.000000 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.500000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.25,
+      "delta": 0.75,
+      "delta_percent": 75.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "mass needed for same E = 4.000000 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.568595",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.32330000000000003,
+      "delta": 0.6767,
+      "delta_percent": 67.67,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 3.093102 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.750000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.5625,
+      "delta": 0.4375,
+      "delta_percent": 43.75,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 1.777778 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=0.900000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 0.81,
+      "delta": 0.18999999999999995,
+      "delta_percent": 18.999999999999993,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 1.234568 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=1.000000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 1.0,
+      "delta": 0.0,
+      "delta_percent": 0.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 1.000000 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=1.100000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 1.2100000000000002,
+      "delta": 0.0,
+      "delta_percent": 0.0,
+      "excess_ratio": 0.2100000000000002,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 0.826446 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=1.500000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 2.25,
+      "delta": 0.0,
+      "delta_percent": 0.0,
+      "excess_ratio": 1.25,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 0.444444 kg"
+    },
+    {
+      "experiment": "A_hold_E_move_c",
+      "case": "alpha=2.000000",
+      "reference": "E_ref = (1 kg) c^2",
+      "achieved_ratio": 4.0,
+      "delta": 0.0,
+      "delta_percent": 0.0,
+      "excess_ratio": 3.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "mass needed for same E = 0.250000 kg"
+    },
+    {
+      "experiment": "B_medium_speed_substitution",
+      "case": "air",
+      "reference": "electron rest energy 510.99895069 keV",
+      "achieved_ratio": 0.9994002698920407,
+      "delta": 0.0005997301079593287,
+      "delta_percent": 0.05997301079593287,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "n=1.0003; predicted photon 510.692 keV; observed line ~511 keV"
+    },
+    {
+      "experiment": "B_medium_speed_substitution",
+      "case": "water",
+      "reference": "electron rest energy 510.99895069 keV",
+      "achieved_ratio": 0.5627813555039173,
+      "delta": 0.4372186444960827,
+      "delta_percent": 43.72186444960827,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "n=1.333; predicted photon 287.581 keV; observed line ~511 keV"
+    },
+    {
+      "experiment": "B_medium_speed_substitution",
+      "case": "crown glass",
+      "reference": "electron rest energy 510.99895069 keV",
+      "achieved_ratio": 0.4328254847645429,
+      "delta": 0.567174515235457,
+      "delta_percent": 56.717451523545705,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "n=1.52; predicted photon 221.173 keV; observed line ~511 keV"
+    },
+    {
+      "experiment": "B_medium_speed_substitution",
+      "case": "diamond",
+      "reference": "electron rest energy 510.99895069 keV",
+      "achieved_ratio": 0.17075336384126769,
+      "delta": 0.8292466361587323,
+      "delta_percent": 82.92466361587323,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "n=2.42; predicted photon 87.255 keV; observed line ~511 keV"
+    },
+    {
+      "experiment": "C_hold_mass_extract_rest_energy",
+      "case": "TNT chemical energy",
+      "reference": "1 kg c^2",
+      "achieved_ratio": 4.6553278345283394e-11,
+      "delta": 0.9999999999534467,
+      "delta_percent": 99.99999999534467,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "4.184 MJ/kg"
+    },
+    {
+      "experiment": "C_hold_mass_extract_rest_energy",
+      "case": "U-235 fission",
+      "reference": "235 u c^2",
+      "achieved_ratio": 0.0009136545551670053,
+      "delta": 0.999086345444833,
+      "delta_percent": 99.9086345444833,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "about 200 MeV per fission"
+    },
+    {
+      "experiment": "C_hold_mass_extract_rest_energy",
+      "case": "D-T fusion",
+      "reference": "5.030151 u c^2",
+      "achieved_ratio": 0.003756224455459423,
+      "delta": 0.9962437755445406,
+      "delta_percent": 99.62437755445406,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "17.6 MeV per reaction"
+    },
+    {
+      "experiment": "C_hold_mass_extract_rest_energy",
+      "case": "electron-positron annihilation",
+      "reference": "pair rest energy",
+      "achieved_ratio": 1.0,
+      "delta": 0.0,
+      "delta_percent": 0.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "ideal at-rest pair, two 511 keV photons"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "produce electricity: nuclear heat rate 10443 Btu/kWh",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.326726036579527,
+      "delta": 0.673273963420473,
+      "delta_percent": 67.3273963420473,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "EIA heat-rate example/table value"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "produce electricity: commercial solar panel",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.2,
+      "delta": 0.8,
+      "delta_percent": 80.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "representative 20% module efficiency"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "produce motion: gasoline vehicle, upper end",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.3,
+      "delta": 0.7,
+      "delta_percent": 70.0,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "12-30% fuel-to-wheels range; upper end used"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "store: pumped hydro round trip",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.8,
+      "delta": 0.19999999999999996,
+      "delta_percent": 19.999999999999996,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "reference round-trip value"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "store: lithium-ion round trip",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.83,
+      "delta": 0.17000000000000004,
+      "delta_percent": 17.000000000000004,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "PNNL reference AC-to-AC value"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "store: hydrogen round trip, low power",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.351,
+      "delta": 0.649,
+      "delta_percent": 64.9,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "NREL measured case"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "store: hydrogen round trip, full power",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.283,
+      "delta": 0.7170000000000001,
+      "delta_percent": 71.7,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "FAILURE",
+      "note": "NREL measured case"
+    },
+    {
+      "experiment": "D_move_goal",
+      "case": "transfer: electricity T&D",
+      "reference": "energy entering stage",
+      "achieved_ratio": 0.95,
+      "delta": 0.050000000000000044,
+      "delta_percent": 5.000000000000004,
+      "excess_ratio": 0.0,
+      "verdict_at_67_67_percent": "SUCCESS",
+      "note": "about 5% T&D loss"
+    }
+  ]
+}

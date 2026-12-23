@@ -1,0 +1,213 @@
+{
+  "range": [
+    -0.025,
+    0.058
+  ],
+  "rows": [
+    {
+      "case": "A1-1932-archive",
+      "s": -0.1659878373669767,
+      "d_signed": 0.1659878373669767,
+      "delta": 0.1659878373669767,
+      "in_band_d": false,
+      "in_band_s": false,
+      "kappa": 1.1990232814386588,
+      "margin_to_nearest_edge_d": -0.1079878373669767
+    },
+    {
+      "case": "A2-Bainbridge-archive",
+      "s": -0.0251805891302325,
+      "d_signed": 0.0251805891302325,
+      "delta": 0.0251805891302325,
+      "in_band_d": true,
+      "in_band_s": false,
+      "kappa": 1.025831029675297,
+      "margin_to_nearest_edge_d": 0.0328194108697675
+    },
+    {
+      "case": "A3-modern-archive",
+      "s": 0.008502701782634743,
+      "d_signed": -0.008502701782634743,
+      "delta": 0.008502701782634743,
+      "in_band_d": true,
+      "in_band_s": true,
+      "kappa": 0.9915689846268083,
+      "margin_to_nearest_edge_d": 0.016497298217365258
+    },
+    {
+      "case": "A4-mismatched-archive",
+      "s": 0.12733048046089535,
+      "d_signed": -0.12733048046089535,
+      "delta": 0.12733048046089535,
+      "in_band_d": false,
+      "in_band_s": false,
+      "kappa": 0.8870513281883075,
+      "margin_to_nearest_edge_d": -0.10233048046089535
+    },
+    {
+      "case": "B1-Rainville-S",
+      "s": -2.1e-07,
+      "d_signed": 2.1e-07,
+      "delta": 2.1e-07,
+      "in_band_d": true,
+      "in_band_s": true,
+      "kappa": 1.000000210000044,
+      "margin_to_nearest_edge_d": 0.025000210000000002
+    },
+    {
+      "case": "B2-Rainville-Si",
+      "s": 9.7e-07,
+      "d_signed": -9.7e-07,
+      "delta": 9.7e-07,
+      "in_band_d": true,
+      "in_band_s": true,
+      "kappa": 0.9999990300009408,
+      "margin_to_nearest_edge_d": 0.024999030000000002
+    },
+    {
+      "case": "B3-Rainville-combined",
+      "s": 1.4e-07,
+      "d_signed": -1.4e-07,
+      "delta": 1.4e-07,
+      "in_band_d": true,
+      "in_band_s": true,
+      "kappa": 0.9999998600000196,
+      "margin_to_nearest_edge_d": 0.024999860000000002
+    }
+  ],
+  "sweep": [
+    {
+      "delta_max": -0.025,
+      "passes_primary": 0,
+      "n_primary": 6,
+      "passing": []
+    },
+    {
+      "delta_max": -0.01,
+      "passes_primary": 0,
+      "n_primary": 6,
+      "passing": []
+    },
+    {
+      "delta_max": 0.0,
+      "passes_primary": 0,
+      "n_primary": 6,
+      "passing": []
+    },
+    {
+      "delta_max": 1.4e-07,
+      "passes_primary": 0,
+      "n_primary": 6,
+      "passing": []
+    },
+    {
+      "delta_max": 2.1e-07,
+      "passes_primary": 1,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S"
+      ]
+    },
+    {
+      "delta_max": 9.7e-07,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.001,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.008502701782634743,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.01,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.025,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.0251805891302325,
+      "passes_primary": 4,
+      "n_primary": 6,
+      "passing": [
+        "A2-Bainbridge-archive",
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.04,
+      "passes_primary": 4,
+      "n_primary": 6,
+      "passing": [
+        "A2-Bainbridge-archive",
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.058,
+      "passes_primary": 4,
+      "n_primary": 6,
+      "passing": [
+        "A2-Bainbridge-archive",
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    },
+    {
+      "delta_max": 0.06767,
+      "passes_primary": 4,
+      "n_primary": 6,
+      "passing": [
+        "A2-Bainbridge-archive",
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ]
+    }
+  ],
+  "kappa_band_if_d_in_range": [
+    0.9756097560975611,
+    1.0615711252653928
+  ],
+  "kappa_band_if_s_in_range": [
+    0.9451795841209829,
+    1.0256410256410258
+  ],
+  "a2_distance_outside_s_band": 0.00018058913023250023
+}

@@ -1,0 +1,230 @@
+{
+  "0.025": {
+    "delta_max": 0.025,
+    "passes_primary": 3,
+    "n_primary": 6,
+    "passes_all_rows": 4,
+    "n_rows": 7,
+    "kappa_band": [
+      0.9756097560975611,
+      1.0256410256410258
+    ],
+    "rows": [
+      {
+        "case": "A1-1932-archive",
+        "s": -0.1659878373669767,
+        "d_signed": 0.1659878373669767,
+        "delta": 0.1659878373669767,
+        "kappa": 1.1990232814386588,
+        "verdict": "FAIL",
+        "margin": -0.1409878373669767
+      },
+      {
+        "case": "A2-Bainbridge-archive",
+        "s": -0.0251805891302325,
+        "d_signed": 0.0251805891302325,
+        "delta": 0.0251805891302325,
+        "kappa": 1.025831029675297,
+        "verdict": "FAIL",
+        "margin": -0.00018058913023250023
+      },
+      {
+        "case": "A3-modern-archive",
+        "s": 0.008502701782634743,
+        "d_signed": -0.008502701782634743,
+        "delta": 0.008502701782634743,
+        "kappa": 0.9915689846268083,
+        "verdict": "PASS",
+        "margin": 0.016497298217365258
+      },
+      {
+        "case": "A4-mismatched-archive",
+        "s": 0.12733048046089535,
+        "d_signed": -0.12733048046089535,
+        "delta": 0.12733048046089535,
+        "kappa": 0.8870513281883075,
+        "verdict": "FAIL",
+        "margin": -0.10233048046089535
+      },
+      {
+        "case": "B1-Rainville-S",
+        "s": -2.1e-07,
+        "d_signed": 2.1e-07,
+        "delta": 2.1e-07,
+        "kappa": 1.000000210000044,
+        "verdict": "PASS",
+        "margin": 0.02499979
+      },
+      {
+        "case": "B2-Rainville-Si",
+        "s": 9.7e-07,
+        "d_signed": -9.7e-07,
+        "delta": 9.7e-07,
+        "kappa": 0.9999990300009408,
+        "verdict": "PASS",
+        "margin": 0.024999030000000002
+      },
+      {
+        "case": "B3-Rainville-combined",
+        "s": 1.4e-07,
+        "d_signed": -1.4e-07,
+        "delta": 1.4e-07,
+        "kappa": 0.9999998600000196,
+        "verdict": "PASS",
+        "margin": 0.024999860000000002
+      }
+    ]
+  },
+  "0.058": {
+    "delta_max": 0.058,
+    "passes_primary": 4,
+    "n_primary": 6,
+    "passes_all_rows": 5,
+    "n_rows": 7,
+    "kappa_band": [
+      0.9451795841209829,
+      1.0615711252653928
+    ],
+    "rows": [
+      {
+        "case": "A1-1932-archive",
+        "s": -0.1659878373669767,
+        "d_signed": 0.1659878373669767,
+        "delta": 0.1659878373669767,
+        "kappa": 1.1990232814386588,
+        "verdict": "FAIL",
+        "margin": -0.1079878373669767
+      },
+      {
+        "case": "A2-Bainbridge-archive",
+        "s": -0.0251805891302325,
+        "d_signed": 0.0251805891302325,
+        "delta": 0.0251805891302325,
+        "kappa": 1.025831029675297,
+        "verdict": "PASS",
+        "margin": 0.0328194108697675
+      },
+      {
+        "case": "A3-modern-archive",
+        "s": 0.008502701782634743,
+        "d_signed": -0.008502701782634743,
+        "delta": 0.008502701782634743,
+        "kappa": 0.9915689846268083,
+        "verdict": "PASS",
+        "margin": 0.04949729821736526
+      },
+      {
+        "case": "A4-mismatched-archive",
+        "s": 0.12733048046089535,
+        "d_signed": -0.12733048046089535,
+        "delta": 0.12733048046089535,
+        "kappa": 0.8870513281883075,
+        "verdict": "FAIL",
+        "margin": -0.06933048046089535
+      },
+      {
+        "case": "B1-Rainville-S",
+        "s": -2.1e-07,
+        "d_signed": 2.1e-07,
+        "delta": 2.1e-07,
+        "kappa": 1.000000210000044,
+        "verdict": "PASS",
+        "margin": 0.05799979
+      },
+      {
+        "case": "B2-Rainville-Si",
+        "s": 9.7e-07,
+        "d_signed": -9.7e-07,
+        "delta": 9.7e-07,
+        "kappa": 0.9999990300009408,
+        "verdict": "PASS",
+        "margin": 0.05799903
+      },
+      {
+        "case": "B3-Rainville-combined",
+        "s": 1.4e-07,
+        "d_signed": -1.4e-07,
+        "delta": 1.4e-07,
+        "kappa": 0.9999998600000196,
+        "verdict": "PASS",
+        "margin": 0.05799986
+      }
+    ]
+  },
+  "0.034": {
+    "delta_max": 0.034,
+    "passes_primary": 4,
+    "n_primary": 6,
+    "passes_all_rows": 5,
+    "n_rows": 7,
+    "kappa_band": [
+      0.9671179883945841,
+      1.0351966873706004
+    ],
+    "rows": [
+      {
+        "case": "A1-1932-archive",
+        "s": -0.1659878373669767,
+        "d_signed": 0.1659878373669767,
+        "delta": 0.1659878373669767,
+        "kappa": 1.1990232814386588,
+        "verdict": "FAIL",
+        "margin": -0.1319878373669767
+      },
+      {
+        "case": "A2-Bainbridge-archive",
+        "s": -0.0251805891302325,
+        "d_signed": 0.0251805891302325,
+        "delta": 0.0251805891302325,
+        "kappa": 1.025831029675297,
+        "verdict": "PASS",
+        "margin": 0.0088194108697675
+      },
+      {
+        "case": "A3-modern-archive",
+        "s": 0.008502701782634743,
+        "d_signed": -0.008502701782634743,
+        "delta": 0.008502701782634743,
+        "kappa": 0.9915689846268083,
+        "verdict": "PASS",
+        "margin": 0.02549729821736526
+      },
+      {
+        "case": "A4-mismatched-archive",
+        "s": 0.12733048046089535,
+        "d_signed": -0.12733048046089535,
+        "delta": 0.12733048046089535,
+        "kappa": 0.8870513281883075,
+        "verdict": "FAIL",
+        "margin": -0.09333048046089534
+      },
+      {
+        "case": "B1-Rainville-S",
+        "s": -2.1e-07,
+        "d_signed": 2.1e-07,
+        "delta": 2.1e-07,
+        "kappa": 1.000000210000044,
+        "verdict": "PASS",
+        "margin": 0.03399979
+      },
+      {
+        "case": "B2-Rainville-Si",
+        "s": 9.7e-07,
+        "d_signed": -9.7e-07,
+        "delta": 9.7e-07,
+        "kappa": 0.9999990300009408,
+        "verdict": "PASS",
+        "margin": 0.03399903
+      },
+      {
+        "case": "B3-Rainville-combined",
+        "s": 1.4e-07,
+        "d_signed": -1.4e-07,
+        "delta": 1.4e-07,
+        "kappa": 0.9999998600000196,
+        "verdict": "PASS",
+        "margin": 0.03399986
+      }
+    ]
+  }
+}

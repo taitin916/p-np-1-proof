@@ -18,7 +18,8 @@ repeated trials with an exact sampling bound, direction of a highly capable
 system by additional deficiency constraints, the deficiency of a
 presupposed answer, the absolute system $E=1+R$ with $R=0$, the pricing of a
 built system with $E>1$ by deficiency, and the next-experiment loop in
-which human confirmation updates the archive. The central conclusion is
+which human confirmation updates the archive, and the study of deficiency
+ratios and coefficient sensitivities that identifies the governing factor. The central conclusion is
 that verification and bounded deficiency come first, and least effort is
 sought only inside the region that satisfies them.
 
@@ -451,7 +452,54 @@ negative, $1-k\varepsilon\ge 0$ requires $k\le 1/\varepsilon$. Hence there
 can be at most $\lceil 1/\varepsilon\rceil$ improving cycles before
 termination. QED.
 
-## 12. Conclusion
+## 12. Studying deficiency ratios and the governing factor
+
+The question put to the equation remains a human question. The equation
+does not replace it; it measures and tests it under a goal declared in
+advance, an archive, and a permitted deficiency fixed before trial. A
+candidate key either crosses the gate of Section 6 and brings the correct
+result, or it does not cross and returns an error, or the recognition that
+the question itself was wrong. In the latter cases the deficiency ratio
+and the coefficients are changed and the experiment is tried again.
+
+**Definition 14 (Factor sensitivity).** Let the governed system depend on
+coefficients $\theta=(\theta_1,\ldots,\theta_k)$, which may include the
+deficiency ratio $\delta_{\max}$, inclination parameters, archive weights,
+and envelope limits. For a declared perturbation size $h_i>0$ in
+coefficient $\theta_i$, holding every other coefficient fixed, the
+sensitivity of the measured deficiency is
+$$
+S_i=\frac{|\delta(\theta+h_i e_i)-\delta(\theta)|}{h_i},
+$$
+where $e_i$ is the $i$-th unit vector. The governing factor at $\theta$ is
+any index $i^{*}$ attaining $\max_i S_i$.
+
+**Theorem 13 (Existence and meaning of a governing factor).** For finitely
+many coefficients, a governing factor exists. Varying the deficiency ratio
+alone changes the verdict only at ratios equal to an observed deficiency
+$\delta(m)$ of some candidate method; between consecutive such ratios the
+feasible set, and hence the selector, is unchanged.
+
+*Proof.* The sensitivities $S_1,\ldots,S_k$ form a finite set of
+nonnegative numbers, so their maximum is attained at some index $i^{*}$.
+For the ratio statement, method $m$ is feasible exactly when $V(m)=1$ and
+$\delta_{\max}\ge\delta(m)$. As $\delta_{\max}$ varies, membership of $m$
+in the feasible set can change only when $\delta_{\max}$ passes
+$\delta(m)$. With finitely many candidate methods there are finitely many
+such thresholds; between consecutive thresholds no membership changes, so
+the feasible set and its least-cost selector are constant. QED.
+
+The theorem gives the practical rule for studying ratios. A ratio at which
+no verdict changes shows that the bound is not governing there. A ratio at
+which the verdict turns identifies a candidate whose observed deficiency
+decides the unknown. Comparing sensitivities across factors then shows
+which factor most affects the unknown, and that factor is the one worth
+researching and trying further. If no key crosses, the returned error is
+measured information: change the deficiency, try other ratios and other
+coefficients, and run the experiment again under the same declared goal
+and archive discipline.
+
+## 13. Conclusion
 
 The deficiency equation is a governing order expressed as mathematics.
 Fix the goal, the measure, and the maximum deficiency before measurement.
@@ -473,7 +521,11 @@ the recognition model, the absolute system $E=1+R$ with $R=0$ gives
 $P=NP=1$, and every built system with $E>1$ is priced exactly by
 $\delta=(E-1)/E$, equivalently $E=1/(1-\delta)$. The next-experiment loop,
 with human confirmation and archive update, improves monotonically and
-terminates under a fixed minimum improvement. Verification first,
+terminates under a fixed minimum improvement. Studying deficiency ratios
+and coefficient sensitivities identifies the governing factor, the factor
+most affecting the unknown and therefore worth further research and trial;
+when a key does not cross, the returned error directs the next change of
+ratio or coefficients. Verification first,
 deficiency bounded, effort last: that is the equation, and that is its
 proof.
 

@@ -1,0 +1,182 @@
+{
+  "range_pct": [
+    0.01,
+    1.0
+  ],
+  "cases": [
+    {
+      "case": "A1-1932-archive",
+      "s": -0.1659878373669767,
+      "delta": 0.1659878373669767,
+      "kappa": 1.1990232814386588
+    },
+    {
+      "case": "A2-Bainbridge-archive",
+      "s": -0.0251805891302325,
+      "delta": 0.0251805891302325,
+      "kappa": 1.025831029675297
+    },
+    {
+      "case": "A3-modern-archive",
+      "s": 0.008502701782634743,
+      "delta": 0.008502701782634743,
+      "kappa": 0.9915689846268083
+    },
+    {
+      "case": "A4-mismatched-archive",
+      "s": 0.12733048046089535,
+      "delta": 0.12733048046089535,
+      "kappa": 0.8870513281883075
+    },
+    {
+      "case": "B1-Rainville-S",
+      "s": -2.1e-07,
+      "delta": 2.1e-07,
+      "kappa": 1.000000210000044
+    },
+    {
+      "case": "B2-Rainville-Si",
+      "s": 9.7e-07,
+      "delta": 9.7e-07,
+      "kappa": 0.9999990300009408
+    },
+    {
+      "case": "B3-Rainville-combined",
+      "s": 1.4e-07,
+      "delta": 1.4e-07,
+      "kappa": 0.9999998600000196
+    }
+  ],
+  "sweep": [
+    {
+      "delta_max_pct": 0.01,
+      "delta_max": 0.0001,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9999000099990001,
+        1.000100010001
+      ]
+    },
+    {
+      "delta_max_pct": 0.05,
+      "delta_max": 0.0005,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9995002498750625,
+        1.0005002501250624
+      ]
+    },
+    {
+      "delta_max_pct": 0.1,
+      "delta_max": 0.001,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9990009990009991,
+        1.001001001001001
+      ]
+    },
+    {
+      "delta_max_pct": 0.25,
+      "delta_max": 0.0025,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9975062344139651,
+        1.0025062656641603
+      ]
+    },
+    {
+      "delta_max_pct": 0.5,
+      "delta_max": 0.005,
+      "passes_primary": 2,
+      "n_primary": 6,
+      "passing": [
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9950248756218907,
+        1.0050251256281406
+      ]
+    },
+    {
+      "delta_max_pct": 0.8502701782634743,
+      "delta_max": 0.008502701782634743,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9915689846268084,
+        1.0085756177025615
+      ]
+    },
+    {
+      "delta_max_pct": 0.9,
+      "delta_max": 0.009000000000000001,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9910802775024778,
+        1.0090817356205852
+      ]
+    },
+    {
+      "delta_max_pct": 1.0,
+      "delta_max": 0.01,
+      "passes_primary": 3,
+      "n_primary": 6,
+      "passing": [
+        "A3-modern-archive",
+        "B1-Rainville-S",
+        "B2-Rainville-Si"
+      ],
+      "kappa_band": [
+        0.9900990099009901,
+        1.0101010101010102
+      ]
+    }
+  ],
+  "flip_thresholds_in_range": [
+    {
+      "case": "A3-modern-archive",
+      "delta_pct": 0.8502701782634743
+    }
+  ],
+  "margin_factors_at_001pct": {
+    "A1-1932-archive": 0.0006024537796640696,
+    "A2-Bainbridge-archive": 0.003971312961853513,
+    "A3-modern-archive": 0.011760967579062014,
+    "A4-mismatched-archive": 0.0007853579098895426,
+    "B1-Rainville-S": 476.1904761904762,
+    "B2-Rainville-Si": 103.09278350515464,
+    "B3-Rainville-combined": 714.2857142857142
+  }
+}

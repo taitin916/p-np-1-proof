@@ -150,6 +150,8 @@ Every factor earns its place by the same rule, confirmation included: a factor b
 
 ## 7. Measured Applications
 
+The experiments in this section are byte-rerunnable from their scripts and result files in `../01-proof-thesis/experiments/section5-examples/`, `../02-deficiency-thesis/experiments/run_sat_example.py`, and `../02-deficiency-thesis/experiments/cdcl_scaling.py`; their declarations are not frozen, because they predate the session template.
+
 The examples below are applications of the equation, run with a fixed seed under the protocol of Section 4. In each, the goal is declared, several inclinations compete, deficiency is measured against the exact value, and the selection rule of Lemma 1 is applied with δmax = 0.01.
 
 ### 7.1 Knapsack: greatest value

@@ -52,10 +52,12 @@ jobs:
           item28 = [line for line in lines if line.startswith('28.')]
           print('ITEM27:', item27)
           print('ITEM28:', item28)
-          if not item27 or not item28 or 'council-of-humans-truth-registry' not in item28[0]:
-              sys.exit('Reading map items 27/28 verification failed')
-          index = pathlib.Path('council-of-humans-truth-registry/index.html')
-          if not index.exists() or 'council of humans' not in index.read_text(encoding='utf-8', errors='ignore').lower():
+          if not item27 or 'council-of-humans-truth-registry' not in item27[0]:
+              sys.exit('Reading map item 27 council verification failed')
+          if not item28 or 'try-it-once' not in item28[0] or 'closing special page' not in item28[0]:
+              sys.exit('Reading map closing item 28 verification failed')
+          page = pathlib.Path('council-of-humans-truth-registry/README.md')
+          if not page.exists() or 'council of humans' not in page.read_text(encoding='utf-8', errors='ignore').lower():
               sys.exit('Council of humans truth registry page verification failed')
           print('Homepage prefix unchanged; registry page verified')
           PY

@@ -1,0 +1,186 @@
+{
+  "predictions": {
+    "archive_hurts_most": false,
+    "missing1_100_of_100_all_n": true,
+    "one_op_ratio_n24_below_0.01": true
+  },
+  "session": "p-eq-np-minus-one-20261223",
+  "sizes": {
+    "12": {
+      "blind_median_position": 1892.0,
+      "blind_space": 4096,
+      "budget_checks": 3600,
+      "cases": 100,
+      "controls": {
+        "archive_seen": 100,
+        "shuffled_accepted": 1,
+        "wrong_rejected": 1010,
+        "wrong_total": 1010
+      },
+      "factor": {
+        "full_success": 100,
+        "minus_archive_success": 83,
+        "minus_confirmation_reported": 100,
+        "minus_confirmation_verified": 54,
+        "minus_inclination_median_checks": 1.0
+      },
+      "missing_bits": {
+        "0": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "1": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "2": {
+          "median_candidate_checks": 3.0,
+          "success": 100
+        },
+        "4": {
+          "median_candidate_checks": 8.0,
+          "success": 100
+        },
+        "8": {
+          "median_candidate_checks": 90.0,
+          "success": 100
+        }
+      },
+      "n": 12,
+      "one_op_ratio_median": 0.012658227848101266,
+      "verify_cost_median": 79.0
+    },
+    "16": {
+      "blind_median_position": 26754.0,
+      "blind_space": 65536,
+      "budget_checks": 6400,
+      "cases": 100,
+      "controls": {
+        "archive_seen": 100,
+        "shuffled_accepted": 0,
+        "wrong_rejected": 1346,
+        "wrong_total": 1346
+      },
+      "factor": {
+        "full_success": 100,
+        "minus_archive_success": 69,
+        "minus_confirmation_reported": 100,
+        "minus_confirmation_verified": 56,
+        "minus_inclination_median_checks": 1.0
+      },
+      "missing_bits": {
+        "0": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "1": {
+          "median_candidate_checks": 2.0,
+          "success": 100
+        },
+        "2": {
+          "median_candidate_checks": 2.0,
+          "success": 100
+        },
+        "4": {
+          "median_candidate_checks": 6.0,
+          "success": 100
+        },
+        "8": {
+          "median_candidate_checks": 80.5,
+          "success": 100
+        }
+      },
+      "n": 16,
+      "one_op_ratio_median": 0.009345794392523364,
+      "verify_cost_median": 107.0
+    },
+    "20": {
+      "blind_median_position": 378839.0,
+      "blind_space": 1048576,
+      "budget_checks": 10000,
+      "cases": 100,
+      "controls": {
+        "archive_seen": 100,
+        "shuffled_accepted": 0,
+        "wrong_rejected": 1673,
+        "wrong_total": 1673
+      },
+      "factor": {
+        "full_success": 100,
+        "minus_archive_success": 69,
+        "minus_confirmation_reported": 100,
+        "minus_confirmation_verified": 60,
+        "minus_inclination_median_checks": 1.0
+      },
+      "missing_bits": {
+        "0": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "1": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "2": {
+          "median_candidate_checks": 2.0,
+          "success": 100
+        },
+        "4": {
+          "median_candidate_checks": 9.0,
+          "success": 100
+        },
+        "8": {
+          "median_candidate_checks": 111.0,
+          "success": 100
+        }
+      },
+      "n": 20,
+      "one_op_ratio_median": 0.007518796992481203,
+      "verify_cost_median": 133.0
+    },
+    "24": {
+      "blind_median_position": 8629100.5,
+      "blind_space": 16777216,
+      "budget_checks": 14400,
+      "cases": 100,
+      "controls": {
+        "archive_seen": 100,
+        "shuffled_accepted": 0,
+        "wrong_rejected": 2041,
+        "wrong_total": 2041
+      },
+      "factor": {
+        "full_success": 100,
+        "minus_archive_success": 60,
+        "minus_confirmation_reported": 100,
+        "minus_confirmation_verified": 62,
+        "minus_inclination_median_checks": 1.0
+      },
+      "missing_bits": {
+        "0": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "1": {
+          "median_candidate_checks": 1.0,
+          "success": 100
+        },
+        "2": {
+          "median_candidate_checks": 2.0,
+          "success": 100
+        },
+        "4": {
+          "median_candidate_checks": 7.0,
+          "success": 100
+        },
+        "8": {
+          "median_candidate_checks": 85.0,
+          "success": 100
+        }
+      },
+      "n": 24,
+      "one_op_ratio_median": 0.006211180124223602,
+      "verify_cost_median": 161.0
+    }
+  }
+}

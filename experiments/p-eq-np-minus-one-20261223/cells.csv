@@ -1,0 +1,5 @@
+n,verify_cost_median,one_op_ratio_median,missing1_success,missing1_median_checks,missing8_median_checks,blind_median_position,minus_archive_success,minus_confirmation_verified,shuffled_accepted
+12,79.0,0.012658,100,1.0,90.0,1892.0,83,54,1
+16,107.0,0.009346,100,2.0,80.5,26754.0,69,56,0
+20,133.0,0.007519,100,1.0,111.0,378839.0,69,60,0
+24,161.0,0.006211,100,1.0,85.0,8629100.5,60,62,0

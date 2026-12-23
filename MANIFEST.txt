@@ -124,7 +124,7 @@ a61bd9ac3a0f2747bc459e64a289cebe5f80b27e44fdd11cb2213c459f6eeb56  ./INTRODUCTION
 163a383793a479da49aea81fc49088fd351a751bc8009e664b95ae6143e2fa5f  ./LICENSE.md
 5eb39b702910c0a1f0a5f04cbf6df1948a3e80994fbc3f83b274423dc835915f  ./README-AR.md
 7e3ffe0761198518acdb18e150647fcb6321b84f25618e627e26ce113a9b6995  ./README-EN.md
-8a8533374b3d31aadf0e153d1ee75e271fb43919ae5512533a1aec588e16cdff  ./README.md
+289c77c93ef88d164b90f7aa5cc80383520ef56d731216ebfb93daf6b8fe33b2  ./README.md
 56d730b604cfc724b4b6ee6e9114adf3a732cbf450701c05710c0de41e59993d  ./RECOMMENDATIONS-AND-BENEFIT-AR.md
 ebccaa9d733ccccfc0b644ed90f4a38bd85f1abdde94129d779565ca6fcf9323  ./RECOMMENDATIONS-AND-BENEFIT-EN.md
 bd98bd05a7dc7962b7c07929ea792685c438b1535a054ff118468e2f28b72330  ./bank-interest-harm/BANK-INTEREST-HARM-AR.html
@@ -286,6 +286,16 @@ d578662e7a06cf8efb3ee5e0e6b3e66594d3096f32cc7bf6f9dc2b670eb8e8b4  ./experiments/
 eb6c92aacdb4003501d92d716f7359c6f8cacafe430ce2cfb488e7aff661bfa5  ./experiments/hodge-deficiency-20261223/hodge_deficiency.py
 7fdd679275cc71f425fd7e0eb1169416bfe84ec4617dc6a3bbf4834ddea73180  ./experiments/hodge-deficiency-20261223/results-v1-flawed.json
 75844360a89151e619b4691c85e3f8dccdd22a203e42b94f60240a23913bb27c  ./experiments/hodge-deficiency-20261223/results.json
+c0603d26d2f312af7a314d0be7a33eaf2d8e5cca6c6130eb0d5f76f4ba58ea69  ./experiments/p-eq-np-minus-one-20261223/DECLARATION.lock
+9145c053f8f0a0c296db64b8f9a0509310910f9cc9121cc822037cd2c6e0b141  ./experiments/p-eq-np-minus-one-20261223/MANIFEST.sha256
+1e091478a8a6a370660c8b4d95c01b0f792f52f737ccf01a5de9d1b2639a73a4  ./experiments/p-eq-np-minus-one-20261223/REPORT-AR.md
+a76e76d6ace22e9f90aeade339ea2edb6db7a94cda4c3ba6723e5e3d1b2908bc  ./experiments/p-eq-np-minus-one-20261223/SESSION-EN.md
+04a37fd1c678946381aecbd3921bc5a0d3926e1a1ad69ff49c58a64053ffd16b  ./experiments/p-eq-np-minus-one-20261223/TRY-AND-AVOID-AR.md
+fdd4933c7bf20369ba5835c440f1fbd128e198f84e13f4dd13f18d3a1fb568fd  ./experiments/p-eq-np-minus-one-20261223/TRY-AND-AVOID-EN.md
+59d04b8745d174a5b4a9d16b75980559b9b40c0d1620e180dfeda478c6bd32a4  ./experiments/p-eq-np-minus-one-20261223/cells.csv
+d578662e7a06cf8efb3ee5e0e6b3e66594d3096f32cc7bf6f9dc2b670eb8e8b4  ./experiments/p-eq-np-minus-one-20261223/freeze_declaration.py
+0471df99cb1d8a8935d2d2b0681a9c5f0629526381ca7da547a84514646fe6cb  ./experiments/p-eq-np-minus-one-20261223/results.json
+19227daa16834227b046e32b902f66c98ee64176fd5a66c4e9d5a9cc80320223  ./experiments/p-eq-np-minus-one-20261223/run_session.py
 e3075a1b112fd11ff233125d7969f30e9bc2e57a58978e49dceb7682b6b7bbe0  ./experiments/p-vs-np-deficiency-20261222/DECLARATION.lock
 515907416da2fb847e4884df41e5b6bc6e53c06dc7515da5098361ae6e3b24e8  ./experiments/p-vs-np-deficiency-20261222/MANIFEST.sha256
 b1e7243d6c048b31475583765c71c416031f51902cfe488239057a7879e7bfed  ./experiments/p-vs-np-deficiency-20261222/REPORT-AR.md

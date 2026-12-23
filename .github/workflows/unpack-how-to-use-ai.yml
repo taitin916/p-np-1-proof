@@ -11,17 +11,19 @@ jobs:
         run: |
           set -euo pipefail
           ZIP=how-to-use-ai-repo-20261223.zip
-          echo "ZIP contents:"
           unzip -Z1 "$ZIP"
-          COUNT=$(unzip -Z1 "$ZIP" | grep -vc '/$' || true)
-          echo "File count: $COUNT"
+          COUNT=$(unzip -Z1 "$ZIP" | grep -c '^how-to-use-ai-repo-20261223/upload/.*[^/]$' || true)
+          echo "Upload tree file count: $COUNT"
           test "$COUNT" -eq 11
-          unzip -o "$ZIP"
+          rm -rf /tmp/pkg && mkdir -p /tmp/pkg
+          unzip -o "$ZIP" -d /tmp/pkg
+          cp -a /tmp/pkg/how-to-use-ai-repo-20261223/upload/. .
           rm "$ZIP" .github/workflows/unpack-how-to-use-ai.yml
           echo "Homepage items 24-26:"
           grep -E '^(24|25|26)\.' README.md || true
           grep -E '^25\..*how-to-use-ai' README.md
           grep -E '^26\..*try-it-once' README.md
+          ls -1 how-to-use-ai-deficiency-equation
           git config user.name "TaiTin"
           git config user.email "taitin916@users.noreply.github.com"
           git add -A

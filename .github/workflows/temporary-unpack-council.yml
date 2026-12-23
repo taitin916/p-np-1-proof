@@ -10,40 +10,65 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate and unpack exactly 11 files
+      - name: Validate and unpack exactly 11 upload files
         run: |
           python3 - <<'PY'
           import pathlib, sys, zipfile
           archive = pathlib.Path('council-of-humans-repo-20261224.zip')
+          prefix = 'council-of-humans-repo-20261224/upload/'
+          old_readme = pathlib.Path('README.md').read_text(encoding='utf-8')
           with zipfile.ZipFile(archive) as z:
-              infos = [i for i in z.infolist() if not i.is_dir()]
-              names = [i.filename for i in infos]
+              all_infos = [i for i in z.infolist() if not i.is_dir()]
+              infos = [i for i in all_infos if i.filename.startswith(prefix)]
+              names = [i.filename[len(prefix):] for i in infos]
+              print('ZIP files:', len(all_infos))
+              print('Upload files:', len(infos))
               print('\n'.join(names))
               if len(infos) != 11:
-                  sys.exit(f'Expected exactly 11 files, found {len(infos)}')
+                  sys.exit(f'Expected exactly 11 upload files, found {len(infos)}')
               if len(set(names)) != len(names):
                   sys.exit('Duplicate paths in ZIP')
-              for info in infos:
-                  name = info.filename
+              for info, name in zip(infos, names):
                   p = pathlib.PurePosixPath(name)
                   mode = info.external_attr >> 16
-                  if p.is_absolute() or '..' in p.parts or '\\' in name:
+                  if not name or p.is_absolute() or '..' in p.parts or '\\' in name:
                       sys.exit(f'Unsafe path: {name}')
-                  if name in ('README.md', 'index.html') or name.startswith('.github/'):
+                  if name.startswith('.github/'):
                       sys.exit(f'Protected path in ZIP: {name}')
                   if mode & 0o170000 == 0o120000:
                       sys.exit(f'Symlink in ZIP: {name}')
-                  if pathlib.Path(name).exists():
+                  if name != 'README.md' and pathlib.Path(name).exists():
                       sys.exit(f'Would overwrite existing file: {name}')
-              z.extractall('.')
+              for info, name in zip(infos, names):
+                  dest = pathlib.Path(name)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(z.read(info))
+          new_readme = pathlib.Path('README.md').read_text(encoding='utf-8')
+          marker = '## Reading map'
+          if old_readme.split(marker)[0] != new_readme.split(marker)[0]:
+              sys.exit('Homepage text before Reading map changed')
+          lines = new_readme.splitlines()
+          item27 = [line for line in lines if line.startswith('27.')]
+          item28 = [line for line in lines if line.startswith('28.')]
+          print('ITEM27:', item27)
+          print('ITEM28:', item28)
+          if not item27 or not item28 or 'council-of-humans-truth-registry' not in item28[0]:
+              sys.exit('Reading map items 27/28 verification failed')
+          index = pathlib.Path('council-of-humans-truth-registry/index.html')
+          if not index.exists() or 'council of humans' not in index.read_text(encoding='utf-8', errors='ignore').lower():
+              sys.exit('Council of humans truth registry page verification failed')
+          print('Homepage prefix unchanged; registry page verified')
           PY
           rm council-of-humans-repo-20261224.zip .github/workflows/temporary-unpack-council.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
           git status --short
-          test "$(git diff --cached --diff-filter=A --name-only | wc -l)" -eq 11
+          git diff --cached --stat
+          test "$(git diff --cached --diff-filter=A --name-only | wc -l)" -eq 10
+          test "$(git diff --cached --diff-filter=M --name-only | wc -l)" -eq 1
+          test "$(git diff --cached --diff-filter=M --name-only)" = 'README.md'
           test "$(git diff --cached --diff-filter=D --name-only | wc -l)" -eq 2
-          if git diff --cached --name-only | grep -qx 'README.md'; then echo 'Homepage README would change'; exit 1; fi
+          git diff --cached -- README.md
           git commit -m 'Add Council of humans truth registry'
           git push

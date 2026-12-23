@@ -1,0 +1,7 @@
+control,denominator,passed_gate_count
+"C1 planted SAT claimed UNSAT, V rejects",100,100
+"C2 witness claimed satisfying, checker rejects",100,100
+"C3 known delta 0.125, reference exact",20,20
+"C4 planted SAT decided SAT, witness checked",100,100
+C4 easy UNSAT decided UNSAT,20,20
+C5 recount audit agrees with kmin,20,20

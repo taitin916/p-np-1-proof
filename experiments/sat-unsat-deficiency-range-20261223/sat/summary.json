@@ -1,0 +1,86 @@
+{
+  "constants": {
+    "flip_budget": 20000,
+    "n_cases": 200,
+    "n_clauses": 213,
+    "n_planted": 50,
+    "n_vars": 50,
+    "planted_seed_base": 2026122401,
+    "ratio": 4.26,
+    "restart_every": 2000,
+    "seed_base": 2026122301,
+    "walk_prob": 0.1
+  },
+  "controls": {
+    "false_zero_claim": {
+      "rejected": 86,
+      "total": 86
+    },
+    "planted_sat_key_accepted": {
+      "accepted": 50,
+      "total": 50
+    },
+    "planted_sat_solver_solved": {
+      "solved": 50,
+      "total": 50
+    },
+    "planted_wrong_key": {
+      "rejected": 114,
+      "total": 114
+    },
+    "shuffled_archive": {
+      "rate": 1.0,
+      "rejected": 114,
+      "total": 114
+    }
+  },
+  "denominators": {
+    "delta": "unsatisfied clauses / 213",
+    "pass_fraction": "cases / 200"
+  },
+  "frac_solved": 0.57,
+  "instrument_ok": true,
+  "max_delta_solver": 0.009389671361502348,
+  "median_delta_initial": 0.1267605633802817,
+  "median_delta_solver": 0.0,
+  "median_flips_executed": 6396.0,
+  "pass_at_lines": {
+    "0": {
+      "denominator": 200,
+      "initial": 0,
+      "solver": 114
+    },
+    "0.01": {
+      "denominator": 200,
+      "initial": 0,
+      "solver": 200
+    },
+    "0.03": {
+      "denominator": 200,
+      "initial": 0,
+      "solver": 200
+    },
+    "0.1": {
+      "denominator": 200,
+      "initial": 23,
+      "solver": 200
+    },
+    "0.125": {
+      "denominator": 200,
+      "initial": 91,
+      "solver": 200
+    },
+    "1.0": {
+      "denominator": 200,
+      "initial": 200,
+      "solver": 200
+    }
+  },
+  "predictions_open": {
+    "at_least_90pct_pass_by_0.03": true,
+    "frac_solved_in_30_60pct": true,
+    "median_delta_at_most_0.01": true,
+    "shuffled_rejection_at_least_90pct": true
+  },
+  "solved_delta0_verified": 114
+}

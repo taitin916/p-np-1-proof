@@ -78,6 +78,7 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 10. [`directed-guessing/`](directed-guessing/) — **The Equation for Directed Guessing** ([Markdown](directed-guessing/DIRECTED-GUESSING-EN.md), [PDF](directed-guessing/DIRECTED-GUESSING-EN.pdf)).
 11. [`knowledge-transfer/`](knowledge-transfer/) — **Knowledge Between Receivers:** V₁ − V₀ = G − H, measured at the receiver ([Markdown](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.md), [PDF](knowledge-transfer/KNOWLEDGE-BETWEEN-RECEIVERS-EN.pdf)).
 14. [`measuring-inequality/`](measuring-inequality/) — **To Believe the Equality, Measure the Inequality:** why the deficiency equation needs the cases where inequality appears, measured in the Collatz, P-versus-NP, and Hodge sessions ([Markdown](measuring-inequality/MEASURING-INEQUALITY-EN.md)).
+15. [`rejected-correct-key/`](rejected-correct-key/) — **The Rejected Correct Key:** false refusal as the measure of wasted time, counted in the same three sessions ([Markdown](rejected-correct-key/THE-REJECTED-CORRECT-KEY-EN.md)).
 
 ### The whole idea in one context
 

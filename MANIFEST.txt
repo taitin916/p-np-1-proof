@@ -1,4 +1,3 @@
-e55a2a546956df41784ea0faae2a3986642467f34730e3ddf6249e94c130501c  ./01-proof-thesis.zip
 19e82bd02250fd2feb82fed0da0021a428b54ee8142fb9bb2eaac3d32eaa373b  ./01-proof-thesis/EXPLANATION-AR.md
 1fa6d4f25c4157e93315cb7efa7b361ef0a43c1bae53f5e5e569ff13bbc9d144  ./01-proof-thesis/EXPLANATION-EN.md
 a750c6a3f267d7a25e2e2170ac5a40b3fb55318556228c22a3a3de0924faea5c  ./01-proof-thesis/PROOF-AR.md
@@ -53,7 +52,6 @@ bdda6aa4605f2f516b065822fdeabf7361c492d2bdedc7f65870c4a21ee18039  ./01-proof-the
 b0f4797b0ad40563935c0b2642df5e95ca4d83e791855f8ca491f0e0fb14bef7  ./01-proof-thesis/experiments/wider-record/sphere/run_simulation.py
 21ef4ab5e0ce30a5340255fe0ba5adcd10f2a2e36631256689aea096d9d66b78  ./01-proof-thesis/images/handwritten-ar.jpg
 cba6c9c74fa24d04a298ff2f9f9199681b439ff30912e2274a49f8f38a888af4  ./01-proof-thesis/images/handwritten-en.jpg
-1c9193bc3c0c35bee17b09373adb31197f00236bd68d4d1d90011f15b803445b  ./02-deficiency-thesis.zip
 12f79252338b244ab2e38a8b650f1cc1ba598a9e3a66c48ddce2e6b10ee2e082  ./02-deficiency-thesis/COEFFICIENTS-PAPER-AR.md
 ccc87b4d492948b5602622c9bec9d4bbba05a79654cfeff7fd6c76007579a301  ./02-deficiency-thesis/COEFFICIENTS-PAPER-EN.md
 e31dc2015c77acbc08f005b952c0779ddec61865f2b1adb509639e806c820e9b  ./02-deficiency-thesis/README-AR.md
@@ -93,17 +91,14 @@ a369d845f832de08deee8bbb3d84ba83671d649dff7c44ed39dca02b4a85fb36  ./02-deficienc
 22105c15e3f0bc720554829658a2159feabafa2ba99edf2705259ce67f83c602  ./02-deficiency-thesis/scripts/README-EN.md
 b0b90a6c398c92c57252450756c68a71d71edf996901152640d33ad0e8cda466  ./02-deficiency-thesis/scripts/run_all.py
 e8430c29f482bda04171fe4d8490a7851339caf8e80b3200fdbdfbca0b03b899  ./02-deficiency-thesis/scripts/test_examples.py
-f4c7edb64c682d0a4c2db2beed32f59be3b14d04fd254eb17c75650748e62bb5  ./03-closing-circle.zip
 79c22ae0ae5dca983085d167d00cc14dc3d961a7aa0a8622d897d147447947f5  ./03-closing-circle/THE-CLOSING-CIRCLE-AR.md
 1af656e46b8fa7e0eedce1d1cdc9e1758bf04a99e776194ca2e5543563684cde  ./03-closing-circle/THE-CLOSING-CIRCLE-AR.pdf
 b2a13d689ec4faa4683e50236378f9f0180082743def63e5641538e1e2c2fa17  ./03-closing-circle/THE-CLOSING-CIRCLE-EN.md
 1b46485e9e64ad140e763a1d9bb314924b13006e194884a105de150af3f39118  ./03-closing-circle/THE-CLOSING-CIRCLE-EN.pdf
-b9616b7d1a74ddc3e6789aeaf85ac087b80238c4c8e05abd15462ae1dced3069  ./04-human-processor.zip
 51c620a3522b4eec4aa702a89c077e8bae47f8117750b1ce8ae5f19367e587bc  ./04-human-processor/P-NP-WHEN-THE-HUMAN-IS-THE-PROCESSOR-AR.md
 c943978b9da45f0c28bd58ba87d55b34fa7347c5d22c30f68b304fc5b2d95844  ./04-human-processor/P-NP-WHEN-THE-HUMAN-IS-THE-PROCESSOR-AR.pdf
 08580dd337202edbc22767feacf39fe803c4bef7ac38e114eb63e5f29af4a20a  ./04-human-processor/P-NP-WHEN-THE-HUMAN-IS-THE-PROCESSOR-EN.md
 2eb094706b58f900447cbd9223a1efe4bae403863f8b19a3d6a6929bc71816a2  ./04-human-processor/P-NP-WHEN-THE-HUMAN-IS-THE-PROCESSOR-EN.pdf
-569ff6ec1b827d6bf61fe3c0d9d13e72bc4d3c456c06b174238a53439dc80766  ./05-one-additional-factor.zip
 d02845a5515741b2fe107b1c9ce68125651994bd3be2ef6be45ef963e987a56a  ./05-one-additional-factor/ADDING-ONE-FACTOR-AR.md
 7b51e902598a06c6b57d9f6dc5f5103cd9b2152077f14976286fa6227a9c13b3  ./05-one-additional-factor/ADDING-ONE-FACTOR-AR.pdf
 5283bed40123b73c194badb2751adf12aabbd68ebbc4680f4c1b63cd48a0ba55  ./05-one-additional-factor/ADDING-ONE-FACTOR-EN.md

@@ -289,6 +289,7 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 ### Stories
 
 - [`Human-Decision-EN.md`](Human-Decision-EN.md) / [`Human-Decision-AR.md`](Human-Decision-AR.md) — Human Decision and the Additional Factor, in English and in the Arabic original.
+- [`the-experiment-that-wasnt-blind/`](the-experiment-that-wasnt-blind/) — **The Experiment That Wasn't Blind:** a story of three folders — Before, Solution, and After — and the first line of an honest report: this experiment was not blind ([page](the-experiment-that-wasnt-blind/README.md), [Markdown](the-experiment-that-wasnt-blind/THE-EXPERIMENT-THAT-WASNT-BLIND-EN.md), [PDF](the-experiment-that-wasnt-blind/THE-EXPERIMENT-THAT-WASNT-BLIND-EN.pdf)).
 
 ### Experiments, audit, and checksums
 

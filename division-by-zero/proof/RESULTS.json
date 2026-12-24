@@ -1,0 +1,112 @@
+{
+  "delta_max": 0,
+  "families": [
+    {
+      "family": "N (nonzero numerator, divisor 0)",
+      "cases": [
+        {
+          "a": -2,
+          "equation_reduces_to": "0 = -2",
+          "existence": false
+        },
+        {
+          "a": -1,
+          "equation_reduces_to": "0 = -1",
+          "existence": false
+        },
+        {
+          "a": 1,
+          "equation_reduces_to": "0 = 1",
+          "existence": false
+        },
+        {
+          "a": 2,
+          "equation_reduces_to": "0 = 2",
+          "existence": false
+        },
+        {
+          "a": 5,
+          "equation_reduces_to": "0 = 5",
+          "existence": false
+        }
+      ],
+      "existence": false,
+      "uniqueness_at_most_one": true,
+      "conditions_failed": 1,
+      "conditions_required": 2,
+      "delta": 0.5,
+      "reason": "no solution: 0*x is 0 for every x, never a nonzero a"
+    },
+    {
+      "family": "Z (zero numerator, divisor 0)",
+      "symbolic": "0*x simplifies to 0, so 0*x = 0 for every x",
+      "witnesses": [
+        {
+          "x": "0",
+          "zero_times_x": "0",
+          "satisfies": true
+        },
+        {
+          "x": "1",
+          "zero_times_x": "0",
+          "satisfies": true
+        },
+        {
+          "x": "2",
+          "zero_times_x": "0",
+          "satisfies": true
+        },
+        {
+          "x": "-5",
+          "zero_times_x": "0",
+          "satisfies": true
+        }
+      ],
+      "distinct_satisfying_witnesses": [
+        "-5",
+        "0",
+        "1",
+        "2"
+      ],
+      "existence": true,
+      "uniqueness_at_most_one": false,
+      "conditions_failed": 1,
+      "conditions_required": 2,
+      "delta": 0.5,
+      "reason": "all solutions: every x satisfies 0*x = 0, so no unique value"
+    }
+  ],
+  "families_passing_gate": [],
+  "families_passing_count": "0/2",
+  "same_delta_opposite_reason": true,
+  "collapse_check": {
+    "assumed": "1/0 = u with L2 kept, so 0*u = 1",
+    "by_L1": "0*u simplifies to 0",
+    "forces": "1 = 0",
+    "contradicts": "L4 (0 is not equal to 1)"
+  },
+  "controls": {
+    "planted_error": {
+      "claim": "1/0 = 0",
+      "divisor_times_claimed": "0",
+      "returns_numerator": false
+    },
+    "easy_cases": [
+      {
+        "claim": "6/3 = 2",
+        "divisor_times_claimed": "6",
+        "returns_numerator": true
+      },
+      {
+        "claim": "0/5 = 0",
+        "divisor_times_claimed": "0",
+        "returns_numerator": true
+      }
+    ],
+    "planted_error_caught": true,
+    "easy_cases_pass": true,
+    "valid": true
+  },
+  "prediction_held": true,
+  "losing_condition_occurred": false
+}

@@ -50,8 +50,8 @@ bdda6aa4605f2f516b065822fdeabf7361c492d2bdedc7f65870c4a21ee18039  ./01-proof-the
 93becbbf7f485cc00b8bc1d3f4e9de99f6f2ffc1342d95bfd02e0bbeba58bdbc  ./01-proof-thesis/experiments/wider-record/sat-methods/run_benchmark.py
 0a585ffadda555844ff07f3e0733fb27ee1fd21fb9a455ae5cdfe704aabe9d98  ./01-proof-thesis/experiments/wider-record/sphere/results.json
 b0f4797b0ad40563935c0b2642df5e95ca4d83e791855f8ca491f0e0fb14bef7  ./01-proof-thesis/experiments/wider-record/sphere/run_simulation.py
-21ef4ab5e0ce30a5340255fe0ba5adcd10f2a2e36631256689aea096d9d66b78  ./01-proof-thesis/images/handwritten-ar.jpg
-cba6c9c74fa24d04a298ff2f9f9199681b439ff30912e2274a49f8f38a888af4  ./01-proof-thesis/images/handwritten-en.jpg
+be8c6079a7d0eae4814898dc2b033fbd71e05c1722f00c1b93e017a90eaad312  ./01-proof-thesis/images/handwritten-ar.jpg
+a9537f91c57669b02a32e35daec8ac9cb63303fc330fc976cc1dcde7cc4a3809  ./01-proof-thesis/images/handwritten-en.jpg
 12f79252338b244ab2e38a8b650f1cc1ba598a9e3a66c48ddce2e6b10ee2e082  ./02-deficiency-thesis/COEFFICIENTS-PAPER-AR.md
 ccc87b4d492948b5602622c9bec9d4bbba05a79654cfeff7fd6c76007579a301  ./02-deficiency-thesis/COEFFICIENTS-PAPER-EN.md
 e31dc2015c77acbc08f005b952c0779ddec61865f2b1adb509639e806c820e9b  ./02-deficiency-thesis/README-AR.md

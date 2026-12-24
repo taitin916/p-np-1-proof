@@ -1,0 +1,4 @@
+# Python 3.12.3
+# No third-party libraries. run_session.py imports only the standard
+# library: itertools, json, pathlib (Python 3.12.3 standard library).
+# A clean machine runs the session with python3 alone.

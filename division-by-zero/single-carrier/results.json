@@ -1,0 +1,6145 @@
+{
+ "controls": {
+  "C1_caught": true,
+  "C1_fake_both_claims": {
+   "archive-pair": {
+    "both_claimed": false,
+    "division_inverse_at_zero": false,
+    "zero_annihilation_universal": true
+   },
+   "meadow": {
+    "both_claimed": false,
+    "division_inverse_at_zero": false,
+    "zero_annihilation_universal": true
+   },
+   "projective": {
+    "both_claimed": false,
+    "division_inverse_at_zero": false,
+    "zero_annihilation_universal": false
+   },
+   "unit": {
+    "both_claimed": false,
+    "division_inverse_at_zero": false,
+    "zero_annihilation_universal": true
+   },
+   "wheel": {
+    "both_claimed": false,
+    "division_inverse_at_zero": false,
+    "zero_annihilation_universal": false
+   }
+  },
+  "C1_marker_caught": true,
+  "C1_marker_planted_claim_collisions": {
+   "2": {
+    "a_over_0": "1",
+    "equals_embedded_nonzero": "1",
+    "numerator": 1
+   },
+   "3": {
+    "a_over_0": "1",
+    "equals_embedded_nonzero": "1",
+    "numerator": 1
+   },
+   "5": {
+    "a_over_0": "1",
+    "equals_embedded_nonzero": "1",
+    "numerator": 1
+   },
+   "7": {
+    "a_over_0": "1",
+    "equals_embedded_nonzero": "1",
+    "numerator": 1
+   }
+  },
+  "C2_mislabel_caught": true,
+  "easy_embedded_nonzero": {
+   "archive-pair": true,
+   "meadow": true,
+   "projective": true,
+   "unit": true,
+   "wheel": true
+  }
+ },
+ "fields": {
+  "2": {
+   "archive-pair": {
+    "a_over_0": [
+     "(0, 0)",
+     "(0, 1)"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 4,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.0625,
+      "delta_universal": 0.235294,
+      "instances_kept": 60,
+      "instances_total": 64,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.2,
+      "delta_universal": 0.571429,
+      "instances_kept": 16,
+      "instances_total": 20,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 2,
+     "full_distinctness": true,
+     "image": [
+      "(0, 0)",
+      "(0, 1)"
+     ],
+     "image_size": 2,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.080357,
+      "delta_universal": 0.294118,
+      "instances_kept": 309,
+      "instances_total": 336,
+      "universal_kept": 12,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.3375,
+      "delta_universal": 0.714286,
+      "instances_kept": 53,
+      "instances_total": 80,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 64,
+       "total": 64,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 64,
+       "total": 64,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 9,
+       "total": 16,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 64,
+       "total": 64,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 12,
+       "total": 20,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 9,
+       "total": 16,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 4,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 256,
+      "instances_total": 256,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "(0, 0)",
+      "(0, 1)",
+      "(1, 0)",
+      "(1, 1)"
+     ],
+     "1": []
+    }
+   },
+   "meadow": {
+    "a_over_0": [
+     "0",
+     "0"
+    ],
+    "a_over_0_distinct": 1,
+    "carrier_size": 2,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.046875,
+      "delta_universal": 0.176471,
+      "instances_kept": 61,
+      "instances_total": 64,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.15,
+      "delta_universal": 0.428571,
+      "instances_kept": 17,
+      "instances_total": 20,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 1,
+     "distinct_denominator": 2,
+     "full_distinctness": false,
+     "image": [
+      "0"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.046875,
+      "delta_universal": 0.176471,
+      "instances_kept": 61,
+      "instances_total": 64,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.15,
+      "delta_universal": 0.428571,
+      "instances_kept": 17,
+      "instances_total": 20,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1"
+     ],
+     "1": []
+    }
+   },
+   "projective": {
+    "a_over_0": [
+     "None",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 3,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.09375,
+      "delta_universal": 0.235294,
+      "instances_kept": 58,
+      "instances_total": 64,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.3,
+      "delta_universal": 0.571429,
+      "instances_kept": 14,
+      "instances_total": 20,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 2,
+     "full_distinctness": true,
+     "image": [
+      "inf"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 2,
+     "single_carrier": false,
+     "undefined_count": 1
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.359756,
+      "delta_universal": 0.764706,
+      "instances_kept": 105,
+      "instances_total": 164,
+      "universal_kept": 4,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.418605,
+      "delta_universal": 0.714286,
+      "instances_kept": 25,
+      "instances_total": 43,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 20,
+       "total": 27,
+       "universal": false
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 8,
+       "total": 10,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 8,
+       "total": 9,
+       "universal": false
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 12,
+       "total": 27,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 15,
+       "total": 27,
+       "universal": false
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 5,
+       "total": 7,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.338843,
+      "delta_universal": 0.8,
+      "instances_kept": 80,
+      "instances_total": 121,
+      "universal_kept": 2,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1"
+     ],
+     "1": []
+    }
+   },
+   "unit": {
+    "a_over_0": [
+     "0",
+     "1"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 2,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.0625,
+      "delta_universal": 0.235294,
+      "instances_kept": 60,
+      "instances_total": 64,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.2,
+      "delta_universal": 0.571429,
+      "instances_kept": 16,
+      "instances_total": 20,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": false,
+     "distinct": 2,
+     "distinct_denominator": 2,
+     "full_distinctness": true,
+     "image": [
+      "0",
+      "1"
+     ],
+     "image_size": 2,
+     "overlap_count": 1,
+     "overlap_with_embedded_nonzero": [
+      "1"
+     ],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.0625,
+      "delta_universal": 0.235294,
+      "instances_kept": 60,
+      "instances_total": 64,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.2,
+      "delta_universal": 0.571429,
+      "instances_kept": 16,
+      "instances_total": 20,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1"
+     ],
+     "1": []
+    }
+   },
+   "wheel": {
+    "a_over_0": [
+     "bot",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 4,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.078125,
+      "delta_universal": 0.176471,
+      "instances_kept": 59,
+      "instances_total": 64,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.25,
+      "delta_universal": 0.428571,
+      "instances_kept": 15,
+      "instances_total": 20,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 2,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 2,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 44,
+      "instances_total": 44,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 2,
+     "full_distinctness": true,
+     "image": [
+      "bot",
+      "inf"
+     ],
+     "image_size": 2,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 6,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.175,
+      "delta_universal": 0.470588,
+      "instances_kept": 297,
+      "instances_total": 360,
+      "universal_kept": 9,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.420455,
+      "delta_universal": 0.571429,
+      "instances_kept": 51,
+      "instances_total": 88,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 64,
+       "total": 64,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 16,
+       "total": 32,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 58,
+       "total": 64,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 16,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 64,
+       "total": 64,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 12,
+       "total": 28,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 16,
+       "total": 16,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 16,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 1,
+       "total": 4,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.095588,
+      "delta_universal": 0.4,
+      "instances_kept": 246,
+      "instances_total": 272,
+      "universal_kept": 6,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1"
+     ],
+     "1": []
+    }
+   }
+  },
+  "3": {
+   "archive-pair": {
+    "a_over_0": [
+     "(0, 0)",
+     "(0, 1)",
+     "(0, 2)"
+    ],
+    "a_over_0_distinct": 3,
+    "carrier_size": 9,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.036364,
+      "delta_universal": 0.235294,
+      "instances_kept": 159,
+      "instances_total": 165,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.133333,
+      "delta_universal": 0.571429,
+      "instances_kept": 39,
+      "instances_total": 45,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 3,
+     "distinct_denominator": 3,
+     "full_distinctness": true,
+     "image": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)"
+     ],
+     "image_size": 3,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.049844,
+      "delta_universal": 0.294118,
+      "instances_kept": 2745,
+      "instances_total": 2889,
+      "universal_kept": 12,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.340426,
+      "delta_universal": 0.714286,
+      "instances_kept": 279,
+      "instances_total": 423,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 729,
+       "total": 729,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 729,
+       "total": 729,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 49,
+       "total": 81,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 729,
+       "total": 729,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 72,
+       "total": 144,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 18,
+       "total": 18,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 49,
+       "total": 81,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 9,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 2466,
+      "instances_total": 2466,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)",
+      "(1, 0)",
+      "(1, 1)",
+      "(1, 2)",
+      "(2, 0)",
+      "(2, 1)",
+      "(2, 2)"
+     ],
+     "1": [],
+     "2": []
+    }
+   },
+   "meadow": {
+    "a_over_0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "a_over_0_distinct": 1,
+    "carrier_size": 3,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.030303,
+      "delta_universal": 0.176471,
+      "instances_kept": 160,
+      "instances_total": 165,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.111111,
+      "delta_universal": 0.428571,
+      "instances_kept": 40,
+      "instances_total": 45,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 1,
+     "distinct_denominator": 3,
+     "full_distinctness": false,
+     "image": [
+      "0"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.030303,
+      "delta_universal": 0.176471,
+      "instances_kept": 160,
+      "instances_total": 165,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.111111,
+      "delta_universal": 0.428571,
+      "instances_kept": 40,
+      "instances_total": 45,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2"
+     ],
+     "1": [],
+     "2": []
+    }
+   },
+   "projective": {
+    "a_over_0": [
+     "None",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 4,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.048485,
+      "delta_universal": 0.235294,
+      "instances_kept": 157,
+      "instances_total": 165,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.177778,
+      "delta_universal": 0.571429,
+      "instances_kept": 37,
+      "instances_total": 45,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 8,
+       "total": 9,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 3,
+     "full_distinctness": false,
+     "image": [
+      "inf"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 2,
+     "single_carrier": false,
+     "undefined_count": 1
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.263158,
+      "delta_universal": 0.764706,
+      "instances_kept": 252,
+      "instances_total": 342,
+      "universal_kept": 4,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.320988,
+      "delta_universal": 0.714286,
+      "instances_kept": 55,
+      "instances_total": 81,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 54,
+       "total": 64,
+       "universal": false
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 15,
+       "total": 21,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 15,
+       "total": 16,
+       "universal": false
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 39,
+       "total": 64,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 8,
+       "total": 16,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 14,
+       "total": 16,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 46,
+       "total": 64,
+       "universal": false
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 11,
+       "total": 17,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 14,
+       "total": 16,
+       "universal": false
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 8,
+       "total": 16,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 4,
+       "total": 4,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 4,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 4,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.245211,
+      "delta_universal": 0.8,
+      "instances_kept": 197,
+      "instances_total": 261,
+      "universal_kept": 2,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2"
+     ],
+     "1": [],
+     "2": []
+    }
+   },
+   "unit": {
+    "a_over_0": [
+     "0",
+     "1",
+     "2"
+    ],
+    "a_over_0_distinct": 3,
+    "carrier_size": 3,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.036364,
+      "delta_universal": 0.235294,
+      "instances_kept": 159,
+      "instances_total": 165,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.133333,
+      "delta_universal": 0.571429,
+      "instances_kept": 39,
+      "instances_total": 45,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": false,
+     "distinct": 3,
+     "distinct_denominator": 3,
+     "full_distinctness": true,
+     "image": [
+      "0",
+      "1",
+      "2"
+     ],
+     "image_size": 3,
+     "overlap_count": 2,
+     "overlap_with_embedded_nonzero": [
+      "1",
+      "2"
+     ],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.036364,
+      "delta_universal": 0.235294,
+      "instances_kept": 159,
+      "instances_total": 165,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.133333,
+      "delta_universal": 0.571429,
+      "instances_kept": 39,
+      "instances_total": 45,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2"
+     ],
+     "1": [],
+     "2": []
+    }
+   },
+   "wheel": {
+    "a_over_0": [
+     "bot",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 5,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.042424,
+      "delta_universal": 0.176471,
+      "instances_kept": 158,
+      "instances_total": 165,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.155556,
+      "delta_universal": 0.428571,
+      "instances_kept": 38,
+      "instances_total": 45,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 27,
+       "total": 27,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 3,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 3,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 120,
+      "instances_total": 120,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 3,
+     "full_distinctness": false,
+     "image": [
+      "bot",
+      "inf"
+     ],
+     "image_size": 2,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 6,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.154446,
+      "delta_universal": 0.470588,
+      "instances_kept": 542,
+      "instances_total": 641,
+      "universal_kept": 9,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.384615,
+      "delta_universal": 0.571429,
+      "instances_kept": 88,
+      "instances_total": 143,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 53,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 113,
+       "total": 125,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 13,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 48,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 10,
+       "total": 10,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 13,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 2,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 3,
+       "total": 5,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 3,
+       "total": 5,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.088353,
+      "delta_universal": 0.4,
+      "instances_kept": 454,
+      "instances_total": 498,
+      "universal_kept": 6,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2"
+     ],
+     "1": [],
+     "2": []
+    }
+   }
+  },
+  "5": {
+   "archive-pair": {
+    "a_over_0": [
+     "(0, 0)",
+     "(0, 1)",
+     "(0, 2)",
+     "(0, 3)",
+     "(0, 4)"
+    ],
+    "a_over_0_distinct": 5,
+    "carrier_size": 25,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.016807,
+      "delta_universal": 0.235294,
+      "instances_kept": 585,
+      "instances_total": 595,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.08,
+      "delta_universal": 0.571429,
+      "instances_kept": 115,
+      "instances_total": 125,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 5,
+     "distinct_denominator": 5,
+     "full_distinctness": true,
+     "image": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)",
+      "(0, 3)",
+      "(0, 4)"
+     ],
+     "image_size": 5,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.022611,
+      "delta_universal": 0.294118,
+      "instances_kept": 51093,
+      "instances_total": 52275,
+      "universal_kept": 12,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.345109,
+      "delta_universal": 0.714286,
+      "instances_kept": 2243,
+      "instances_total": 3425,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 15625,
+       "total": 15625,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 625,
+       "total": 625,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 625,
+       "total": 625,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 15625,
+       "total": 15625,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 441,
+       "total": 625,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 625,
+       "total": 625,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 15625,
+       "total": 15625,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 600,
+       "total": 1400,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 100,
+       "total": 100,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 625,
+       "total": 625,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 441,
+       "total": 625,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 20,
+       "total": 25,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 16,
+       "total": 25,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 48850,
+      "instances_total": 48850,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)",
+      "(0, 3)",
+      "(0, 4)",
+      "(1, 0)",
+      "(1, 1)",
+      "(1, 2)",
+      "(1, 3)",
+      "(1, 4)",
+      "(2, 0)",
+      "(2, 1)",
+      "(2, 2)",
+      "(2, 3)",
+      "(2, 4)",
+      "(3, 0)",
+      "(3, 1)",
+      "(3, 2)",
+      "(3, 3)",
+      "(3, 4)",
+      "(4, 0)",
+      "(4, 1)",
+      "(4, 2)",
+      "(4, 3)",
+      "(4, 4)"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": []
+    }
+   },
+   "meadow": {
+    "a_over_0": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "a_over_0_distinct": 1,
+    "carrier_size": 5,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.015126,
+      "delta_universal": 0.176471,
+      "instances_kept": 586,
+      "instances_total": 595,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.072,
+      "delta_universal": 0.428571,
+      "instances_kept": 116,
+      "instances_total": 125,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 1,
+     "distinct_denominator": 5,
+     "full_distinctness": false,
+     "image": [
+      "0"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.015126,
+      "delta_universal": 0.176471,
+      "instances_kept": 586,
+      "instances_total": 595,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.072,
+      "delta_universal": 0.428571,
+      "instances_kept": 116,
+      "instances_total": 125,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": []
+    }
+   },
+   "projective": {
+    "a_over_0": [
+     "None",
+     "inf",
+     "inf",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 6,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.020168,
+      "delta_universal": 0.235294,
+      "instances_kept": 583,
+      "instances_total": 595,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.096,
+      "delta_universal": 0.571429,
+      "instances_kept": 113,
+      "instances_total": 125,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 20,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 24,
+       "total": 25,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 20,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 5,
+     "full_distinctness": false,
+     "image": [
+      "inf"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 2,
+     "single_carrier": false,
+     "undefined_count": 1
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.171371,
+      "delta_universal": 0.764706,
+      "instances_kept": 822,
+      "instances_total": 992,
+      "universal_kept": 4,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.248705,
+      "delta_universal": 0.714286,
+      "instances_kept": 145,
+      "instances_total": 193,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 200,
+       "total": 216,
+       "universal": false
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 35,
+       "total": 55,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 35,
+       "total": 36,
+       "universal": false
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 165,
+       "total": 216,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 24,
+       "total": 36,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 34,
+       "total": 36,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 186,
+       "total": 216,
+       "universal": false
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 29,
+       "total": 49,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 24,
+       "total": 24,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 34,
+       "total": 36,
+       "universal": false
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 24,
+       "total": 36,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 6,
+       "total": 6,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 6,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 6,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 6,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.152691,
+      "delta_universal": 0.8,
+      "instances_kept": 677,
+      "instances_total": 799,
+      "universal_kept": 2,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": []
+    }
+   },
+   "unit": {
+    "a_over_0": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a_over_0_distinct": 5,
+    "carrier_size": 5,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.016807,
+      "delta_universal": 0.235294,
+      "instances_kept": 585,
+      "instances_total": 595,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.08,
+      "delta_universal": 0.571429,
+      "instances_kept": 115,
+      "instances_total": 125,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": false,
+     "distinct": 5,
+     "distinct_denominator": 5,
+     "full_distinctness": true,
+     "image": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "image_size": 5,
+     "overlap_count": 4,
+     "overlap_with_embedded_nonzero": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.016807,
+      "delta_universal": 0.235294,
+      "instances_kept": 585,
+      "instances_total": 595,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.08,
+      "delta_universal": 0.571429,
+      "instances_kept": 115,
+      "instances_total": 125,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 21,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": []
+    }
+   },
+   "wheel": {
+    "a_over_0": [
+     "bot",
+     "inf",
+     "inf",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 7,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.018487,
+      "delta_universal": 0.176471,
+      "instances_kept": 584,
+      "instances_total": 595,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.088,
+      "delta_universal": 0.428571,
+      "instances_kept": 114,
+      "instances_total": 125,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 20,
+       "total": 25,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 125,
+       "total": 125,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 20,
+       "total": 20,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 25,
+       "total": 25,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 20,
+       "total": 25,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 5,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 5,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 470,
+      "instances_total": 470,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 5,
+     "full_distinctness": false,
+     "image": [
+      "bot",
+      "inf"
+     ],
+     "image_size": 2,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 6,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.128599,
+      "delta_universal": 0.470588,
+      "instances_kept": 1362,
+      "instances_total": 1563,
+      "universal_kept": 9,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.349153,
+      "delta_universal": 0.571429,
+      "instances_kept": 192,
+      "instances_total": 295,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 113,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 313,
+       "total": 343,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 31,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 106,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 28,
+       "total": 28,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 31,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 4,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 5,
+       "total": 7,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 5,
+       "total": 7,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.077287,
+      "delta_universal": 0.4,
+      "instances_kept": 1170,
+      "instances_total": 1268,
+      "universal_kept": 6,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": []
+    }
+   }
+  },
+  "7": {
+   "archive-pair": {
+    "a_over_0": [
+     "(0, 0)",
+     "(0, 1)",
+     "(0, 2)",
+     "(0, 3)",
+     "(0, 4)",
+     "(0, 5)",
+     "(0, 6)"
+    ],
+    "a_over_0_distinct": 7,
+    "carrier_size": 49,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.009662,
+      "delta_universal": 0.235294,
+      "instances_kept": 1435,
+      "instances_total": 1449,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.057143,
+      "delta_universal": 0.571429,
+      "instances_kept": 231,
+      "instances_total": 245,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 7,
+     "distinct_denominator": 7,
+     "full_distinctness": true,
+     "image": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)",
+      "(0, 3)",
+      "(0, 4)",
+      "(0, 5)",
+      "(0, 6)"
+     ],
+     "image_size": 7,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.012444,
+      "delta_universal": 0.294118,
+      "instances_kept": 369169,
+      "instances_total": 373821,
+      "universal_kept": 12,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.345232,
+      "delta_universal": 0.714286,
+      "instances_kept": 8823,
+      "instances_total": 13475,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 117649,
+       "total": 117649,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 2401,
+       "total": 2401,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 2401,
+       "total": 2401,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 117649,
+       "total": 117649,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 1849,
+       "total": 2401,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 2401,
+       "total": 2401,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 117649,
+       "total": 117649,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 2352,
+       "total": 5880,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 294,
+       "total": 294,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 2401,
+       "total": 2401,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 1849,
+       "total": 2401,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 42,
+       "total": 49,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 36,
+       "total": 49,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 360346,
+      "instances_total": 360346,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "(0, 0)",
+      "(0, 1)",
+      "(0, 2)",
+      "(0, 3)",
+      "(0, 4)",
+      "(0, 5)",
+      "(0, 6)",
+      "(1, 0)",
+      "(1, 1)",
+      "(1, 2)",
+      "(1, 3)",
+      "(1, 4)",
+      "(1, 5)",
+      "(1, 6)",
+      "(2, 0)",
+      "(2, 1)",
+      "(2, 2)",
+      "(2, 3)",
+      "(2, 4)",
+      "(2, 5)",
+      "(2, 6)",
+      "(3, 0)",
+      "(3, 1)",
+      "(3, 2)",
+      "(3, 3)",
+      "(3, 4)",
+      "(3, 5)",
+      "(3, 6)",
+      "(4, 0)",
+      "(4, 1)",
+      "(4, 2)",
+      "(4, 3)",
+      "(4, 4)",
+      "(4, 5)",
+      "(4, 6)",
+      "(5, 0)",
+      "(5, 1)",
+      "(5, 2)",
+      "(5, 3)",
+      "(5, 4)",
+      "(5, 5)",
+      "(5, 6)",
+      "(6, 0)",
+      "(6, 1)",
+      "(6, 2)",
+      "(6, 3)",
+      "(6, 4)",
+      "(6, 5)",
+      "(6, 6)"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": []
+    }
+   },
+   "meadow": {
+    "a_over_0": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "a_over_0_distinct": 1,
+    "carrier_size": 7,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.008972,
+      "delta_universal": 0.176471,
+      "instances_kept": 1436,
+      "instances_total": 1449,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.053061,
+      "delta_universal": 0.428571,
+      "instances_kept": 232,
+      "instances_total": 245,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 1,
+     "distinct_denominator": 7,
+     "full_distinctness": false,
+     "image": [
+      "0"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.008972,
+      "delta_universal": 0.176471,
+      "instances_kept": 1436,
+      "instances_total": 1449,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.053061,
+      "delta_universal": 0.428571,
+      "instances_kept": 232,
+      "instances_total": 245,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": []
+    }
+   },
+   "projective": {
+    "a_over_0": [
+     "None",
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 8,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.011042,
+      "delta_universal": 0.235294,
+      "instances_kept": 1433,
+      "instances_total": 1449,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.065306,
+      "delta_universal": 0.571429,
+      "instances_kept": 229,
+      "instances_total": 245,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 42,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 48,
+       "total": 49,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 42,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 7,
+     "full_distinctness": false,
+     "image": [
+      "inf"
+     ],
+     "image_size": 1,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 2,
+     "single_carrier": false,
+     "undefined_count": 1
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.127205,
+      "delta_universal": 0.764706,
+      "instances_kept": 1880,
+      "instances_total": 2154,
+      "universal_kept": 4,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.220963,
+      "delta_universal": 0.714286,
+      "instances_kept": 275,
+      "instances_total": 353,
+      "universal_kept": 2,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 490,
+       "total": 512,
+       "universal": false
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 63,
+       "total": 105,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 63,
+       "total": 64,
+       "universal": false
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 427,
+       "total": 512,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 48,
+       "total": 64,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 62,
+       "total": 64,
+       "universal": false
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 470,
+       "total": 512,
+       "universal": false
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 55,
+       "total": 97,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 48,
+       "total": 48,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 62,
+       "total": 64,
+       "universal": false
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 48,
+       "total": 64,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 8,
+       "total": 8,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 8,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 8,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 8,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.108828,
+      "delta_universal": 0.8,
+      "instances_kept": 1605,
+      "instances_total": 1801,
+      "universal_kept": 2,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": []
+    }
+   },
+   "unit": {
+    "a_over_0": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "a_over_0_distinct": 7,
+    "carrier_size": 7,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.009662,
+      "delta_universal": 0.235294,
+      "instances_kept": 1435,
+      "instances_total": 1449,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.057143,
+      "delta_universal": 0.571429,
+      "instances_kept": 231,
+      "instances_total": 245,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": false,
+     "distinct": 7,
+     "distinct_denominator": 7,
+     "full_distinctness": true,
+     "image": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "image_size": 7,
+     "overlap_count": 6,
+     "overlap_with_embedded_nonzero": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "ring_universal_kept": 10,
+     "single_carrier": true,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.009662,
+      "delta_universal": 0.235294,
+      "instances_kept": 1435,
+      "instances_total": 1449,
+      "universal_kept": 13,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.057143,
+      "delta_universal": 0.571429,
+      "instances_kept": 231,
+      "instances_total": 245,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 43,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": []
+    }
+   },
+   "wheel": {
+    "a_over_0": [
+     "bot",
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     "inf"
+    ],
+    "a_over_0_distinct": 2,
+    "carrier_size": 9,
+    "embedded": {
+     "all": {
+      "delta_instances": 0.010352,
+      "delta_universal": 0.176471,
+      "instances_kept": 1434,
+      "instances_total": 1449,
+      "universal_kept": 14,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.061224,
+      "delta_universal": 0.428571,
+      "instances_kept": 230,
+      "instances_total": 245,
+      "universal_kept": 4,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 42,
+       "total": 49,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 343,
+       "total": 343,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 42,
+       "total": 42,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 49,
+       "total": 49,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 42,
+       "total": 49,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 7,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 7,
+       "universal": true
+      }
+     },
+     "ring": {
+      "delta_instances": 0.0,
+      "delta_universal": 0.0,
+      "instances_kept": 1204,
+      "instances_total": 1204,
+      "universal_kept": 10,
+      "universal_total": 10
+     }
+    },
+    "marker": {
+     "carries_marker": true,
+     "distinct": 2,
+     "distinct_denominator": 7,
+     "full_distinctness": false,
+     "image": [
+      "bot",
+      "inf"
+     ],
+     "image_size": 2,
+     "overlap_count": 0,
+     "overlap_with_embedded_nonzero": [],
+     "ring_universal_kept": 6,
+     "single_carrier": false,
+     "undefined_count": 0
+    },
+    "v_match": true,
+    "whole": {
+     "all": {
+      "delta_instances": 0.111183,
+      "delta_universal": 0.470588,
+      "instances_kept": 2742,
+      "instances_total": 3085,
+      "universal_kept": 9,
+      "universal_total": 17
+     },
+     "division": {
+      "delta_instances": 0.332008,
+      "delta_universal": 0.571429,
+      "instances_kept": 336,
+      "instances_total": 503,
+      "universal_kept": 3,
+      "universal_total": 7
+     },
+     "identities": {
+      "add_assoc": {
+       "core": "ring",
+       "kept": 729,
+       "total": 729,
+       "universal": true
+      },
+      "add_cancellation": {
+       "core": "ring",
+       "kept": 81,
+       "total": 197,
+       "universal": false
+      },
+      "add_comm": {
+       "core": "ring",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "add_identity": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "distributivity": {
+       "core": "ring",
+       "kept": 673,
+       "total": 729,
+       "universal": false
+      },
+      "division_inverse": {
+       "core": "division",
+       "kept": 57,
+       "total": 81,
+       "universal": false
+      },
+      "division_total": {
+       "core": "division",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "mul_assoc": {
+       "core": "ring",
+       "kept": 729,
+       "total": 729,
+       "universal": true
+      },
+      "mul_cancellation_arbitrary": {
+       "core": "division",
+       "kept": 72,
+       "total": 188,
+       "universal": false
+      },
+      "mul_cancellation_embedded": {
+       "core": "division",
+       "kept": 54,
+       "total": 54,
+       "universal": true
+      },
+      "mul_comm": {
+       "core": "ring",
+       "kept": 81,
+       "total": 81,
+       "universal": true
+      },
+      "mul_div_cancel": {
+       "core": "division",
+       "kept": 57,
+       "total": 81,
+       "universal": false
+      },
+      "mul_identity": {
+       "core": "ring",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "reciprocal_involution": {
+       "core": "division",
+       "kept": 9,
+       "total": 9,
+       "universal": true
+      },
+      "self_division": {
+       "core": "division",
+       "kept": 6,
+       "total": 9,
+       "universal": false
+      },
+      "self_subtraction": {
+       "core": "ring",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      },
+      "zero_annihilation": {
+       "core": "ring",
+       "kept": 7,
+       "total": 9,
+       "universal": false
+      }
+     },
+     "ring": {
+      "delta_instances": 0.068164,
+      "delta_universal": 0.4,
+      "instances_kept": 2406,
+      "instances_total": 2582,
+      "universal_kept": 6,
+      "universal_total": 10
+     }
+    },
+    "zero_times_x_solutions": {
+     "0": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": []
+    }
+   }
+  }
+ }
+}

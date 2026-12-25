@@ -1,0 +1,48 @@
+{
+  "labeller-a": {
+    "google": {
+      "total": 8,
+      "measured": 0,
+      "defined": 6,
+      "claimed": 2,
+      "delta": 0.25
+    },
+    "cook": {
+      "total": 91,
+      "measured": 0,
+      "defined": 61,
+      "claimed": 30,
+      "delta": 0.32967032967032966
+    },
+    "natarajan-vidick": {
+      "total": 102,
+      "measured": 0,
+      "defined": 43,
+      "claimed": 59,
+      "delta": 0.5784313725490197
+    }
+  },
+  "labeller-b": {
+    "google": {
+      "total": 8,
+      "measured": 0,
+      "defined": 5,
+      "claimed": 3,
+      "delta": 0.375
+    },
+    "cook": {
+      "total": 66,
+      "measured": 0,
+      "defined": 41,
+      "claimed": 25,
+      "delta": 0.3787878787878788
+    },
+    "natarajan-vidick": {
+      "total": 117,
+      "measured": 0,
+      "defined": 39,
+      "claimed": 78,
+      "delta": 0.6666666666666666
+    }
+  }
+}

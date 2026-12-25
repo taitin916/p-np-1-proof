@@ -1,0 +1,202 @@
+paper,claim_id,location,claim_paraphrase,mark,rationale
+google_pvsnp_lean,G001,doc header,P is subset of NP,claimed,"Asserted in header; no derivation in file, P/NP imported"
+google_pvsnp_lean,G002,doc header,Separating P and NP requires a binary language in NP no deterministic poly-time machine decides,defined,Unfolding of class definitions / scope stipulation
+google_pvsnp_lean,G003,doc header,For such a language a poly-time verifier accepts exactly positive instances given suitable certificate of polynomially bounded length,defined,Definition of NP membership as stipulated
+google_pvsnp_lean,G004,doc header,Verifier takes a pair of binary strings,defined,Stipulated setup/definition
+google_pvsnp_lean,G005,doc header,Encoded pair for input length n certificate length m has length 6n+3m+1,claimed,Numeric formula imported by citing external lemma name; no derivation in file
+google_pvsnp_lean,G006,P_ne_NP doc+theorem,"P != NP, stated as conjecture / research open, proved by sorry",defined,Declared conjecture labelled research open; not asserted as established
+google_pvsnp_lean,G007,p_ne_np_of_unary_verifier doc,Existence of the unary verifier is an assumption not a conclusion of diagonalization,defined,Declared scope/assumption limit
+google_pvsnp_lean,G008,theorem p_ne_np_of_unary_verifier,If E covers all P languages and poly-time R recognises diagonal rejections with witnesses <= unary input length then P != NP,defined,Conditional theorem with proof presented in file
+cook1971,C001,Summary/Sec1,Any poly-time nondeterministic recognition problem reduces (oracle sense) to tautology / DNF tautologies (Theorem 1),defined,Theorem with proof presented in text; summary is repetition counted once
+cook1971,C002,Summary,Reduced roughly means deterministic poly-time given oracle for second problem,defined,Stipulative gloss of definition
+cook1971,C003,Summary/Sec1,Polynomial degrees of difficulty defined from reducibility; deg/equivalence class,defined,Definition
+cook1971,C004,Summary/Thm2,Tautologyhood has same polynomial degree as subgraph isomorphism problem,defined,Part of Theorem 2 proved in text; repetition counted once
+cook1971,C005,Summary,Other examples discussed,defined,Scope statement about paper contents
+cook1971,C006,Summary/Sec3,Method of measuring complexity of predicate-calculus proof procedures introduced,defined,Definition/method stipulated in Sec 3
+cook1971,C007,Intro,Set of strings means strings on some fixed large finite alphabet Sigma,defined,Stipulation
+cook1971,C008,Intro,Sigma large enough to include symbols for all sets described,defined,Declared assumption/scope
+cook1971,C009,Intro,All Turing machines deterministic recognition devices unless contrary stated,defined,Stipulation
+cook1971,C010,Sec1,Propositional formulas written as strings on Sigma; atoms are Sigma member plus binary number,defined,Fixed formalism stipulation
+cook1971,C011,Sec1,Formula of length n can only have about n/log n distinct function/predicate symbols,defined,Arithmetic on the stipulated encoding
+cook1971,C012,Sec1,Connectives are and/or/not,defined,Stipulation
+cook1971,C013,Sec1,Set of tautologies is a recursive set of strings,claimed,Asserted without derivation in text
+cook1971,C014,Sec1,No good lower bound on tautology recognition times provided here,defined,Declared scope limit
+cook1971,C015,Sec1,Theorem 1 gives evidence tautologies difficult since many apparently difficult problems reduce to it,claimed,General interpretive assertion; difficulty of other problems not established
+cook1971,C016,Sec1,Query machines are like Turing machines with oracles in [1],claimed,"External model imported by citation, relied on for definition"
+cook1971,C017,Sec1,"Query machine / T-computation definition (query tape, query/yes/no states, oracle answers membership)",defined,Definition
+cook1971,C018,Sec1,S P-reducible to T iff query machine and polynomial bound halting/acceptance iff in S,defined,Definition
+cook1971,C019,Sec1,P-reducibility is transitive,claimed,Asserted as not hard to see; no derivation presented
+cook1971,C020,Sec1,Relation E of mutual P-reducibility is an equivalence relation,claimed,Asserted without derivation (depends on unproved transitivity)
+cook1971,C021,Sec1,deg(S) denotes equivalence class / polynomial degree of S,defined,Definition/notation stipulation
+cook1971,C022,Sec1,L* = deg({0}); L* is class of sets recognizable in polynomial time,defined,Definition plus unfolding; second clause definitional
+cook1971,C023,Sec1,L* discussed in [2] p5 and is string analog of Cobham class L [3],claimed,External results/analogy imported without derivation
+cook1971,C024,Sec1 def1,Subgraph problem and {subgraph pairs} encoding via adjacency matrices separated by stars,defined,Definition/encoding stipulation
+cook1971,C025,Sec1 def2,{isomorphic graph pairs} set defined by graph isomorphism,defined,Definition
+cook1971,C026,Sec1 def3,{Primes} is set of binary notations for primes,defined,Definition
+cook1971,C027,Sec1 def4,{DNF tautologies} defined,defined,Definition
+cook1971,C028,Sec1 def5,D3 defined: DNF tautologies each disjunct at most three conjuncts,defined,Definition
+cook1971,C029,Corollary Thm1,Each of sets 1)-5) is P-reducible to {DNF tautologies},defined,Corollary with reason given in text
+cook1971,C030,Corollary justification,Each such set or its complement is accepted in poly time by some nondeterministic TM,claimed,Asserted without constructions/derivation for the five sets
+cook1971,C031,Proof Thm1,Negation of CNF A(w) easily put in DNF by De Morgan; tautology iff w not in S,defined,Derivation step from definitions within presented proof (standalone equivalence)
+cook1971,C032,Proof Thm1,May assume M one-tape infinite right with leftmost square,defined,Declared wlog assumption in proof
+cook1971,C033,Proof Thm1,In T=Q(n) steps no tape square beyond T is scanned,defined,Arithmetic/consequence of step bound in proof
+cook1971,C034,Proof Thm1,Proposition symbols P/Q/S intended meanings; A(w)=B..I in CNF with clauses asserting scan/symbol/state/initial/update/acceptance,defined,"Construction definitions within presented proof, counted as one construction claim"
+cook1971,C035,Proof Thm1,Machine modified to continue trivially after accepting so A(w) satisfied,defined,Stipulated modification in proof
+cook1971,C036,Theorem 2,"{tautologies},{DNF tautologies},D3,{subgraph pairs} pairwise P-reducible, same degree",defined,Theorem with proof presented
+cook1971,C037,Remark Thm2,Authors have not been able to add {primes} or {isomorphic graph pairs} to list,defined,Declared scope/status of authors work
+cook1971,C038,Remark Thm2,Showing tautologies P-reducible to primes would seem to require deep number theory,claimed,General conjectural assertion without derivation; not labelled formal conjecture
+cook1971,C039,Remark Thm2,Showing reducibility to isomorphic graph pairs would probably upset Corneil conjecture [4] from which he deduces GI in poly time,claimed,External conjecture/deduction imported without derivation
+cook1971,C040,Remark Thm2,"From Davis-Putnam [5], D2 is in L*",claimed,External procedure/result imported; no derivation in text
+cook1971,C041,Remark Thm2,Hence D2 cannot be added to Thm2 list unless all listed sets in L*,defined,Logical consequence of preceding claim and definitions
+cook1971,C042,Proof Thm2,{DNF tautologies} obviously P-reducible to {tautologies},defined,Immediate from set inclusion/definition
+cook1971,C043,Proof Thm2,"DNF-to-D3 splitting equivalence A tautology iff A0 tautology, process terminates poly-time",defined,Derivation presented in proof
+cook1971,C044,Proof Thm2,D3-to-subgraph construction: falsifying assignment iff suitable homomorphism; modified graphs force form; poly-time; G1 embeds iff A not in D3,defined,"Construction/equivalence presented in proof, one standalone claim"
+cook1971,C045,Sec2,Thm1+corollary give strong evidence tautology determination not easy even in DNF,claimed,Interpretive general assertion beyond proved reducibilities
+cook1971,C046,Sec2,Thms1-2 suggest fruitless to search poly decision procedure for subgraph problem,claimed,General heuristic assertion without derivation
+cook1971,C047,Sec2,Success would bring poly procedures to many other apparently intractable problems,defined,"Conditional consequence of reducibilities (intractability gloss aside, implication derived)"
+cook1971,C048,Sec2,Same remark applies to any combinatorial problem to which tautologies P-reducible,defined,Conditional consequence of definitions/theorems
+cook1971,C049,Sec2,Theorems suggest tautologies good candidate for interesting set not in L*; worth effort to prove conjecture,defined,Declared conjecture/opinion labelled as conjecture
+cook1971,C050,Sec2,Such a proof would be major breakthrough in complexity theory,claimed,General evaluative assertion without derivation
+cook1971,C051,Sec2,Davis-Putnam designed for CNF satisfiability; dual determines DNF tautology,claimed,External procedure property imported without derivation
+cook1971,C052,Sec2,Author not yet found examples showing Davis-Putnam (sympathetically treated) must require superpoly time,defined,Declared status/scope of author search
+cook1971,C053,Sec2,Author not found interesting upper bound for Davis-Putnam time,defined,Declared status/scope
+cook1971,C054,Sec2,Strings representing naturals/k-tuples via m-adic notation make notions apply to number sets/relations,defined,Stipulated encoding extension
+cook1971,C055,Sec2,"Relations accepted poly-time nondeterministically are precisely L+ relations (exists y<=g_k(x))R(x,y), R in L*",claimed,Asserted not hard to see; characterization not derived
+cook1971,C056,Sec2,L+ is class of extended positive rudimentary relations of Bennett [6],claimed,External identification imported
+cook1971,C057,Sec2,Removing quantifier bound in (1) makes L+ class of recursively enumerable sets,claimed,Asserted without derivation
+cook1971,C058,Sec2,If L+ analog of r.e. sets then tautologyhood analog of halting problem; tautologies complete L+ degree as halting complete r.e. degree,defined,Conditional analogy; completeness part follows Thm1 under stated if
+cook1971,C059,Sec2,Diagonal argument showing halting not recursive apparently cannot be adapted to show tautologies not in L*,claimed,General assertion about proof methods without derivation
+cook1971,C060,Sec3,"Predicate formulas represented similarly, adding quantifiers and infinite variable/function/predicate symbol lists, Sigma still finite",defined,Encoding stipulation
+cook1971,C061,Sec3,No decision procedure for predicate satisfiability,claimed,External undecidability result asserted without citation/derivation
+cook1971,C062,Sec3,Hence no recursive T bounds termination time of unsatisfiability procedure Q on all unsatisfiable A by length,defined,Derivation from preceding claim presented in text
+cook1971,C063,Sec3,Most automatic theorem provers depend on Herbrand theorem,claimed,"General empirical assertion about provers, no data"
+cook1971,C064,Sec3,Herbrand theorem: A unsatisfiable iff some conjunction of substitution instances of functional form inconsistent,claimed,External theorem imported without derivation
+cook1971,C065,Sec3,Ordering of Herbrand terms/instances by rank stipulated; greater-rank generally after lesser,defined,Stipulated ordering/normative requirement
+cook1971,C066,Sec3,phi(A) defined least k with first k instances inconsistent; undefined if satisfiable,defined,Definition
+cook1971,C067,Sec3,Procedure Q enumerating/testing instances; recursive T(k) bounds termination when |A|<=k and phi(A)<=k,defined,Construction and bound asserted as clear from construction in text
+cook1971,C068,Sec3,T(k) suggested as measure of efficiency of Q,defined,Normative proposal/definition
+cook1971,C069,Sec3,Procedures realized on single-tape machines called machines,defined,Stipulation
+cook1971,C070,Sec3,Type Q / runs within T_Q(k) definition with |A|<=log2 k condition,defined,Definition
+cook1971,C071,Sec3,Reason for log condition: with |A|<=k lower bound nearly equivalent to propositional decision lower bound; Thm3A would become obvious/trivial,claimed,General assertion without derivation
+cook1971,C072,Theorem 3A,"For any type-Q T_Q, T_Q(k)/(sqrt(k)/(log k)^2) unbounded",defined,Theorem with outline proof presented
+cook1971,C073,Theorem 3B,Exists type-Q T_Q <= k^{...} bound as stated (k(log k)^2 exponent form),defined,Theorem with outline proof presented
+cook1971,C074,Proof 3A,"Formula A(M) satisfiable iff M never halts on blank tape, along Wang [7] reduction lines",claimed,Construction imported from external proof without derivation in text
+cook1971,C075,Proof 3A,If M halts in s steps then phi(A(M)) <= s^2 (as printed),defined,Bound stated within presented outline derivation
+cook1971,C076,Proof 3A,Diagonal argument [8] p153 shows resulting fast halting verification impossible in general,claimed,External diagonal result imported by citation
+cook1971,C077,Proof 3B,Herbrand procedure formula length O(k log^2 k) given |A|<=log k,defined,Arithmetic within presented proof
+cook1971,C078,Theorem 4,If S accepted nondeterministically in 2^n and T_Q honest type Q then deterministic recognition in T_Q(K^{8^n}) for some K,defined,Theorem with proof presented
+cook1971,C079,Proof Thm4,"Modified M2 / formula A(w) length O(n) satisfiable iff M1 accepts w, similar to A(M); phi bound K(4^n)^2=K8^n",defined,Construction/bound presented in proof (similarity reference internal)
+cook1971,C080,Sec4,Large gap between Thm3A lower and 3B upper bounds,defined,Arithmetic comparison of stated bounds
+cook1971,C081,Sec4,Reasons for gap exist (intro to conditional examples),claimed,General assertion; following conditionals counted separately
+cook1971,C082,Sec4,If 3B improved to polynomial T_Q then by Thm4 nondeterministic 2^n simulated deterministically in p(2^n),defined,Conditional derivation from Thm4
+cook1971,C083,Sec4,Experience indicates deterministic simulation of nondeterministic T(n) machine requires k^{T(n)} time in general,claimed,"General empirical/heuristic assertion, no data/derivation"
+cook1971,C084,Sec4,"If 3A improved to T_Q/2^k unbounded then tautologies not in L*, else Herbrand gives smaller T_Q",defined,Conditional derivation presented
+cook1971,C085,Sec4,Such improvement in 3A would require major breakthrough,claimed,Evaluative general assertion
+cook1971,C086,Sec4,Mechanical theorem proving badly needs basis for comparing dozens of procedures in literature,claimed,General normative/empirical assertion without data
+cook1971,C087,Sec4,Performance on examples by computer good criterion but not sufficient unless practically useful,claimed,General evaluative assertion without data
+cook1971,C088,Sec4,Theoretical complexity criterion needed to reveal fundamental limitations/new goals,defined,Normative proposal
+cook1971,C089,Sec4,Suggested T_Q criterion probably too crude; multivariable alternatives may be better,defined,"Declared opinion/proposal, labelled probably/might"
+cook1971,C090,Sec4,In general not all A1..A_phi needed for contradiction,claimed,General assertion without example/derivation
+cook1971,C091,Sec4,T_Q may be crude but provides basis for discussion and hope to stimulate better measures,defined,Declared opinion/hope
+natarajan_vidick2018_retracted,N001,Abstract/Thm1/Cor16,"NP-hard to approximate within additive constant max success prob of entangled two-player game, log-length questions constant-length answers; NEXP subset MIP*(2,1) also constant answer size",claimed,"Main result asserted; derivation in Sec4 relies on imported reductions from [26] and omitted details, no complete derivation in package (repetitions counted once)"
+natarajan_vidick2018_retracted,N002,Abstract,NEXP subset MIP* first shown Ito-Vidick FOCS12 with three provers,claimed,External prior result imported
+natarajan_vidick2018_retracted,N003,Abstract/Intro,Proof based on simpler improved analysis of Raz-Safra low-degree test against two entangled provers,claimed,"Comparative/general claim; external test imported, simplicity not established"
+natarajan_vidick2018_retracted,N004,Intro,"Interactive proofs fundamental, applications to complexity/cryptography and more",claimed,General assertion without derivation/data
+natarajan_vidick2018_retracted,N005,Intro,"Classic result [19,24]: IP = PSPACE",claimed,External result imported
+natarajan_vidick2018_retracted,N006,Intro,Works culminating [3]: MIP = NEXP,claimed,External result imported
+natarajan_vidick2018_retracted,N007,Intro,"MIP=NEXP important catalyst in discovery of PCP theorem [2,1]",claimed,Historical/causal assertion imported
+natarajan_vidick2018_retracted,N008,Intro,"PCP theorem seminal, broad implications for hardness of approximation [9,12]",claimed,External/general assertion imported
+natarajan_vidick2018_retracted,N009,Intro,Efficient PCPs major role in delegated computation of space [11] or time-bounded [18] circuits,claimed,External/general assertion imported
+natarajan_vidick2018_retracted,N010,Intro,QIP = IP = PSPACE [15]; quantum verifier/messages cannot decide more than classical poly verifier,claimed,External result imported
+natarajan_vidick2018_retracted,N011,Intro,"MIP* defined: classical poly verifier, quantum provers sharing entanglement",defined,Definition
+natarajan_vidick2018_retracted,N012,Intro,QMIP* allows quantum verifier/messages; known QMIP*=MIP* [23],claimed,External equality imported (definition part alone not counted separately)
+natarajan_vidick2018_retracted,N013,Intro,"Since early QM [8]/Bell [4], entangled local measurements can generate correlations no local model/shared randomness reproduces",claimed,External physical/mathematical result imported
+natarajan_vidick2018_retracted,N014,Intro,In general quantum strategies have higher success probability than classical; can affect completeness/soundness,claimed,General assertion without derivation
+natarajan_vidick2018_retracted,N015,Intro,Only trivial lower bound on MIP* is IP since verifier can ignore a prover,defined,Derivation from definition presented
+natarajan_vidick2018_retracted,N016,Intro,No trivial upper bounds as entangled strategy size arbitrary,defined,Reasoning from definition/scope presented
+natarajan_vidick2018_retracted,N017,Intro,Cleve et al [6] first explored entanglement consequences; XOR MIP* subset PSPACE constant gap,claimed,External historical/result imported
+natarajan_vidick2018_retracted,N018,Intro,"From Hastad [12], XOR MIP = NEXP for some constant parameters",claimed,External result imported
+natarajan_vidick2018_retracted,N019,Intro,"Sequence of works limited entangled power, [14] four provers eventually MIP subset MIP* / NEXP subset MIP* with stated parameters",claimed,External results imported (garbled line but distinct imported inclusion)
+natarajan_vidick2018_retracted,N020,Intro,That proof follows Babai et al [3] NEXP subset MIP structure; main component multilinearity test soundness,claimed,External proof description imported
+natarajan_vidick2018_retracted,N021,Intro,Refined in [26]: NP-hard approximate value of three-player entangled explicit game,claimed,External result imported
+natarajan_vidick2018_retracted,N022,Intro,"[26] proof rests on plane-vs-point low-degree test [22] soundness, improvement over multilinearity",claimed,External proof/result imported
+natarajan_vidick2018_retracted,N023,Intro,"Limitation: [14,26] only apply to >=3 entangled players/provers",claimed,Assertion about external works scope imported
+natarajan_vidick2018_retracted,N024,Intro,Verifier only exchanges messages with two of three provers in those works (footnote test form),claimed,External proof description imported
+natarajan_vidick2018_retracted,N025,Intro,"Proof seems crucially require Hilbert space decompose at least three tensor factors, used in self-improvement lemma controlling error accumulation",claimed,"General assertion about external proofs, hedged seems, no derivation"
+natarajan_vidick2018_retracted,N026,Intro,"Monogamy intuition; since Toner [25] embedding two-player in three-player can limit entanglement advantage, sometimes drastically lower success",claimed,External result/general assertion imported
+natarajan_vidick2018_retracted,N027,Intro,Question whether two-prover value poly-time approximable while three-player NP-hard (posed question),defined,"Declared open question, not asserted answer"
+natarajan_vidick2018_retracted,N028,Intro,"First non-trivial hardness results for MIP*(2,1)",claimed,"Priority/general assertion dependent on main result and literature, not derived"
+natarajan_vidick2018_retracted,N029,Intro,"Best prior result hardness inverse-exponential gap [13], cannot be amplified by poly verifier e.g. parallel repetition",claimed,External result and amplification assertion imported
+natarajan_vidick2018_retracted,N030,Intro,"Theorem 1 obtained by scaling up stronger NP-hardness for two-player entangled projection games Thm15/Cor16 Sec4, succinct 3-SAT reduction standard details omitted",claimed,Derivation explicitly omitted/imported; scaling claim not derived in text
+natarajan_vidick2018_retracted,N031,Intro,Thm1 shows entanglement does not weaken two-prover one-round IP power,claimed,Interpretation dependent on underived main result
+natarajan_vidick2018_retracted,N032,Intro,Entanglement may increase complexity via completeness only achievable entangled,claimed,General assertion; example imported next
+natarajan_vidick2018_retracted,N033,Intro,Known with exponentially small gap: QMIP* contains QMAEXP [10],claimed,External result imported
+natarajan_vidick2018_retracted,N034,Intro,"Ji [16,17] improved: MIP* exponentially small gap contains NEEXP",claimed,External result imported
+natarajan_vidick2018_retracted,N035,Intro,Open whether similar phenomenon for constant gap (at that point),defined,Declared open question
+natarajan_vidick2018_retracted,N036,Intro,"Subsequent work [21] answered version affirmatively: first constant-gap QMA-hardness entangled games, randomized reductions, explicit multiplayer game",claimed,External subsequent result imported
+natarajan_vidick2018_retracted,N037,Intro,"[21] reduction yields 7 players one round; analysis uses quantum ECC framework [10,16] and relies essentially on two-player low-degree soundness",claimed,External proof description imported
+natarajan_vidick2018_retracted,N038,Intro,Main ingredient/contribution is soundness analysis plane-vs-point test two provers,defined,Scope/contribution declaration
+natarajan_vidick2018_retracted,N039,Intro,Analysis conceptually/technically simpler than [26],claimed,Comparative assertion not established
+natarajan_vidick2018_retracted,N040,Intro,"Proof relies on elementary reductions from [26], presented modularly hoping accessible/reusable",defined,Declared reliance/scope; hope labelled
+natarajan_vidick2018_retracted,N041,Sec1.1,"Plane-vs-point low-degree test recalled from [26] Fig1, essentially same as classical [22]; procedure steps",defined,Test procedure stipulated/recalled as definition for paper (external origin noted in abstract row)
+natarajan_vidick2018_retracted,N042,Sec1.1,Test symmetric so soundness may reduce to permutation-invariant state and same measurements,claimed,Reduction asserted without derivation at this point
+natarajan_vidick2018_retracted,N043,Theorem 2,"Low-degree test soundness: delta=poly(eps), q>=(dm/eps)^c, strategy success >=1-eps implies POVM approx consistent and self-consistent within delta",claimed,Proof by induction relies on three steps from [26] Sec6.3-6.5 stated unchanged/imported; no complete derivation in package
+natarajan_vidick2018_retracted,N044,Sec1.1,Thm2 extends Thm3.1 in [26] to two provers; self-consistency not explicit in [26] but follows easily from proof,claimed,External comparison/assertion without derivation
+natarajan_vidick2018_retracted,N045,Sec1.1 proof sketch,"Base case m=2 trivial single subspace, prover POVM plays role of S",defined,Derivation presented in sketch
+natarajan_vidick2018_retracted,N046,Sec1.1 steps1-3,Induction steps: hyperplane POVMs consistent; pasting k parallel subspaces; consolidation for large k yields global measurement,claimed,"Steps imported from [26] sections, asserted unchanged"
+natarajan_vidick2018_retracted,N047,Sec1.1,"Three steps remain unchanged; few places use three provers, mostly convenience easily avoided; Appendix A lists them",claimed,General assertion about external proof; appendix only two modifications
+natarajan_vidick2018_retracted,N048,Sec1.1,"Critical three-factor use controls error increase; delta-consistent induction gives O(delta^c) c<1, unmanageable polylog m",claimed,Quantitative assertion imported from [26] analysis without derivation
+natarajan_vidick2018_retracted,N049,Sec1.1,Self-improvement lemma resets error to constant baseline each induction step; called consolidation in [26],claimed,External proof role imported
+natarajan_vidick2018_retracted,N050,Sec1.1,Similar self-improvement at heart of Babai et al MIP subset NEXP; variants used outside complexity e.g. property testing,claimed,External historical/general assertion
+natarajan_vidick2018_retracted,N051,Sec1.1/Prop12,"Main technical contribution simpler self-contained proof variant of consolidation Prop5.8 [26] for two provers, via global consistency",defined,Contribution scope declaration; proposition itself counted below
+natarajan_vidick2018_retracted,N052,Sec1.1,Believe formulation/analysis (semidefinite duality) should be broad interest,defined,Declared belief/opinion
+natarajan_vidick2018_retracted,N053,Sec1.1,Procedure from PSD {Ai} identifies measurement {Ti} optimally coinciding (Lemma13 precise),defined,Pointer to lemma proved in text; repetition of Lemma13 counted there
+natarajan_vidick2018_retracted,N054,Sec1.1,Assume familiarity notation/proof structure [26]; recall notions Sec2,defined,Declared assumption/scope
+natarajan_vidick2018_retracted,N055,Sec1.1,Robust triples imply global consistency so result usable in lieu Prop5.8 [26],claimed,"Implication asserted; only equivalence discussion via Claim8/Lemma10, no full derivation"
+natarajan_vidick2018_retracted,N056,Sec1.1,Sec3 prove replacement Prop12; Thm1 scaled-down proof similar reductions [26] explained Sec4,defined,Roadmap/scope statement
+natarajan_vidick2018_retracted,N057,Sec2.1,"Notation H, L(H), inner product <A,B>_Psi without conjugation",defined,Notation stipulation
+natarajan_vidick2018_retracted,N058,Sec2.1,Approximate equality A approx_delta B defined by expected squared difference O(delta),defined,Definition
+natarajan_vidick2018_retracted,N059,Sec2.1,Expectation usually uniform; expectation vs summation clear from context,defined,Stipulation
+natarajan_vidick2018_retracted,N060,Sec2.2,Throughout bipartite permutation-invariant state; operators on finite-dim H,defined,Declared assumption/scope
+natarajan_vidick2018_retracted,N061,Definition 3,"Sub-measurement, eta-complete, measurement definitions",defined,Definitions
+natarajan_vidick2018_retracted,N062,Footnote Def3,Converse completeness zero does not necessarily hold as Psi may not full support,defined,Reasoning from definitions
+natarajan_vidick2018_retracted,N063,Definition 4,"Epsilon-self-consistent, gamma-projective, delta-consistent definitions; Mx sum",defined,Definitions (appears in [26] noted)
+natarajan_vidick2018_retracted,N064,Sec2.2,Consider function families distinct functions few intersections,defined,Scope stipulation
+natarajan_vidick2018_retracted,N065,Sec2.2,Kappa-structured reformulation of error-correcting code adapted notation,defined,Definitional gloss
+natarajan_vidick2018_retracted,N066,Definition 5,"(X,A,G) kappa-structured iff distinct g,g0 agree prob <=kappa uniform x",defined,Definition
+natarajan_vidick2018_retracted,N067,Lemma 6,Consistency properties: T delta0-self-consistent and A approx bound under kappa/eps/delta/gamma hypotheses,defined,Lemma with proof sketch presented in text
+natarajan_vidick2018_retracted,N068,Sec2.3,Low-degree analysis amounts to combining locally consistent measurements into global consistent measurement,defined,Expository restatement of goal
+natarajan_vidick2018_retracted,N069,Definition 7,"(delta,mu)-robust triple four conditions self-consistency/small intersection/stability/expansion",defined,Definition recalled from [26]
+natarajan_vidick2018_retracted,N070,Sec2.3,Only use of Def7 items3-4 for self-improvement is through [26 Claim5.3],claimed,Assertion about external proof use imported
+natarajan_vidick2018_retracted,N071,Claim 8,Robust triple implies bound (1) with delta0=O(...) for any sub-measurement,claimed,Imported Claim 5.3 [26] without derivation
+natarajan_vidick2018_retracted,N072,Sec2.3,"More direct/general use (1) in definition, set aside expanding graph",defined,Normative/method proposal
+natarajan_vidick2018_retracted,N073,Definition 9,"(eps,delta)-globally consistent three conditions incl PSD Z bound",defined,Definition
+natarajan_vidick2018_retracted,N074,Sec2.3,"Def9 condition3 equivalent to (1) via SDP optimum/dual similar SDP(2), difference maximally entangled",claimed,Equivalence asserted not hard to verify; derivation only sketched after Lemma10
+natarajan_vidick2018_retracted,N075,Lemma 10,"Primal/dual SDP strong duality same optimum under full-support permutation-invariant state, Ai<=Id",defined,Lemma with proof presented (strict feasibility examples)
+natarajan_vidick2018_retracted,N076,Sec2.3,"Taking Ai=Ag-(Ag)^2 primal<delta equiv (1), dual<delta0 equiv Def9 item3",defined,Derivation presented from Lemma10
+natarajan_vidick2018_retracted,N077,Lemma 11,Self-consistency of A implies stated approx identity for Ag and any sub-measurement R,defined,Lemma with proof presented
+natarajan_vidick2018_retracted,N078,Sec3 intro,"Prop12 improves Prop5.8: two provers, weaker consistency, simpler proof better parameters",claimed,Comparative assertions vs external proposition not established
+natarajan_vidick2018_retracted,N079,Proposition 12,"Self-improvement: under global consistency and assumed t-bounded consistency measurement, exists measurement delta0=O(sqrt(r(eps,delta)))-consistent",defined,Proposition with proof presented in text
+natarajan_vidick2018_retracted,N080,Sec3,"Key improvement delta0 polynomial eps,delta irrespective t, t need not ->0",defined,Unfolding of proposition statement
+natarajan_vidick2018_retracted,N081,Sec3,"[26 Prop5.8] averaged parametrized version; prove |T|=1, general T needed induction Thm2",claimed,External version/need imported; general case not proved here
+natarajan_vidick2018_retracted,N082,Sec3,Refer [26] derivation Thm2 from Prop12 identical to Thm3.1 from Prop5.8 up to Appendix A modifications,claimed,External derivation imported by reference
+natarajan_vidick2018_retracted,N083,Sec3,Lemma13 analogous [26 Claim5.4]; SDP/analysis main departure; completeness bound main three-factor use in [26],claimed,External comparison imported
+natarajan_vidick2018_retracted,N084,Lemma 13,Exists r=O(sqrt(eps)+sqrt(delta)); from eta-consistent Q construct projective r-consistent S with completeness error bound,defined,Lemma with proof presented
+natarajan_vidick2018_retracted,N085,Proof Lemma13,SDP obtained Lemma10 setting Ai=Ag replacing Psi by maximally entangled; footnote purpose complementary slackness,defined,Construction stipulation in proof
+natarajan_vidick2018_retracted,N086,Proof Lemma13,"Strong duality, optimal T sum=Id wlog, complementary slackness TgZ=TgAg from KKT",defined,Derivation presented within proof (KKT standard step in presented proof)
+natarajan_vidick2018_retracted,N087,Claim 14,"On residual state Phi, global consistency parameters eps0=O(eps+sqrt(xi)), delta0=O(delta+sqrt(xi))",defined,Claim with proof presented
+natarajan_vidick2018_retracted,N088,Sec4/Thm15,"Theorem15 NP-hard distinguish omega=1 vs omega*<=1-eps explicit 2-player game; projection, O(log n) questions poly(log log n) answers",claimed,Obtained following same reductions [26] composition/3-SAT; derivation not presented in package
+natarajan_vidick2018_retracted,N089,Sec4,"[26] improves constant-bit answers via QUADEQ reduction, composing low-degree PCP with exponential PCP linearity [5], binary three-player",claimed,External proof/result imported
+natarajan_vidick2018_retracted,N090,Sec4,Same steps completable two players via oracularization transforming QUADEQ/linearity tests,claimed,Asserted; soundness derivation relies imported steps below
+natarajan_vidick2018_retracted,N091,Sec4,"Oracularization procedure definition (triple to Alice, random one to Bob, consistency/acceptance); third element redundant eliminable",defined,Procedure stipulation; redundancy definitional
+natarajan_vidick2018_retracted,N092,Sec4 Fig2,Oracularized QUADEQ test procedure steps/probabilities,defined,Test definition stipulation
+natarajan_vidick2018_retracted,N093,Sec4,"Honest strategies pass oracularized QUADEQ with prob1, easy to see",defined,Immediate from procedure definition
+natarajan_vidick2018_retracted,N094,Sec4,Soundness analogue Lemma3.5 [26] follow essentially same steps; key linearity soundness gives linear measurements consistent,claimed,External proof steps imported without derivation
+natarajan_vidick2018_retracted,N095,Sec4,Oracularized linearity soundness analyzed in [20],claimed,External result imported
+natarajan_vidick2018_retracted,N096,Sec4,Rest proof unchanged; corollary analogous [26 Cor4.3] except two bits vs one,claimed,External derivation imported
+natarajan_vidick2018_retracted,N097,Sec4,"Parallel repetition [7] amplifies 1 vs1-eps to1 vs delta any delta>0, poly(eps^-1 log delta^-1) repetitions, multiplicative question/answer blowup",claimed,External parallel repetition result imported
+natarajan_vidick2018_retracted,N098,Appendix A,Principal modifications concern self-improvement Sec5 [26]; few other tripartite steps easily avoided simple modification; only two other nontrivial modifications,claimed,General assertion about external proof completeness
+natarajan_vidick2018_retracted,N099,Appendix A,"Appendix meant reader familiar [26], refer context/notation",defined,Declared scope/assumption
+natarajan_vidick2018_retracted,N100,Claim 17,Claim6.10 measurements Q^s projectivity bound O(eps),defined,Claim with proof presented (same as [26] except factor substitution shown)
+natarajan_vidick2018_retracted,N101,Appendix A,Second modification Claim6.14 [26]: replace centered equations p1056 with displayed approx equalities =O(eps^{c/2}),claimed,Replacement asserted; derivation/context in [26] not presented
+natarajan_vidick2018_retracted,N102,Retraction metadata,"Article published 2018-06-04 retracted by agreement authors/editor/publisher due error main proof carried from Vidick SICOMP16 error, essential use, cannot erratum",claimed,External retraction metadata asserted in supplied source; not derived in paper package - counted as metadata claim separate from paper proofs

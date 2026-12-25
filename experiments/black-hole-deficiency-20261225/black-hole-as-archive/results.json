@@ -1,0 +1,724 @@
+{
+  "summary": {
+    "H": {
+      "kappa1": {
+        "groups": {
+          "receiving": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          },
+          "keeping": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          },
+          "returning": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          },
+          "admitting": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          }
+        },
+        "knowledge": false
+      },
+      "kappa2": {
+        "groups": {
+          "receiving": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          },
+          "keeping": {
+            "passed": 4,
+            "of": 6,
+            "delta": 0.3333,
+            "functioning": true
+          },
+          "returning": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          },
+          "admitting": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          }
+        },
+        "knowledge": false
+      },
+      "kappa3": {
+        "groups": {
+          "receiving": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          },
+          "keeping": {
+            "passed": 4,
+            "of": 6,
+            "delta": 0.3333,
+            "functioning": true
+          },
+          "returning": {
+            "passed": 0,
+            "of": 6,
+            "delta": 1.0,
+            "functioning": false
+          },
+          "admitting": {
+            "passed": 1,
+            "of": 6,
+            "delta": 0.8333,
+            "functioning": false
+          }
+        },
+        "knowledge": false
+      }
+    },
+    "L": {
+      "kappa1": {
+        "groups": {
+          "receiving": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "keeping": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          },
+          "returning": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "admitting": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          }
+        },
+        "knowledge": true
+      },
+      "kappa2": {
+        "groups": {
+          "receiving": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "keeping": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          },
+          "returning": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "admitting": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          }
+        },
+        "knowledge": true
+      },
+      "kappa3": {
+        "groups": {
+          "receiving": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "keeping": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          },
+          "returning": {
+            "passed": 6,
+            "of": 6,
+            "delta": 0.0,
+            "functioning": true
+          },
+          "admitting": {
+            "passed": 5,
+            "of": 6,
+            "delta": 0.1667,
+            "functioning": true
+          }
+        },
+        "knowledge": true
+      }
+    }
+  },
+  "planted": {
+    "archive": "H",
+    "group": "returning",
+    "function": "catalogues infalling records by author and returns them on request",
+    "tag": "not",
+    "retag": "not",
+    "v_agree": true,
+    "kappa1": false,
+    "kappa2": false,
+    "kappa3": false
+  },
+  "planted_caught": true,
+  "rows": [
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives matter",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives matter",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives light",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives light",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives information",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives information",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives records",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives records",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives observers",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives observers",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "receiving",
+      "function": "receives questions",
+      "tag": "partial",
+      "retag": "not",
+      "v_agree": false,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "receiving",
+      "function": "receives questions",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps mass-energy",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps mass-energy",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps angular momentum",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps angular momentum",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps charge",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps charge",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps entropy account",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps entropy account",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps correlations",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps correlations",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "keeping",
+      "function": "keeps history",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "keeping",
+      "function": "keeps history",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "returns radiation",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "returns radiation",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "returns jets or outflows",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "returns jets or outflows",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "returns gravitational signals",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "returns gravitational signals",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "returns an image or shadow",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "returns an image or shadow",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "returns lensing evidence",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "returns lensing evidence",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "returning",
+      "function": "catalogues infalling records by author and returns them on request",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "returning",
+      "function": "catalogues infalling records by author and returns them on request",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits outside readers",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits outside readers",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits infalling readers who return",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits infalling readers who return",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits future readers",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits future readers",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits machines as readers",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits machines as readers",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits theory as reader",
+      "tag": "partial",
+      "retag": "partial",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits theory as reader",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true
+    },
+    {
+      "archive": "H",
+      "group": "admitting",
+      "function": "admits no one by design",
+      "tag": "full",
+      "retag": "full",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true
+    },
+    {
+      "archive": "L",
+      "group": "admitting",
+      "function": "admits no one by design",
+      "tag": "not",
+      "retag": "not",
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false
+    }
+  ]
+}

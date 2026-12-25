@@ -1,0 +1,49 @@
+archive,group,function,tag,retag,v_agree,kappa1,kappa2,kappa3
+H,receiving,receives matter,full,full,True,False,True,True
+L,receiving,receives matter,full,full,True,True,True,True
+H,receiving,receives light,full,full,True,False,True,True
+L,receiving,receives light,full,full,True,True,True,True
+H,receiving,receives information,full,full,True,False,True,True
+L,receiving,receives information,full,full,True,True,True,True
+H,receiving,receives records,full,full,True,False,True,True
+L,receiving,receives records,full,full,True,True,True,True
+H,receiving,receives observers,full,full,True,False,True,True
+L,receiving,receives observers,full,full,True,True,True,True
+H,receiving,receives questions,partial,not,False,False,False,False
+L,receiving,receives questions,full,full,True,True,True,True
+H,keeping,keeps mass-energy,full,full,True,False,True,True
+L,keeping,keeps mass-energy,full,full,True,True,True,True
+H,keeping,keeps angular momentum,full,full,True,False,True,True
+L,keeping,keeps angular momentum,full,full,True,True,True,True
+H,keeping,keeps charge,full,full,True,False,True,True
+L,keeping,keeps charge,partial,partial,True,False,False,False
+H,keeping,keeps entropy account,full,full,True,False,True,True
+L,keeping,keeps entropy account,full,full,True,True,True,True
+H,keeping,keeps correlations,partial,partial,True,False,False,False
+L,keeping,keeps correlations,full,full,True,True,True,True
+H,keeping,keeps history,partial,partial,True,False,False,False
+L,keeping,keeps history,full,full,True,True,True,True
+H,returning,returns radiation,partial,partial,True,False,False,False
+L,returning,returns radiation,full,full,True,True,True,True
+H,returning,returns jets or outflows,partial,partial,True,False,False,False
+L,returning,returns jets or outflows,full,full,True,True,True,True
+H,returning,returns gravitational signals,partial,partial,True,False,False,False
+L,returning,returns gravitational signals,full,full,True,True,True,True
+H,returning,returns an image or shadow,partial,partial,True,False,False,False
+L,returning,returns an image or shadow,full,full,True,True,True,True
+H,returning,returns lensing evidence,partial,partial,True,False,False,False
+L,returning,returns lensing evidence,full,full,True,True,True,True
+H,returning,catalogues infalling records by author and returns them on request,not,not,True,False,False,False
+L,returning,catalogues infalling records by author and returns them on request,full,full,True,True,True,True
+H,admitting,admits outside readers,not,not,True,False,False,False
+L,admitting,admits outside readers,full,full,True,True,True,True
+H,admitting,admits infalling readers who return,not,not,True,False,False,False
+L,admitting,admits infalling readers who return,full,full,True,True,True,True
+H,admitting,admits future readers,not,not,True,False,False,False
+L,admitting,admits future readers,full,full,True,True,True,True
+H,admitting,admits machines as readers,not,not,True,False,False,False
+L,admitting,admits machines as readers,full,full,True,True,True,True
+H,admitting,admits theory as reader,partial,partial,True,False,False,False
+L,admitting,admits theory as reader,full,full,True,True,True,True
+H,admitting,admits no one by design,full,full,True,False,False,True
+L,admitting,admits no one by design,not,not,True,False,False,False

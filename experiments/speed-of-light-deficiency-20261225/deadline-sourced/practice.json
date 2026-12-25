@@ -1,0 +1,122 @@
+[
+  {
+    "case": "2001 transatlantic gallbladder surgery",
+    "practice": "live",
+    "source": "surgeon in New York operated robot in Strasbourg"
+  },
+  {
+    "case": "Canadarm2 commanded from the ground",
+    "practice": "live",
+    "source": "ground control commands arm motion routinely"
+  },
+  {
+    "case": "satellite-relayed drone in cruise",
+    "practice": "live",
+    "source": "mission crew flies cruise via satellite"
+  },
+  {
+    "case": "satellite-relayed drone at take-off and landing",
+    "practice": "local",
+    "source": "launch and recovery element near runway"
+  },
+  {
+    "case": "collision avoidance for a geostationary satellite",
+    "practice": "live",
+    "source": "operators plan and command manoeuvre from ground"
+  },
+  {
+    "case": "voice call through a geostationary satellite",
+    "practice": "live",
+    "source": "conversation proceeds with noticeable delay"
+  },
+  {
+    "case": "orbital rocket booster landing",
+    "practice": "local",
+    "source": "onboard guidance flies terminal descent"
+  },
+  {
+    "case": "tethered deep-sea vehicle",
+    "practice": "live",
+    "source": "surface operator drives vehicle through tether"
+  },
+  {
+    "case": "Lunokhod 1 driving",
+    "practice": "live",
+    "source": "crew in Crimea drove by television frames"
+  },
+  {
+    "case": "Lunokhod 2 driving",
+    "practice": "live",
+    "source": "ground crew drove rover"
+  },
+  {
+    "case": "Surveyor 3 soil scoop",
+    "practice": "live",
+    "source": "commands from Earth operated sampler"
+  },
+  {
+    "case": "Apollo 11 powered descent",
+    "practice": "local",
+    "source": "crew aboard flew manual correction"
+  },
+  {
+    "case": "Apollo 17 rover camera",
+    "practice": "live",
+    "source": "ground operator sent scripted camera commands"
+  },
+  {
+    "case": "Chang'e 3 landing",
+    "practice": "local",
+    "source": "autonomous landing system"
+  },
+  {
+    "case": "Yutu driving",
+    "practice": "live",
+    "source": "ground-planned and commanded driving"
+  },
+  {
+    "case": "Luna 9 landing",
+    "practice": "local",
+    "source": "automatic landing system"
+  },
+  {
+    "case": "Curiosity daily drive planning",
+    "practice": "live",
+    "source": "Earth team plans each sol drive"
+  },
+  {
+    "case": "Curiosity hazard avoidance while moving",
+    "practice": "local",
+    "source": "onboard AutoNav chooses safe path"
+  },
+  {
+    "case": "Ingenuity flight",
+    "practice": "local",
+    "source": "autonomous flight, commands sent in advance"
+  },
+  {
+    "case": "Perseverance landing",
+    "practice": "local",
+    "source": "autonomous EDL"
+  },
+  {
+    "case": "DART terminal guidance",
+    "practice": "local",
+    "source": "onboard SMART Nav terminal guidance"
+  },
+  {
+    "case": "Hayabusa2 touchdown",
+    "practice": "local",
+    "source": "autonomous touchdown sequence"
+  },
+  {
+    "case": "Philae landing",
+    "practice": "local",
+    "source": "pre-programmed autonomous descent"
+  },
+  {
+    "case": "Voyager 1 fault correction",
+    "practice": "live",
+    "source": "Earth team diagnosed and patched over months"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "case": "2001 transatlantic gallbladder surgery",
+    "group": "earth",
+    "d_km": 6200,
+    "T_s": 0.33,
+    "v_km_s": 199861.639,
+    "source": "safe lag limit 330 ms",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1121281/"
+  },
+  {
+    "case": "Canadarm2 commanded from the ground",
+    "group": "earth",
+    "d_km": 400,
+    "T_s": null,
+    "v_km_s": 299792.458,
+    "source": "no published deadline number found",
+    "calculation": "undecided, removed from denominator",
+    "decided": false
+  },
+  {
+    "case": "satellite-relayed drone in cruise",
+    "group": "earth",
+    "d_km": 72000,
+    "T_s": null,
+    "v_km_s": 299792.458,
+    "source": "no published deadline number found",
+    "calculation": "undecided, removed from denominator",
+    "decided": false
+  },
+  {
+    "case": "satellite-relayed drone at take-off and landing",
+    "group": "earth",
+    "d_km": 72000,
+    "T_s": 0.5,
+    "v_km_s": 299792.458,
+    "source": "teleoperation unacceptable after about 500 ms",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://pure.coventry.ac.uk/ws/portalfiles/portal/98217075/Kamtam2024VoR.pdf"
+  },
+  {
+    "case": "collision avoidance for a geostationary satellite",
+    "group": "earth",
+    "d_km": 35786,
+    "T_s": 86400,
+    "v_km_s": 299792.458,
+    "source": "final decision one day before closest approach",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.esa.int/articles/ai-challenged-to-stave-off-collisions-in-space"
+  },
+  {
+    "case": "voice call through a geostationary satellite",
+    "group": "earth",
+    "d_km": 35786,
+    "T_s": 0.4,
+    "v_km_s": 299792.458,
+    "source": "ITU-T G.114 one-way upper bound 400 ms",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "http://www.cs.columbia.edu/~andreaf/new/documents/other/T-REC-G.114-200305.pdf"
+  },
+  {
+    "case": "orbital rocket booster landing",
+    "group": "earth",
+    "d_km": 10,
+    "T_s": 32,
+    "v_km_s": 299792.458,
+    "source": "landing burn duration 32 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://compound.ie/wealth/how-do-rockets-land/"
+  },
+  {
+    "case": "tethered deep-sea vehicle",
+    "group": "earth",
+    "d_km": 4,
+    "T_s": 1.0,
+    "v_km_s": 199861.639,
+    "source": "critical ROV teleoperation latency 1.0 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5445927"
+  },
+  {
+    "case": "Lunokhod 1 driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 20,
+    "v_km_s": 299792.458,
+    "source": "frame interval 20 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://space-robotics.org/robots/lunar/lunokhod-1/"
+  },
+  {
+    "case": "Lunokhod 2 driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 6,
+    "v_km_s": 299792.458,
+    "source": "frame interval about 6 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://space-robotics.org/robots/lunar/lunokhod-2/"
+  },
+  {
+    "case": "Surveyor 3 soil scoop",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": null,
+    "v_km_s": 299792.458,
+    "source": "no published deadline number found",
+    "calculation": "undecided, removed from denominator",
+    "decided": false
+  },
+  {
+    "case": "Apollo 11 powered descent",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 150,
+    "v_km_s": 299792.458,
+    "source": "manual final descent about 2.5 minutes",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.nasa.gov/history/apollo-11-mission-overview/"
+  },
+  {
+    "case": "Apollo 17 rover camera",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 3,
+    "v_km_s": 299792.458,
+    "source": "first command about 3 s before liftoff",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.universetoday.com/articles/how-nasa-filmed-humans-last-leaving-the-moon-42-years-ago"
+  },
+  {
+    "case": "Chang'e 3 landing",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 20,
+    "v_km_s": 299792.458,
+    "source": "hover hazard window about 20 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.universetoday.com/articles/stunning-change-3-lunar-landing-video-gives-astronauts-eye-view-of-descent-touchdown"
+  },
+  {
+    "case": "Yutu driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": null,
+    "v_km_s": 299792.458,
+    "source": "no published deadline number found",
+    "calculation": "undecided, removed from denominator",
+    "decided": false
+  },
+  {
+    "case": "Luna 9 landing",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 48,
+    "v_km_s": 299792.458,
+    "source": "retrorocket braking burn 48 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://nsarchive2.gwu.edu//NSAEBB/NSAEBB479/docs/EBB-Moon07.pdf"
+  },
+  {
+    "case": "Curiosity daily drive planning",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 88740,
+    "v_km_s": 299792.458,
+    "source": "one sol 24 h 39 min",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.sciencebases.com/blog/how-do-mars-rovers-work/"
+  },
+  {
+    "case": "Curiosity hazard avoidance while moving",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 11.9,
+    "v_km_s": 299792.458,
+    "source": "derived: 50 cm step at 4.2 cm/s = 11.9 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www-robotics.jpl.nasa.gov/what-we-do/flight-projects/mars-2020-rover/m2020mobility/"
+  },
+  {
+    "case": "Ingenuity flight",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 39.1,
+    "v_km_s": 299792.458,
+    "source": "first flight duration 39.1 s",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.jpl.nasa.gov/news/nasa-extends-ingenuity-helicopter-mission/"
+  },
+  {
+    "case": "Perseverance landing",
+    "group": "beyond",
+    "d_km": 204000000,
+    "T_s": 420,
+    "v_km_s": 299792.458,
+    "source": "EDL about seven minutes",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "http://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/"
+  },
+  {
+    "case": "DART terminal guidance",
+    "group": "beyond",
+    "d_km": 11000000,
+    "T_s": 14400,
+    "v_km_s": 299792.458,
+    "source": "autonomous terminal phase final four hours",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.jhuapl.edu/interactive/navigating-double-asteroid-redirection-test-on-its-own"
+  },
+  {
+    "case": "Hayabusa2 touchdown",
+    "group": "beyond",
+    "d_km": 280000000,
+    "T_s": 1320,
+    "v_km_s": 299792.458,
+    "source": "final sequence from 45 m checkpoint 22 minutes",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.planetary.org/articles/hayabusa2-touchdown-recap"
+  },
+  {
+    "case": "Philae landing",
+    "group": "beyond",
+    "d_km": 510000000,
+    "T_s": 25200,
+    "v_km_s": 299792.458,
+    "source": "unguided descent seven hours",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/touchdown-rosetta-s-philae-probe-lands-on-comet"
+  },
+  {
+    "case": "Voyager 1 fault correction",
+    "group": "beyond",
+    "d_km": 24000000000,
+    "T_s": 13651200,
+    "v_km_s": 299792.458,
+    "source": "158 days from unreadable data to usable data",
+    "calculation": "published number, see source_url",
+    "decided": true,
+    "source_url": "https://science.nasa.gov/blogs/voyager/2024/04/22/nasas-voyager-1-resumes-sending-engineering-updates-to-earth"
+  }
+]

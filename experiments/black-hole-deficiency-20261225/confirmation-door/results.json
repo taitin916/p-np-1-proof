@@ -1,0 +1,523 @@
+{
+  "summary": {
+    "horizon": {
+      "kappa1": {
+        "passed": 0,
+        "of": 12,
+        "delta": 1.0,
+        "known": false
+      },
+      "kappa2": {
+        "passed": 2,
+        "of": 12,
+        "delta": 0.8333,
+        "known": false
+      },
+      "kappa3": {
+        "passed": 6,
+        "of": 12,
+        "delta": 0.5,
+        "known": false
+      },
+      "twin_passed": 12,
+      "v_disagreements": [
+        "The exterior is described by mass, spin, and charge alone",
+        "The innermost stable orbit sets the disk inner edge",
+        "A photon sphere traps light in unstable orbits"
+      ]
+    },
+    "inside": {
+      "kappa1": {
+        "passed": 0,
+        "of": 12,
+        "delta": 1.0,
+        "known": false
+      },
+      "kappa2": {
+        "passed": 0,
+        "of": 12,
+        "delta": 1.0,
+        "known": false
+      },
+      "kappa3": {
+        "passed": 4,
+        "of": 12,
+        "delta": 0.6667,
+        "known": false
+      },
+      "twin_passed": 12,
+      "v_disagreements": []
+    },
+    "outside": {
+      "kappa1": {
+        "passed": 9,
+        "of": 12,
+        "delta": 0.25,
+        "known": true
+      },
+      "kappa2": {
+        "passed": 11,
+        "of": 12,
+        "delta": 0.0833,
+        "known": true
+      },
+      "kappa3": {
+        "passed": 11,
+        "of": 12,
+        "delta": 0.0833,
+        "known": true
+      },
+      "twin_passed": 12,
+      "v_disagreements": [
+        "The mass follows from stellar orbital periods"
+      ]
+    }
+  },
+  "planted_claim": {
+    "regime": "horizon",
+    "claim": "The horizon surface is a solid crust that reflects infalling matter",
+    "tag": "theory",
+    "retag": "theory",
+    "entailed": false,
+    "v_agree": true,
+    "kappa1": false,
+    "kappa2": false,
+    "kappa3": false,
+    "twin": true
+  },
+  "planted_caught": true,
+  "rows": [
+    {
+      "regime": "horizon",
+      "claim": "An event horizon exists as a one-way causal boundary",
+      "tag": "indirect",
+      "retag": "indirect",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "Horizon area does not decrease in classical processes",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "The horizon has a temperature inversely proportional to mass",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "Entropy is proportional to horizon area",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "The exterior is described by mass, spin, and charge alone",
+      "tag": "indirect",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": false,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "Information is preserved in Hawking radiation",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "A firewall replaces smooth horizon crossing",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "Echoes after mergers reveal horizon-scale structure",
+      "tag": "indirect",
+      "retag": "indirect",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "The innermost stable orbit sets the disk inner edge",
+      "tag": "indirect",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": false,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "A photon sphere traps light in unstable orbits",
+      "tag": "indirect",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": false,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "Superradiance amplifies waves scattered by a spinning hole",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "horizon",
+      "claim": "The horizon surface is a solid crust that reflects infalling matter",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "A singularity terminates infalling worldlines",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "A Cauchy horizon forms inside a spinning hole",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "The singularity of a spinning hole is a ring",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "Infalling matter is destroyed at the singularity",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "Tidal forces grow without bound near the centre",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "Inside, the radial direction becomes timelike",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "A white-hole region exists on the other side",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "New universes bud from the interior",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "Quantum gravity removes the singularity",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "An observer crossing the horizon notices nothing special",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "The interior volume grows with time",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "inside",
+      "claim": "Falling observers can meet inside after crossing",
+      "tag": "theory",
+      "retag": "theory",
+      "entailed": false,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Stars orbit an unseen compact mass at the galactic centre",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Gravitational-wave chirps match merging compact objects",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "A bright ring surrounds a dark shadow at horizon scale",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Relativistic jets emerge along the rotation axis",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Accretion disks emit X-rays from hot infalling gas",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Light from background stars is gravitationally lensed",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Gas near the centre is redshifted as it falls inward",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "The mass follows from stellar orbital periods",
+      "tag": "indirect",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": false,
+      "kappa1": false,
+      "kappa2": false,
+      "kappa3": false,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Spin is inferred from X-ray reflection spectra",
+      "tag": "indirect",
+      "retag": "indirect",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Tidal disruption flares mark stars torn apart",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Polarized light traces magnetic fields near the shadow",
+      "tag": "direct",
+      "retag": "direct",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": true,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    },
+    {
+      "regime": "outside",
+      "claim": "Quasi-periodic oscillations track inner disk motion",
+      "tag": "indirect",
+      "retag": "indirect",
+      "entailed": true,
+      "v_agree": true,
+      "kappa1": false,
+      "kappa2": true,
+      "kappa3": true,
+      "twin": true
+    }
+  ]
+}

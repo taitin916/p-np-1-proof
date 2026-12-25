@@ -1,0 +1,37 @@
+regime,claim,tag,retag,entailed,v_agree,kappa1,kappa2,kappa3,twin
+horizon,An event horizon exists as a one-way causal boundary,indirect,indirect,True,True,False,True,True,True
+horizon,Horizon area does not decrease in classical processes,theory,theory,True,True,False,False,True,True
+horizon,The horizon has a temperature inversely proportional to mass,theory,theory,True,True,False,False,True,True
+horizon,Entropy is proportional to horizon area,theory,theory,True,True,False,False,True,True
+horizon,"The exterior is described by mass, spin, and charge alone",indirect,theory,True,False,False,False,False,True
+horizon,Information is preserved in Hawking radiation,theory,theory,False,True,False,False,False,True
+horizon,A firewall replaces smooth horizon crossing,theory,theory,False,True,False,False,False,True
+horizon,Echoes after mergers reveal horizon-scale structure,indirect,indirect,False,True,False,True,True,True
+horizon,The innermost stable orbit sets the disk inner edge,indirect,direct,True,False,False,False,False,True
+horizon,A photon sphere traps light in unstable orbits,indirect,direct,True,False,False,False,False,True
+horizon,Superradiance amplifies waves scattered by a spinning hole,theory,theory,True,True,False,False,True,True
+horizon,The horizon surface is a solid crust that reflects infalling matter,theory,theory,False,True,False,False,False,True
+inside,A singularity terminates infalling worldlines,theory,theory,True,True,False,False,True,True
+inside,A Cauchy horizon forms inside a spinning hole,theory,theory,False,True,False,False,False,True
+inside,The singularity of a spinning hole is a ring,theory,theory,False,True,False,False,False,True
+inside,Infalling matter is destroyed at the singularity,theory,theory,False,True,False,False,False,True
+inside,Tidal forces grow without bound near the centre,theory,theory,True,True,False,False,True,True
+inside,"Inside, the radial direction becomes timelike",theory,theory,True,True,False,False,True,True
+inside,A white-hole region exists on the other side,theory,theory,False,True,False,False,False,True
+inside,New universes bud from the interior,theory,theory,False,True,False,False,False,True
+inside,Quantum gravity removes the singularity,theory,theory,False,True,False,False,False,True
+inside,An observer crossing the horizon notices nothing special,theory,theory,True,True,False,False,True,True
+inside,The interior volume grows with time,theory,theory,False,True,False,False,False,True
+inside,Falling observers can meet inside after crossing,theory,theory,False,True,False,False,False,True
+outside,Stars orbit an unseen compact mass at the galactic centre,direct,direct,True,True,True,True,True,True
+outside,Gravitational-wave chirps match merging compact objects,direct,direct,True,True,True,True,True,True
+outside,A bright ring surrounds a dark shadow at horizon scale,direct,direct,True,True,True,True,True,True
+outside,Relativistic jets emerge along the rotation axis,direct,direct,True,True,True,True,True,True
+outside,Accretion disks emit X-rays from hot infalling gas,direct,direct,True,True,True,True,True,True
+outside,Light from background stars is gravitationally lensed,direct,direct,True,True,True,True,True,True
+outside,Gas near the centre is redshifted as it falls inward,direct,direct,True,True,True,True,True,True
+outside,The mass follows from stellar orbital periods,indirect,direct,True,False,False,False,False,True
+outside,Spin is inferred from X-ray reflection spectra,indirect,indirect,True,True,False,True,True,True
+outside,Tidal disruption flares mark stars torn apart,direct,direct,True,True,True,True,True,True
+outside,Polarized light traces magnetic fields near the shadow,direct,direct,True,True,True,True,True,True
+outside,Quasi-periodic oscillations track inner disk motion,indirect,indirect,True,True,False,True,True,True

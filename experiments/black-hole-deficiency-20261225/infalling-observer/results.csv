@@ -1,0 +1,25 @@
+phase,goal,tag,retag,v_agree,passes,witnessed
+approach,measure mass,R,R,True,True,False
+approach,map orbits,R,R,True,True,False
+approach,photograph shadow,R,R,True,True,False
+approach,send records home,R,R,True,True,False
+approach,calibrate clocks,R,W,False,False,False
+approach,say goodbye,R,R,True,True,False
+crossing,notice the horizon,W,W,True,False,True
+crossing,measure tides,W,W,True,False,True
+crossing,test equivalence locally,W,W,True,False,True
+crossing,record locally,W,W,True,False,True
+crossing,signal outward after crossing,N,N,True,False,False
+crossing,confirm prediction and file it home,N,N,True,False,False
+inside,observe singularity approach,W,W,True,False,True
+inside,meet earlier infallers,W,W,True,False,True
+inside,measure volume growth,W,W,True,False,True
+inside,test interior models,W,W,True,False,True
+inside,write final record,W,W,True,False,True
+inside,radio interior measurements outside,N,N,True,False,False
+return,transmit findings home,N,N,True,False,False
+return,deposit archive at home,N,N,True,False,False
+return,be cited by successors,N,N,True,False,False
+return,correct theory at home,N,N,True,False,False
+return,teach successors in person,N,N,True,False,False
+return,close the question publicly,N,N,True,False,False

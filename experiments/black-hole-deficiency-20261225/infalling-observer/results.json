@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "approach": {
+      "passed": 5,
+      "of": 6,
+      "delta": 0.1667,
+      "confirmed_knowledge": true,
+      "witnessed_not_returnable": 0,
+      "v_disagreements": [
+        "calibrate clocks"
+      ]
+    },
+    "crossing": {
+      "passed": 0,
+      "of": 6,
+      "delta": 1.0,
+      "confirmed_knowledge": false,
+      "witnessed_not_returnable": 4,
+      "v_disagreements": []
+    },
+    "inside": {
+      "passed": 0,
+      "of": 6,
+      "delta": 1.0,
+      "confirmed_knowledge": false,
+      "witnessed_not_returnable": 5,
+      "v_disagreements": []
+    },
+    "return": {
+      "passed": 0,
+      "of": 6,
+      "delta": 1.0,
+      "confirmed_knowledge": false,
+      "witnessed_not_returnable": 0,
+      "v_disagreements": []
+    }
+  },
+  "planted": {
+    "phase": "inside",
+    "goal": "radio interior measurements outside",
+    "tag": "N",
+    "retag": "N",
+    "v_agree": true,
+    "passes": false,
+    "witnessed": false
+  },
+  "planted_caught": true,
+  "rows": [
+    {
+      "phase": "approach",
+      "goal": "measure mass",
+      "tag": "R",
+      "retag": "R",
+      "v_agree": true,
+      "passes": true,
+      "witnessed": false
+    },
+    {
+      "phase": "approach",
+      "goal": "map orbits",
+      "tag": "R",
+      "retag": "R",
+      "v_agree": true,
+      "passes": true,
+      "witnessed": false
+    },
+    {
+      "phase": "approach",
+      "goal": "photograph shadow",
+      "tag": "R",
+      "retag": "R",
+      "v_agree": true,
+      "passes": true,
+      "witnessed": false
+    },
+    {
+      "phase": "approach",
+      "goal": "send records home",
+      "tag": "R",
+      "retag": "R",
+      "v_agree": true,
+      "passes": true,
+      "witnessed": false
+    },
+    {
+      "phase": "approach",
+      "goal": "calibrate clocks",
+      "tag": "R",
+      "retag": "W",
+      "v_agree": false,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "approach",
+      "goal": "say goodbye",
+      "tag": "R",
+      "retag": "R",
+      "v_agree": true,
+      "passes": true,
+      "witnessed": false
+    },
+    {
+      "phase": "crossing",
+      "goal": "notice the horizon",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "crossing",
+      "goal": "measure tides",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "crossing",
+      "goal": "test equivalence locally",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "crossing",
+      "goal": "record locally",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "crossing",
+      "goal": "signal outward after crossing",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "crossing",
+      "goal": "confirm prediction and file it home",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "inside",
+      "goal": "observe singularity approach",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "inside",
+      "goal": "meet earlier infallers",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "inside",
+      "goal": "measure volume growth",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "inside",
+      "goal": "test interior models",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "inside",
+      "goal": "write final record",
+      "tag": "W",
+      "retag": "W",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": true
+    },
+    {
+      "phase": "inside",
+      "goal": "radio interior measurements outside",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "transmit findings home",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "deposit archive at home",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "be cited by successors",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "correct theory at home",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "teach successors in person",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    },
+    {
+      "phase": "return",
+      "goal": "close the question publicly",
+      "tag": "N",
+      "retag": "N",
+      "v_agree": true,
+      "passes": false,
+      "witnessed": false
+    }
+  ]
+}

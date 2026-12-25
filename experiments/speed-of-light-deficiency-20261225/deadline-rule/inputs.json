@@ -1,0 +1,218 @@
+[
+  {
+    "case": "2001 transatlantic gallbladder surgery",
+    "group": "earth",
+    "d_km": 6200,
+    "T_s": 0.33,
+    "v_km_s": 199861.639,
+    "source": "Nature 2001 transatlantic telesurgery report; safe lag estimate 330 ms",
+    "calculation": "T = published safe-lag bound"
+  },
+  {
+    "case": "Canadarm2 commanded from the ground",
+    "group": "earth",
+    "d_km": 400,
+    "T_s": 600,
+    "v_km_s": 299792.458,
+    "source": "CSA/NASA ground-control operations; slow overnight sequences",
+    "calculation": "T = minutes-scale arm sequence correction window, order of magnitude"
+  },
+  {
+    "case": "satellite-relayed drone in cruise",
+    "group": "earth",
+    "d_km": 72000,
+    "T_s": 10,
+    "v_km_s": 299792.458,
+    "source": "GEO relay path about 72000 km; cruise delay of seconds acceptable in split-crew operations",
+    "calculation": "T = cruise correction window, order of magnitude"
+  },
+  {
+    "case": "satellite-relayed drone at take-off and landing",
+    "group": "earth",
+    "d_km": 72000,
+    "T_s": 0.5,
+    "v_km_s": 299792.458,
+    "source": "manual control degrades above about 500 ms added delay",
+    "calculation": "T = manual-control degradation bound"
+  },
+  {
+    "case": "collision avoidance for a geostationary satellite",
+    "group": "earth",
+    "d_km": 35786,
+    "T_s": 86400,
+    "v_km_s": 299792.458,
+    "source": "EUMETSAT/ESA conjunction practice; final decision about one day before approach",
+    "calculation": "T = one day decision deadline"
+  },
+  {
+    "case": "voice call through a geostationary satellite",
+    "group": "earth",
+    "d_km": 35786,
+    "T_s": 1,
+    "v_km_s": 299792.458,
+    "source": "GEO altitude 35786 km; conversational turn-taking tolerance order one second",
+    "calculation": "T = conversational tolerance, order of magnitude"
+  },
+  {
+    "case": "orbital rocket booster landing",
+    "group": "earth",
+    "d_km": 10,
+    "T_s": 0.1,
+    "v_km_s": 299792.458,
+    "source": "booster terminal descent metres-per-second vertical rates; sub-second correction",
+    "calculation": "T = terminal correction window, order of magnitude"
+  },
+  {
+    "case": "tethered deep-sea vehicle",
+    "group": "earth",
+    "d_km": 4,
+    "T_s": 5,
+    "v_km_s": 199861.639,
+    "source": "ROV tether operations at kilometre depth",
+    "calculation": "T = vehicle manoeuvre correction window, order of magnitude"
+  },
+  {
+    "case": "Lunokhod 1 driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 20,
+    "v_km_s": 299792.458,
+    "source": "frame interval 3-20 s; round-trip signal about 2.6 s",
+    "calculation": "T = routine frame interval 20 s"
+  },
+  {
+    "case": "Lunokhod 2 driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 6,
+    "v_km_s": 299792.458,
+    "source": "second camera reduced frame interval to about 6 s",
+    "calculation": "T = frame interval"
+  },
+  {
+    "case": "Surveyor 3 soil scoop",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 3600,
+    "v_km_s": 299792.458,
+    "source": "surface sampler operations commanded over hours",
+    "calculation": "T = operations window, order of magnitude"
+  },
+  {
+    "case": "Apollo 11 powered descent",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 5,
+    "v_km_s": 299792.458,
+    "source": "powered descent manual correction timescale seconds",
+    "calculation": "T = descent correction window, order of magnitude"
+  },
+  {
+    "case": "Apollo 17 rover camera",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 3,
+    "v_km_s": 299792.458,
+    "source": "NASA: commands sent seconds ahead; first command about liftoff minus 3 s",
+    "calculation": "T = scripted anticipation window"
+  },
+  {
+    "case": "Chang'e 3 landing",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 10,
+    "v_km_s": 299792.458,
+    "source": "autonomous powered descent final phase seconds",
+    "calculation": "T = final descent correction window, order of magnitude"
+  },
+  {
+    "case": "Yutu driving",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 3600,
+    "v_km_s": 299792.458,
+    "source": "ground-planned driving sessions over hours",
+    "calculation": "T = planning window, order of magnitude"
+  },
+  {
+    "case": "Luna 9 landing",
+    "group": "moon",
+    "d_km": 384400,
+    "T_s": 10,
+    "v_km_s": 299792.458,
+    "source": "automatic landing sequence final seconds",
+    "calculation": "T = landing correction window, order of magnitude"
+  },
+  {
+    "case": "Curiosity daily drive planning",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 86400,
+    "v_km_s": 299792.458,
+    "source": "Mars mean distance order; sol-scale planning cycle",
+    "calculation": "T = one sol planning deadline, rounded"
+  },
+  {
+    "case": "Curiosity hazard avoidance while moving",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 60,
+    "v_km_s": 299792.458,
+    "source": "drive steps of 50-100 cm with stop-and-analyse cycles",
+    "calculation": "T = hazard step window, order of magnitude"
+  },
+  {
+    "case": "Ingenuity flight",
+    "group": "beyond",
+    "d_km": 225000000,
+    "T_s": 90,
+    "v_km_s": 299792.458,
+    "source": "flights lasted tens of seconds to about ninety seconds",
+    "calculation": "T = flight duration"
+  },
+  {
+    "case": "Perseverance landing",
+    "group": "beyond",
+    "d_km": 204000000,
+    "T_s": 420,
+    "v_km_s": 299792.458,
+    "source": "EDL about seven minutes; Earth-Mars distance at landing order 200 million km",
+    "calculation": "T = EDL duration"
+  },
+  {
+    "case": "DART terminal guidance",
+    "group": "beyond",
+    "d_km": 11000000,
+    "T_s": 60,
+    "v_km_s": 299792.458,
+    "source": "impact about 11 million km from Earth; terminal guidance final minute",
+    "calculation": "T = final guidance correction window"
+  },
+  {
+    "case": "Hayabusa2 touchdown",
+    "group": "beyond",
+    "d_km": 280000000,
+    "T_s": 60,
+    "v_km_s": 299792.458,
+    "source": "touchdown sequence autonomous final phase; distance order 280 million km",
+    "calculation": "T = touchdown correction window, order of magnitude"
+  },
+  {
+    "case": "Philae landing",
+    "group": "beyond",
+    "d_km": 510000000,
+    "T_s": 1800,
+    "v_km_s": 299792.458,
+    "source": "comet about 510 million km at landing; descent hours, final correction window shorter",
+    "calculation": "T = final descent correction window, order of magnitude"
+  },
+  {
+    "case": "Voyager 1 fault correction",
+    "group": "beyond",
+    "d_km": 24000000000,
+    "T_s": 15552000,
+    "v_km_s": 299792.458,
+    "source": "NASA 2024: 24 billion km, 22.5 h one way; repair over months",
+    "calculation": "T = six-month repair window"
+  }
+]

@@ -1,0 +1,38 @@
+regime,claim,tag,support_from,A1,A2,A3,A4
+horizon,An event horizon exists as a one-way causal boundary,indirect,2,False,True,True,True
+horizon,Horizon area does not decrease in classical processes,theory,0,False,False,False,False
+horizon,The horizon has a temperature inversely proportional to mass,theory,0,False,False,False,False
+horizon,Entropy is proportional to horizon area,theory,0,False,False,False,False
+horizon,"The exterior is described by mass, spin, and charge alone",indirect,3,False,False,True,True
+horizon,Information is preserved in Hawking radiation,theory,0,False,False,False,False
+horizon,A firewall replaces smooth horizon crossing,theory,0,False,False,False,False
+horizon,Echoes after mergers reveal horizon-scale structure,indirect,4,False,False,False,True
+horizon,The innermost stable orbit sets the disk inner edge,indirect,2,False,True,True,True
+horizon,A photon sphere traps light in unstable orbits,indirect,3,False,False,True,True
+horizon,Superradiance amplifies waves scattered by a spinning hole,theory,0,False,False,False,False
+horizon,The horizon surface is a solid crust that reflects infalling matter,theory,0,False,False,False,False
+inside,A singularity terminates infalling worldlines,theory,0,False,False,False,False
+inside,A Cauchy horizon forms inside a spinning hole,theory,0,False,False,False,False
+inside,The singularity of a spinning hole is a ring,theory,0,False,False,False,False
+inside,Infalling matter is destroyed at the singularity,theory,0,False,False,False,False
+inside,Tidal forces grow without bound near the centre,theory,0,False,False,False,False
+inside,"Inside, the radial direction becomes timelike",theory,0,False,False,False,False
+inside,A white-hole region exists on the other side,theory,0,False,False,False,False
+inside,New universes bud from the interior,theory,0,False,False,False,False
+inside,Quantum gravity removes the singularity,theory,0,False,False,False,False
+inside,An observer crossing the horizon notices nothing special,theory,0,False,False,False,False
+inside,The interior volume grows with time,theory,0,False,False,False,False
+inside,Falling observers can meet inside after crossing,theory,0,False,False,False,False
+outside,Stars orbit an unseen compact mass at the galactic centre,direct,1,True,True,True,True
+outside,Gravitational-wave chirps match merging compact objects,direct,2,False,True,True,True
+outside,A bright ring surrounds a dark shadow at horizon scale,direct,3,False,False,True,True
+outside,Relativistic jets emerge along the rotation axis,direct,2,False,True,True,True
+outside,Accretion disks emit X-rays from hot infalling gas,direct,2,False,True,True,True
+outside,Light from background stars is gravitationally lensed,direct,1,True,True,True,True
+outside,Gas near the centre is redshifted as it falls inward,direct,2,False,True,True,True
+outside,The mass follows from stellar orbital periods,indirect,1,True,True,True,True
+outside,Spin is inferred from X-ray reflection spectra,indirect,2,False,True,True,True
+outside,Tidal disruption flares mark stars torn apart,direct,2,False,True,True,True
+outside,Polarized light traces magnetic fields near the shadow,direct,3,False,False,True,True
+outside,Quasi-periodic oscillations track inner disk motion,indirect,2,False,True,True,True
+inside,the interior catalogue of infalling authors,theory,0,False,False,False,False

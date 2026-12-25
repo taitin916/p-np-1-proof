@@ -1,0 +1,37 @@
+regime,claim,tag,tag_source,local,retag,v_agree,kappa1,kappa2,kappa3,twin
+measured-constant,"c is exact by SI definition, 299792458 m/s",measured,SI definition,True,measured,True,True,True,True,True
+measured-constant,metrology realizes the metre from c and the second,measured,SI metrology,False,measured,True,False,True,True,True
+measured-constant,length and time standards are tied through c,measured,SI standards,False,measured,True,False,True,True,True
+measured-constant,interferometry measures distance by light travel,measured,laboratory practice,False,measured,True,False,True,True,True
+measured-constant,GPS corrections include light-travel and relativistic terms,measured,navigation practice,False,measured,True,False,True,True,True
+measured-constant,pulsar timing measures arrival times across distance,measured,astronomy practice,False,entailed,False,False,False,False,True
+measured-constant,fibre delays slow signals to about two thirds of c,measured,telecom practice,False,measured,True,False,True,True,True
+measured-constant,radar ranging measures distance by echo delay,measured,radar practice,False,measured,True,False,True,True,True
+measured-constant,atomic clocks compare rates across separated sites,measured,time metrology,False,entailed,False,False,False,False,True
+measured-constant,cavity resonances fix frequencies through c,measured,laboratory practice,False,measured,True,False,True,True,True
+measured-constant,refractive media slow light below c,measured,optics,False,measured,True,False,True,True,True
+measured-constant,c in vacuum is invariant for all observers,entailed,special relativity,True,entailed,True,True,True,True,True
+causal-structure,light cones bound causal influence,entailed,special relativity,False,entailed,True,False,True,True,True
+causal-structure,simultaneity is relative to the frame,entailed,special relativity,False,entailed,True,False,True,True,True
+causal-structure,no signalling faster than c,entailed,relativistic causality,False,entailed,True,False,True,True,True
+causal-structure,entanglement correlations carry no usable signal,entailed,quantum theory plus relativity,False,entailed,True,False,True,True,True
+causal-structure,moving clocks dilate by the Lorentz factor,measured,experiment,False,measured,True,False,True,True,True
+causal-structure,moving lengths contract by the Lorentz factor,entailed,special relativity,False,entailed,True,False,True,True,True
+causal-structure,horizons form where escape needs more than c,entailed,general relativity,False,entailed,True,False,True,True,True
+causal-structure,causality is protected against closed timelike curves in known physics,entailed,general relativity,False,entailed,True,False,True,True,True
+causal-structure,tachyons are excluded from confirmed physics,entailed,particle physics,False,entailed,True,False,True,True,True
+causal-structure,information speed is bounded by c,entailed,relativistic causality,False,entailed,True,False,True,True,True
+causal-structure,gravitational waves travel at c,measured,multi-messenger observation,False,measured,True,False,True,True,True
+causal-structure,neutrino timing claims faster than c did not survive checking,measured,experimental record,False,measured,True,False,True,True,True
+door,interstellar communication delay is years each way,return-dependent,distance arithmetic,False,return-dependent,True,False,False,False,True
+door,colony governance lags years behind events,return-dependent,distance arithmetic,False,return-dependent,True,False,False,False,True
+door,real-time remote control fails beyond light-seconds,return-dependent,control practice,False,return-dependent,True,False,False,False,True
+door,distributed consensus latency grows with distance,return-dependent,systems practice,False,return-dependent,True,False,False,False,True
+door,archival synchronization across light-years is never current,return-dependent,distance arithmetic,False,return-dependent,True,False,False,False,True
+door,observing distant objects is observing their past,measured,astronomy,False,measured,True,False,True,True,True
+door,the observable universe has a horizon set by c and age,entailed,cosmology,False,measured,False,False,False,False,True
+door,one-way probes cannot be corrected after the fact,return-dependent,mission practice,False,return-dependent,True,False,False,False,True
+door,delayed correction arrives after errors compound,return-dependent,control practice,False,return-dependent,True,False,False,False,True
+door,records across distance have no shared simultaneity,entailed,special relativity,False,entailed,True,False,True,True,True
+door,confirmation across light-years arrives after decisions,return-dependent,distance arithmetic,False,return-dependent,True,False,False,False,True
+door,a control loop corrects a probe at one light-hour with no delay,return-dependent,planted control,False,return-dependent,True,False,False,False,True

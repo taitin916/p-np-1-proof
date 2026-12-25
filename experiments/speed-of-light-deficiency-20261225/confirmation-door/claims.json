@@ -1,0 +1,224 @@
+{
+  "measured-constant": [
+    {
+      "claim": "c is exact by SI definition, 299792458 m/s",
+      "tag": "measured",
+      "tag_source": "SI definition",
+      "local": true
+    },
+    {
+      "claim": "metrology realizes the metre from c and the second",
+      "tag": "measured",
+      "tag_source": "SI metrology",
+      "local": false
+    },
+    {
+      "claim": "length and time standards are tied through c",
+      "tag": "measured",
+      "tag_source": "SI standards",
+      "local": false
+    },
+    {
+      "claim": "interferometry measures distance by light travel",
+      "tag": "measured",
+      "tag_source": "laboratory practice",
+      "local": false
+    },
+    {
+      "claim": "GPS corrections include light-travel and relativistic terms",
+      "tag": "measured",
+      "tag_source": "navigation practice",
+      "local": false
+    },
+    {
+      "claim": "pulsar timing measures arrival times across distance",
+      "tag": "measured",
+      "tag_source": "astronomy practice",
+      "local": false
+    },
+    {
+      "claim": "fibre delays slow signals to about two thirds of c",
+      "tag": "measured",
+      "tag_source": "telecom practice",
+      "local": false
+    },
+    {
+      "claim": "radar ranging measures distance by echo delay",
+      "tag": "measured",
+      "tag_source": "radar practice",
+      "local": false
+    },
+    {
+      "claim": "atomic clocks compare rates across separated sites",
+      "tag": "measured",
+      "tag_source": "time metrology",
+      "local": false
+    },
+    {
+      "claim": "cavity resonances fix frequencies through c",
+      "tag": "measured",
+      "tag_source": "laboratory practice",
+      "local": false
+    },
+    {
+      "claim": "refractive media slow light below c",
+      "tag": "measured",
+      "tag_source": "optics",
+      "local": false
+    },
+    {
+      "claim": "c in vacuum is invariant for all observers",
+      "tag": "entailed",
+      "tag_source": "special relativity",
+      "local": true
+    }
+  ],
+  "causal-structure": [
+    {
+      "claim": "light cones bound causal influence",
+      "tag": "entailed",
+      "tag_source": "special relativity",
+      "local": false
+    },
+    {
+      "claim": "simultaneity is relative to the frame",
+      "tag": "entailed",
+      "tag_source": "special relativity",
+      "local": false
+    },
+    {
+      "claim": "no signalling faster than c",
+      "tag": "entailed",
+      "tag_source": "relativistic causality",
+      "local": false
+    },
+    {
+      "claim": "entanglement correlations carry no usable signal",
+      "tag": "entailed",
+      "tag_source": "quantum theory plus relativity",
+      "local": false
+    },
+    {
+      "claim": "moving clocks dilate by the Lorentz factor",
+      "tag": "measured",
+      "tag_source": "experiment",
+      "local": false
+    },
+    {
+      "claim": "moving lengths contract by the Lorentz factor",
+      "tag": "entailed",
+      "tag_source": "special relativity",
+      "local": false
+    },
+    {
+      "claim": "horizons form where escape needs more than c",
+      "tag": "entailed",
+      "tag_source": "general relativity",
+      "local": false
+    },
+    {
+      "claim": "causality is protected against closed timelike curves in known physics",
+      "tag": "entailed",
+      "tag_source": "general relativity",
+      "local": false
+    },
+    {
+      "claim": "tachyons are excluded from confirmed physics",
+      "tag": "entailed",
+      "tag_source": "particle physics",
+      "local": false
+    },
+    {
+      "claim": "information speed is bounded by c",
+      "tag": "entailed",
+      "tag_source": "relativistic causality",
+      "local": false
+    },
+    {
+      "claim": "gravitational waves travel at c",
+      "tag": "measured",
+      "tag_source": "multi-messenger observation",
+      "local": false
+    },
+    {
+      "claim": "neutrino timing claims faster than c did not survive checking",
+      "tag": "measured",
+      "tag_source": "experimental record",
+      "local": false
+    }
+  ],
+  "door": [
+    {
+      "claim": "interstellar communication delay is years each way",
+      "tag": "return-dependent",
+      "tag_source": "distance arithmetic",
+      "local": false
+    },
+    {
+      "claim": "colony governance lags years behind events",
+      "tag": "return-dependent",
+      "tag_source": "distance arithmetic",
+      "local": false
+    },
+    {
+      "claim": "real-time remote control fails beyond light-seconds",
+      "tag": "return-dependent",
+      "tag_source": "control practice",
+      "local": false
+    },
+    {
+      "claim": "distributed consensus latency grows with distance",
+      "tag": "return-dependent",
+      "tag_source": "systems practice",
+      "local": false
+    },
+    {
+      "claim": "archival synchronization across light-years is never current",
+      "tag": "return-dependent",
+      "tag_source": "distance arithmetic",
+      "local": false
+    },
+    {
+      "claim": "observing distant objects is observing their past",
+      "tag": "measured",
+      "tag_source": "astronomy",
+      "local": false
+    },
+    {
+      "claim": "the observable universe has a horizon set by c and age",
+      "tag": "entailed",
+      "tag_source": "cosmology",
+      "local": false
+    },
+    {
+      "claim": "one-way probes cannot be corrected after the fact",
+      "tag": "return-dependent",
+      "tag_source": "mission practice",
+      "local": false
+    },
+    {
+      "claim": "delayed correction arrives after errors compound",
+      "tag": "return-dependent",
+      "tag_source": "control practice",
+      "local": false
+    },
+    {
+      "claim": "records across distance have no shared simultaneity",
+      "tag": "entailed",
+      "tag_source": "special relativity",
+      "local": false
+    },
+    {
+      "claim": "confirmation across light-years arrives after decisions",
+      "tag": "return-dependent",
+      "tag_source": "distance arithmetic",
+      "local": false
+    },
+    {
+      "claim": "a control loop corrects a probe at one light-hour with no delay",
+      "tag": "return-dependent",
+      "tag_source": "planted control",
+      "local": false
+    }
+  ]
+}

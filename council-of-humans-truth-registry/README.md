@@ -11,6 +11,16 @@ A council of one system produces only predictions; testimony and observation nee
 - [التحفظات (بالعربي)](RESERVATIONS-AR.md)
 - [Manifest](MANIFEST.txt)
 
+## A Council of Ten Ordinary People After the End of the World
+
+What survives when the addresses for questions are gone? Ten ordinary people — a carpenter, a farmer, a cook, a mechanic, a fisher, a tailor, a builder, a shepherd, a child, and the keeper of a laptop — convene the smallest council that can preserve knowledge across a radical change of hands: someone who can say what they tried, someone free to try it differently, and a way for a later person to recover the difference. A philosophical thought experiment in the Scope of Equations.
+
+- [Paper (Markdown)](Ten-Ordinary-People.md)
+
+## مجلس عشرة أشخاص عاديين بعد نهاية العالم
+
+ما الذي يبقى حين تختفي العناوين التي كنا نرسل إليها الأسئلة؟ عشرة أشخاص عاديين يعقدون أصغر مجلس يحفظ المعرفة عبر تغيّر جذري في الأيدي: من يقول ما جرّبه، ومن هو حر أن يجرّب غيره، وطريقة لمن يأتي بعدهم أن يسترجع الفرق.
+
 ---
 
 # مجلس البشر لتسجيل الحقيقة

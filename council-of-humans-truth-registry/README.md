@@ -21,6 +21,16 @@ What survives when the addresses for questions are gone? Ten ordinary people —
 
 ما الذي يبقى حين تختفي العناوين التي كنا نرسل إليها الأسئلة؟ عشرة أشخاص عاديين يعقدون أصغر مجلس يحفظ المعرفة عبر تغيّر جذري في الأيدي: من يقول ما جرّبه، ومن هو حر أن يجرّب غيره، وطريقة لمن يأتي بعدهم أن يسترجع الفرق.
 
+## The Shepherd Who Lies to His Sheep
+
+A shepherd holds out empty hands as if they carried barley, and every sheep comes home. The ledger records a zero for missing animals — and no room to account for the shepherd himself. A philosophical essay on the choice made before any sheep moves, the true answer that serves the same purpose as the closed hands, and what to write beside the zero.
+
+- [Essay (Markdown)](The-Shepherd-Who-Lies-to-His-Sheep.md)
+
+## الراعي الذي يكذب على غنمه
+
+راعٍ يمدّ يديه فارغتين كأن فيهما شعيرًا، فيعود القطيع كله. يسجّل الدفتر صفرًا في خانة المفقود، ولا مكان فيه لمحاسبة الراعي نفسه. مقال فلسفي عن الاختيار قبل أن تتحرك شاة واحدة، وعن الإجابة الصحيحة التي تخدم غرض اليدين المقفولتين نفسه، وعما يُكتب بجانب الصفر.
+
 ---
 
 # مجلس البشر لتسجيل الحقيقة

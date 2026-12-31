@@ -36,3 +36,9 @@ The full front page is [`README.md`](README.md).
 
 "الحق أحق أن يتبع."
 "ما بني على باطل فهو باطل."
+
+---
+
+## A note
+
+This is not an attempt to win any prize. This is an attempt to spread knowledge and benefit for humanity, and nothing more.

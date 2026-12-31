@@ -30,7 +30,7 @@
 10. [`directed-guessing/`](directed-guessing/): معادلة التخمين الموجّه (بالإنجليزية).
 11. [`knowledge-transfer/`](knowledge-transfer/): المعرفة بين المستقبِلين (بالإنجليزية).
 
-**وأيضًا:** [`DEFICIENCY-EQUATION-COMPLETE-AR.md`](DEFICIENCY-EQUATION-COMPLETE-AR.md) (الفكرة الكاملة في سياق واحد)، و[`Human-Decision-EN.md`](Human-Decision-EN.md) (قصة)، و[`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (جلسة كولاتز)، و[`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md) (تدقيق الادعاءات)، و[`MANIFEST.txt`](MANIFEST.txt) (البصمات).
+**وأيضًا:** [`DEFICIENCY-EQUATION-COMPLETE-AR.md`](DEFICIENCY-EQUATION-COMPLETE-AR.md) (الفكرة الكاملة في سياق واحد)، و[`Human-Decision-EN.md`](Human-Decision-EN.md) (قصة)، و[`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (جلسة كولاتز)، و[`CLAIM-AUDIT-AR.md`](CLAIM-AUDIT-AR.md) (تدقيق الادعاءات)، و[`MANIFEST.txt`](MANIFEST.txt) (البصمات)، [`doi/README.md`](doi/README.md) (المعرف الرقمي).
 
 الصفحة الأمامية الكاملة: [`README.md`](README.md).
 

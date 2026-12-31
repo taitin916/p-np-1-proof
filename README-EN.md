@@ -30,7 +30,7 @@ To check the numbers yourself: run 02-deficiency-thesis/scripts/test_examples.py
 10. [`directed-guessing/`](directed-guessing/) — The Equation for Directed Guessing.
 11. [`knowledge-transfer/`](knowledge-transfer/) — Knowledge Between Receivers.
 
-**Also:** [`Human-Decision-EN.md`](Human-Decision-EN.md) (story), [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (Collatz session), [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) (claim audit), [`MANIFEST.txt`](MANIFEST.txt) (checksums).
+**Also:** [`Human-Decision-EN.md`](Human-Decision-EN.md) (story), [`experiments/collatz-deficiency-20261222/`](experiments/collatz-deficiency-20261222/) (Collatz session), [`CLAIM-AUDIT-EN.md`](CLAIM-AUDIT-EN.md) (claim audit), [`MANIFEST.txt`](MANIFEST.txt) (checksums), [`doi/README.md`](doi/README.md) (DOI).
 
 The full front page is [`README.md`](README.md).
 
